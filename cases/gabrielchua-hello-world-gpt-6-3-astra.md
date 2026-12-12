@@ -10,7 +10,7 @@ One-shot video of GPT-6.3 Astra saying hello to the world, with the prompt share
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@gabrielchua](https://x.com/gabrielchua) |
-| Original post | 4.9k views · 127 likes · 4 reposts · 42 bookmarks · 7 replies (as of 2026-12-12) |
+| Original post | 62k views · 854 likes · 41 reposts · 376 bookmarks · 35 replies (as of 2026-12-12) |
 
 ## Prompt
 
