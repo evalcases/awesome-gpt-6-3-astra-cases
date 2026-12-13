@@ -10,7 +10,7 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 **Released:** 2026-12-10  
 **On EvalCases:** https://www.evalcases.com/models/gpt-6-3-astra
 
-## Cases (164)
+## Cases (165)
 
 <table>
 <tr>
@@ -258,6 +258,9 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sagrada-familia-threejs-rebuild"><img src="assets/thumbs/sagrada-familia-threejs-rebuild.jpg" width="200" alt="Sagrada Familia Three.js Rebuild With Tiny Bee"></a><br><a href="cases/sagrada-familia-threejs-rebuild.md">Sagrada Familia Three.js Rebuild With Tiny Bee</a> · 👍 10</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cyberpunk-district-07-wet-neon"><img src="assets/thumbs/cyberpunk-district-07-wet-neon.jpg" width="200" alt="Cyberpunk District 07 Wet Neon Street"></a><br><a href="cases/cyberpunk-district-07-wet-neon.md">Cyberpunk District 07 Wet Neon Street</a> · 👍 12</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vintage-modular-synth-in-vr"><img src="assets/thumbs/vintage-modular-synth-in-vr.jpg" width="200" alt="Vintage Modular Synthesizer in VR"></a><br><a href="cases/vintage-modular-synth-in-vr.md">Vintage Modular Synthesizer in VR</a> · 👍 7</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maple-valley-horseback-open-world"><img src="assets/thumbs/maple-valley-horseback-open-world.jpg" width="200" alt="Maple Valley Horseback Open World"></a><br><a href="cases/maple-valley-horseback-open-world.md">Maple Valley Horseback Open World</a></td>
 </tr>
 </table>
 
