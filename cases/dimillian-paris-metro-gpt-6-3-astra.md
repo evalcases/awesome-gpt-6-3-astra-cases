@@ -10,7 +10,7 @@ Nearly one-shot persistent-mode build of a 1:1 Paris Metro sim with live data, r
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | One-shot |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 104k views · 1.3k likes · 109 reposts · 783 bookmarks · 61 replies (as of 2026-12-12) |
+| Original post | 127k views · 1.4k likes · 120 reposts · 920 bookmarks · 64 replies (as of 2026-12-13) |
 
 ## Output
 

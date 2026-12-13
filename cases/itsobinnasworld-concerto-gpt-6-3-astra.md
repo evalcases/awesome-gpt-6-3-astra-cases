@@ -10,7 +10,7 @@ One-shot composition with matching video, soloist musicality, and audio mix.
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@itsobinnasworld](https://x.com/itsobinnasworld) |
-| Original post | 19k views · 277 likes · 36 reposts · 181 bookmarks · 19 replies (as of 2026-12-12) |
+| Original post | 22k views · 301 likes · 41 reposts · 201 bookmarks · 20 replies (as of 2026-12-13) |
 
 ## Output
 
