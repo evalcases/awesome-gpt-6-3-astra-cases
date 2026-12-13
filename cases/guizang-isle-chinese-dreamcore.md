@@ -9,7 +9,7 @@ A code-only 3D island with a pavilion, pine tree and koi pond that changes with 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@op7418](https://x.com/op7418) |
-| Original post | 49k views · 630 likes · 45 reposts · 331 bookmarks · 80 replies (as of 2026-12-12) |
+| Original post | 139k views · 1.4k likes · 111 reposts · 813 bookmarks · 119 replies (as of 2026-12-13) |
 
 ## Output
 
