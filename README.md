@@ -14,8 +14,8 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dimillian-gpt-6-3-astra-crystal-palace"><img src="assets/thumbs/dimillian-gpt-6-3-astra-crystal-palace.jpg" width="200" alt="GPT-6.3 Astra: Crystal Palace Reconstruction in Blender"></a><br><a href="cases/dimillian-gpt-6-3-astra-crystal-palace.md">GPT-6.3 Astra: Crystal Palace Reconstruction in Blender</a> · 👍 6.8k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0x00b1-arm64k-demo-gpt-6-3-astra"><img src="assets/thumbs/0x00b1-arm64k-demo-gpt-6-3-astra.jpg" width="200" alt="64KiB ARM Assembly Demo"></a><br><a href="cases/0x00b1-arm64k-demo-gpt-6-3-astra.md">64KiB ARM Assembly Demo</a> · 👍 7.2k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dimillian-gpt-6-3-astra-crystal-palace"><img src="assets/thumbs/dimillian-gpt-6-3-astra-crystal-palace.jpg" width="200" alt="GPT-6.3 Astra: Crystal Palace Reconstruction in Blender"></a><br><a href="cases/dimillian-gpt-6-3-astra-crystal-palace.md">GPT-6.3 Astra: Crystal Palace Reconstruction in Blender</a> · 👍 5k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/qingming-scroll-3d-world"><img src="assets/thumbs/qingming-scroll-3d-world.jpg" width="200" alt="Along the River During Qingming Festival 3D World"></a><br><a href="cases/qingming-scroll-3d-world.md">Along the River During Qingming Festival 3D World</a> · 👍 3.3k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/dimillian-paris-metro-gpt-6-3-astra"><img src="assets/thumbs/dimillian-paris-metro-gpt-6-3-astra.jpg" width="200" alt="Paris Metro Live Simulation"></a><br><a href="cases/dimillian-paris-metro-gpt-6-3-astra.md">Paris Metro Live Simulation</a> · 👍 1.3k</td>
 </tr>
