@@ -33,7 +33,7 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 </tr>
 </table>
 
-## Comparisons (3)
+## Comparisons (4)
 
 GPT-6.3 Astra side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -42,6 +42,7 @@ GPT-6.3 Astra side by side with other models. Each comparison also appears in th
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-vs-opus-gpt-6-3-astra"><img src="assets/thumbs/vib3coded-vs-opus-gpt-6-3-astra.jpg" width="200" alt="Still Faster Than Opus 5.5"></a><br><a href="comparisons/vib3coded-vs-opus-gpt-6-3-astra.md">Still Faster Than Opus 5.5</a> · 👍 161</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-jelly-physics-vs-opus-gpt-6-3-astra"><img src="assets/thumbs/vib3coded-jelly-physics-vs-opus-gpt-6-3-astra.jpg" width="200" alt="Jelly Physics vs Claude Opus 5.5"></a><br><a href="comparisons/vib3coded-jelly-physics-vs-opus-gpt-6-3-astra.md">Jelly Physics vs Claude Opus 5.5</a> · 👍 125</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jony-palino-detail-compare-gpt-6-3-astra"><img src="assets/thumbs/jony-palino-detail-compare-gpt-6-3-astra.jpg" width="200" alt="Detail Level Across Four Models"></a><br><a href="comparisons/jony-palino-detail-compare-gpt-6-3-astra.md">Detail Level Across Four Models</a> · 👍 150</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 34</td>
 </tr>
 </table>
 
