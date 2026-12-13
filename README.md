@@ -277,7 +277,7 @@ GPT-6.3 Astra side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/castle-prompt-september-versus-december"><img src="assets/thumbs/castle-prompt-september-versus-december.jpg" width="200" alt="Castle Prompt September Versus December"></a><br><a href="comparisons/castle-prompt-september-versus-december.md">Castle Prompt September Versus December</a> · 👍 112</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/real-cat-photo-to-3d-model-duel"><img src="assets/thumbs/real-cat-photo-to-3d-model-duel.jpg" width="200" alt="Real-Cat Photo To 3D Model Duel"></a><br><a href="comparisons/real-cat-photo-to-3d-model-duel.md">Real-Cat Photo To 3D Model Duel</a> · 👍 52</td>
 </tr>
 </table>
