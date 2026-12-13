@@ -1,0 +1,23 @@
+# Ski Hill 3D Map Improved Into Microservices
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ski-hill-3d-map-microservices
+
+A local ski hill snow app’s 3D map was improved and basically rebuilt as microservices.
+
+| | |
+|---|---|
+| Model | [GPT-6.3 Astra](../README.md) |
+| Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
+| Author | [@jmwind](https://x.com/jmwind) |
+| Original post | 23k views · 265 likes · 8 reposts · 192 bookmarks · 33 replies (as of 2026-12-13) |
+
+## Output
+
+[![Ski Hill 3D Map Improved Into Microservices — watch on EvalCases](https://files.evalcases.com/cases/ski-hill-3d-map-microservices/x-poster-57de9950de12.jpg)](https://www.evalcases.com/cases/ski-hill-3d-map-microservices)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ski-hill-3d-map-microservices)
+
+---
+[Original post](https://x.com/jmwind/status/2131812335635386509) by @jmwind · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/ski-hill-3d-map-microservices)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-3-astra-cases/issues/new)._
