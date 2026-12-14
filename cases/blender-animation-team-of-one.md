@@ -9,7 +9,7 @@ ChatGPT 6.3 Astra and Blender produced 77 seconds of animation in two hours.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@fuckscales](https://x.com/fuckscales) |
-| Original post | 44k views · 339 likes · 28 reposts · 595 bookmarks · 10 replies (as of 2026-12-13) |
+| Original post | 53k views · 425 likes · 47 reposts · 715 bookmarks · 19 replies (as of 2026-12-14) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A Vocaloid love song featuring Teto was two-shotted.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@peach2k2](https://x.com/peach2k2) |
-| Original post | 49k views · 866 likes · 79 reposts · 275 bookmarks · 42 replies (as of 2026-12-13) |
+| Original post | 225k views · 1.7k likes · 164 reposts · 501 bookmarks · 54 replies (as of 2026-12-14) |
 
 ## Output
 

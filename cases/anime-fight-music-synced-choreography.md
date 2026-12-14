@@ -9,7 +9,7 @@ An entire anime fight was choreographed with movement synchronized to the music.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ishuagra02](https://x.com/ishuagra02) |
-| Original post | 12k views · 30 likes · 4 reposts · 16 bookmarks · 9 replies (as of 2026-12-13) |
+| Original post | 13k views · 32 likes · 4 reposts · 17 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 

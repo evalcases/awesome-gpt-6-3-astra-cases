@@ -9,7 +9,7 @@ Notre-Dame de Paris was recreated after the 2019 fire from architectural plans a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@aiwithadb](https://x.com/aiwithadb) |
-| Original post | 6.9k views · 17 likes · 1 reposts · 6 bookmarks · 2 replies (as of 2026-12-13) |
+| Original post | 8.2k views · 17 likes · 1 reposts · 7 bookmarks · 2 replies (as of 2026-12-14) |
 
 ## Output
 

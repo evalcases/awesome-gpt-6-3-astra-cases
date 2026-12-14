@@ -9,7 +9,7 @@ A question about the meaning of life produced a 1080p video answer.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gregisenberg](https://x.com/gregisenberg) |
-| Original post | 78k views · 744 likes · 34 reposts · 345 bookmarks · 108 replies (as of 2026-12-13) |
+| Original post | 117k views · 1.1k likes · 56 reposts · 513 bookmarks · 143 replies (as of 2026-12-14) |
 
 ## Output
 

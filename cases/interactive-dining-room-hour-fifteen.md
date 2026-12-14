@@ -9,7 +9,7 @@ An interactive dining room was built in about one hour fifteen minutes as a 3D s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 3.3k views · 88 likes · 5 reposts · 14 bookmarks · 16 replies (as of 2026-12-13) |
+| Original post | 4k views · 105 likes · 6 reposts · 18 bookmarks · 18 replies (as of 2026-12-14) |
 
 ## Output
 

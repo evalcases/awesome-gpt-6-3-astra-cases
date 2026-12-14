@@ -9,7 +9,7 @@ A GTA-style browser game set in Rio was built on low effort, with plans to impro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@magdiel_rb](https://x.com/magdiel_rb) |
-| Original post | 17k views · 107 likes · 5 reposts · 45 bookmarks · 17 replies (as of 2026-12-13) |
+| Original post | 28k views · 153 likes · 7 reposts · 78 bookmarks · 18 replies (as of 2026-12-14) |
 
 ## Output
 

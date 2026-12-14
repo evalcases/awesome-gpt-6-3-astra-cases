@@ -9,7 +9,7 @@ An entire Tokyo station was built from zero in under 30 minutes with one three.j
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@danikkk_wqs](https://x.com/danikkk_wqs) |
-| Original post | 3.3k views · 49 likes · 10 reposts · 32 bookmarks · 8 replies (as of 2026-12-13) |
+| Original post | 14k views · 95 likes · 18 reposts · 55 bookmarks · 10 replies (as of 2026-12-14) |
 
 ## Output
 

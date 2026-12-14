@@ -9,7 +9,7 @@ A single fused maid mesh with about 4.98 million triangles and three texture map
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Lumitri_x](https://x.com/Lumitri_x) |
-| Original post | 23k views · 339 likes · 30 reposts · 337 bookmarks · 3 replies (as of 2026-12-13) |
+| Original post | 39k views · 530 likes · 49 reposts · 523 bookmarks · 4 replies (as of 2026-12-14) |
 
 ## Output
 

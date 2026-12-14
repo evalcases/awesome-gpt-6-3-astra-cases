@@ -9,7 +9,7 @@ An audiovisual Three.js art piece titled Sector 09 was published to show what th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@studio_yebisu](https://x.com/studio_yebisu) |
-| Original post | 13k views · 123 likes · 8 reposts · 73 bookmarks · 6 replies (as of 2026-12-13) |
+| Original post | 25k views · 220 likes · 13 reposts · 125 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 

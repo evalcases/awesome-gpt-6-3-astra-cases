@@ -9,7 +9,7 @@ Earlier Van Gogh scenes were turned into a flying game.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@simonxxoo](https://x.com/simonxxoo) |
-| Original post | 11k views · 296 likes · 23 reposts · 115 bookmarks · 15 replies (as of 2026-12-13) |
+| Original post | 70k views · 1.8k likes · 147 reposts · 578 bookmarks · 62 replies (as of 2026-12-14) |
 
 ## Output
 
