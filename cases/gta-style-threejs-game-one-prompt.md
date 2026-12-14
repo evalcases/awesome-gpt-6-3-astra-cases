@@ -9,7 +9,7 @@ A GTA-style Three.js game from one prompt plus a follow-up uses 35 scratch Blend
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@shub0414](https://x.com/shub0414) |
-| Original post | 3k views · 92 likes · 4 reposts · 9 bookmarks · 54 replies (as of 2026-12-13) |
+| Original post | 3.1k views · 92 likes · 4 reposts · 9 bookmarks · 54 replies (as of 2026-12-14) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A racing game one-shots into a single HTML file.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@fekdaoui](https://x.com/fekdaoui) |
-| Original post | 5.2k views · 81 likes · 9 reposts · 21 bookmarks · 8 replies (as of 2026-12-13) |
+| Original post | 6.5k views · 84 likes · 9 reposts · 23 bookmarks · 9 replies (as of 2026-12-14) |
 
 ## Output
 
