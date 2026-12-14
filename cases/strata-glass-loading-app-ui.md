@@ -9,7 +9,7 @@ A Strata mobile app UI with glass cubes around a zero-percent loader was reached
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@tobiadonadon_](https://x.com/tobiadonadon_) |
-| Original post | 17k views · 184 likes · 7 reposts · 237 bookmarks · 12 replies (as of 2026-12-13) |
+| Original post | 26k views · 238 likes · 12 reposts · 347 bookmarks · 15 replies (as of 2026-12-14) |
 
 ## Output
 

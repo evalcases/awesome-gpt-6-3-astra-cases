@@ -9,7 +9,7 @@ Eighteen-year-old MikuMikuDance was pushed for a sharp max-performance dance ins
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kabumaru555](https://x.com/kabumaru555) |
-| Original post | 110k views · 1.6k likes · 318 reposts · 574 bookmarks · 13 replies (as of 2026-12-13) |
+| Original post | 187k views · 2.6k likes · 488 reposts · 970 bookmarks · 20 replies (as of 2026-12-14) |
 
 ## Output
 

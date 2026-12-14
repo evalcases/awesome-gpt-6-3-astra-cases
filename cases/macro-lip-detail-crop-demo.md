@@ -9,7 +9,7 @@ An extreme macro crop of lips is shown in a comparison viewer with native crop d
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@PhotoGarrido](https://x.com/PhotoGarrido) |
-| Original post | 4.2k views · 54 likes · 3 reposts · 35 bookmarks · 3 replies (as of 2026-12-13) |
+| Original post | 7.5k views · 80 likes · 3 reposts · 69 bookmarks · 3 replies (as of 2026-12-14) |
 
 ## Output
 

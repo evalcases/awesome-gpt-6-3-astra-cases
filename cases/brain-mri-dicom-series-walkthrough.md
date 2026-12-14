@@ -9,7 +9,7 @@ All 1,392 DICOM images from a brain MRI across 16 series were reviewed into expl
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Legendaryy](https://x.com/Legendaryy) |
-| Original post | 38k views · 265 likes · 9 reposts · 157 bookmarks · 50 replies (as of 2026-12-13) |
+| Original post | 47k views · 327 likes · 14 reposts · 203 bookmarks · 58 replies (as of 2026-12-14) |
 
 ## Output
 

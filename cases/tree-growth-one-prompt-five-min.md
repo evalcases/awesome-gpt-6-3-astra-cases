@@ -9,7 +9,7 @@ A tree growth sequence was made from one prompt in five minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@icreatelife](https://x.com/icreatelife) |
-| Original post | 8.6k views · 145 likes · 5 reposts · 44 bookmarks · 20 replies (as of 2026-12-13) |
+| Original post | 11k views · 171 likes · 6 reposts · 51 bookmarks · 23 replies (as of 2026-12-14) |
 
 ## Output
 

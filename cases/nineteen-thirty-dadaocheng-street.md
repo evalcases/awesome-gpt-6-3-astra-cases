@@ -9,7 +9,7 @@ A 1930s Dadaocheng street was rebuilt with no live-action frames, following othe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@pirrer](https://x.com/pirrer) |
-| Original post | 4.9k views · 127 likes · 6 reposts · 23 bookmarks · 3 replies (as of 2026-12-13) |
+| Original post | 7.1k views · 174 likes · 7 reposts · 46 bookmarks · 3 replies (as of 2026-12-14) |
 
 ## Output
 
