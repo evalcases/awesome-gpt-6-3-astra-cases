@@ -9,7 +9,7 @@ Kashiko_AIart posted a cat cafe scene made by Astra6.3.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Kashiko_AIart](https://x.com/Kashiko_AIart) |
-| Original post | 1k views · 54 likes · 7 reposts · 2 bookmarks · 5 replies (as of 2026-12-13) |
+| Original post | 2k views · 93 likes · 12 reposts · 5 bookmarks · 6 replies (as of 2026-12-14) |
 
 ## Output
 

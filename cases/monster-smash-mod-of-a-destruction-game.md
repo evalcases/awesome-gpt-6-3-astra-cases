@@ -9,7 +9,7 @@ MinistryOvTrvth used GPT-6.3 Astra on spawn to make a monster smash mod of a des
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MinistryOvTrvth](https://x.com/MinistryOvTrvth) |
-| Original post | 8k views · 42 likes · 4 reposts · 8 bookmarks · 6 replies (as of 2026-12-13) |
+| Original post | 12k views · 51 likes · 4 reposts · 7 bookmarks · 6 replies (as of 2026-12-14) |
 
 ## Output
 

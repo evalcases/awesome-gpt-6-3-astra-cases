@@ -9,7 +9,7 @@ kloss_xyz asked GPT-6.3 Astra to reverse engineer a viral motion-defined art sty
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kloss_xyz](https://x.com/kloss_xyz) |
-| Original post | 4.5k views · 56 likes · 4 reposts · 22 bookmarks · 9 replies (as of 2026-12-13) |
+| Original post | 11k views · 123 likes · 6 reposts · 47 bookmarks · 14 replies (as of 2026-12-14) |
 
 ## Output
 

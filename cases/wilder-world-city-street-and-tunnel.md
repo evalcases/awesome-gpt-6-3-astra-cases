@@ -9,7 +9,7 @@ realfrankwilder posted a Wilder World city street and tunnel one-shotted with GP
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@realfrankwilder](https://x.com/realfrankwilder) |
-| Original post | 181k views · 1.7k likes · 84 reposts · 641 bookmarks · 112 replies (as of 2026-12-13) |
+| Original post | 302k views · 2.5k likes · 124 reposts · 984 bookmarks · 159 replies (as of 2026-12-14) |
 
 ## Output
 

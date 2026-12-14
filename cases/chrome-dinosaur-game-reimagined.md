@@ -9,7 +9,7 @@ anatoli_o let GPT-6.3 Astra get creative with the Chrome dinosaur game.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@anatoli_o](https://x.com/anatoli_o) |
-| Original post | 18k views · 651 likes · 20 reposts · 91 bookmarks · 2 replies (as of 2026-12-13) |
+| Original post | 18k views · 651 likes · 20 reposts · 91 bookmarks · 2 replies (as of 2026-12-14) |
 
 ## Output
 

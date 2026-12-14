@@ -9,7 +9,7 @@ vincenzolandino asked ChatGPT 6.3 Astra to break down the last two laps at Abu D
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@vincenzolandino](https://x.com/vincenzolandino) |
-| Original post | 19k views · 151 likes · 12 reposts · 89 bookmarks · 11 replies (as of 2026-12-13) |
+| Original post | 159k views · 1.1k likes · 89 reposts · 528 bookmarks · 37 replies (as of 2026-12-14) |
 
 ## Output
 

@@ -9,7 +9,7 @@ yamachan_ai_log had GPT-6.3 Astra make business model PowerPoint slides, built f
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@yamachan_ai_log](https://x.com/yamachan_ai_log) |
-| Original post | 3.9k views · 41 likes · 2 reposts · 34 bookmarks · 1 replies (as of 2026-12-13) |
+| Original post | 8.8k views · 86 likes · 5 reposts · 79 bookmarks · 2 replies (as of 2026-12-14) |
 
 ## Output
 
