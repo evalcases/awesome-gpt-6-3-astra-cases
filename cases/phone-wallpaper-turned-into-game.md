@@ -9,7 +9,7 @@ fayazara asked Astra 6.3 to turn a longtime phone wallpaper into a game.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@fayazara](https://x.com/fayazara) |
-| Original post | 4.7k views · 68 likes · 3 reposts · 36 bookmarks · 10 replies (as of 2026-12-13) |
+| Original post | 10k views · 154 likes · 9 reposts · 85 bookmarks · 11 replies (as of 2026-12-14) |
 
 ## Output
 

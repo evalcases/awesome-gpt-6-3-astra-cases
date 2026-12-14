@@ -9,7 +9,7 @@ Besiktas’s Inonu Stadium was rebuilt so a seat can be chosen and a favorite go
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Emre1130](https://x.com/Emre1130) |
-| Original post | 78k views · 921 likes · 39 reposts · 534 bookmarks · 26 replies (as of 2026-12-13) |
+| Original post | 226k views · 1.3k likes · 55 reposts · 790 bookmarks · 40 replies (as of 2026-12-14) |
 
 ## Output
 

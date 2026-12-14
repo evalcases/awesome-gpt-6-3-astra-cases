@@ -9,7 +9,7 @@ cshapiro uploaded the LEGO brick patent PDF and got an animated explainer with v
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cshapiro](https://x.com/cshapiro) |
-| Original post | 19k views · 44 likes · 6 reposts · 35 bookmarks · 5 replies (as of 2026-12-13) |
+| Original post | 31k views · 73 likes · 9 reposts · 48 bookmarks · 8 replies (as of 2026-12-14) |
 
 ## Output
 

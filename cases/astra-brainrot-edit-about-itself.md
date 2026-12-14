@@ -9,7 +9,7 @@ Astra made a brainrot edit about itself in under 30 minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@blueemi99](https://x.com/blueemi99) |
-| Original post | 16k views · 564 likes · 21 reposts · 131 bookmarks · 36 replies (as of 2026-12-13) |
+| Original post | 20k views · 661 likes · 22 reposts · 154 bookmarks · 37 replies (as of 2026-12-14) |
 
 ## Output
 

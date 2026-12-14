@@ -9,7 +9,7 @@ thataintmicroo asked GPT-6.3 Astra to compose a Vocaloid song for Sonic featurin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@thataintmicroo](https://x.com/thataintmicroo) |
-| Original post | 9k views · 122 likes · 15 reposts · 30 bookmarks · 11 replies (as of 2026-12-13) |
+| Original post | 44k views · 420 likes · 47 reposts · 165 bookmarks · 22 replies (as of 2026-12-14) |
 
 ## Output
 

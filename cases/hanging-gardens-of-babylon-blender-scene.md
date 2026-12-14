@@ -9,7 +9,7 @@ ARTiV3RSE asked GPT-6.3 Astra to create a Blender scene of the Hanging Gardens o
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ARTiV3RSE](https://x.com/ARTiV3RSE) |
-| Original post | 14k views · 321 likes · 29 reposts · 132 bookmarks · 6 replies (as of 2026-12-13) |
+| Original post | 27k views · 536 likes · 47 reposts · 240 bookmarks · 18 replies (as of 2026-12-14) |
 
 ## Output
 

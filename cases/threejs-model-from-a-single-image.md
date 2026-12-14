@@ -9,7 +9,7 @@ alexgilev built a three.js model from an image.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@alexgilev](https://x.com/alexgilev) |
-| Original post | 7.2k views · 183 likes · 4 reposts · 179 bookmarks · 1 replies (as of 2026-12-13) |
+| Original post | 17k views · 387 likes · 10 reposts · 396 bookmarks · 4 replies (as of 2026-12-14) |
 
 ## Output
 
