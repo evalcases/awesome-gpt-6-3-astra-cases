@@ -9,7 +9,7 @@ chrisfirst gave ChatGPT Astra 6.3 one hour to build a realistic 30-second 3D hor
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chrisfirst](https://x.com/chrisfirst) |
-| Original post | 3.9k views · 71 likes · 4 reposts · 20 bookmarks · 13 replies (as of 2026-12-13) |
+| Original post | 9.4k views · 170 likes · 11 reposts · 64 bookmarks · 21 replies (as of 2026-12-14) |
 
 ## Output
 

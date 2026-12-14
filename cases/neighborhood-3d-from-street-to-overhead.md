@@ -9,7 +9,7 @@ lifeofc used GPT-6.3 Astra to make 3D models of a neighborhood from street to ov
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@lifeofc](https://x.com/lifeofc) |
-| Original post | 3.8k views · 49 likes · 6 reposts · 57 bookmarks · 8 replies (as of 2026-12-13) |
+| Original post | 7.4k views · 97 likes · 9 reposts · 107 bookmarks · 13 replies (as of 2026-12-14) |
 
 ## Output
 

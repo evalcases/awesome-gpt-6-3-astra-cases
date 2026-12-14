@@ -9,7 +9,7 @@ tillythecoder asked GPT-6.3 Astra to build London, including ads on the Tube esc
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@tillythecoder](https://x.com/tillythecoder) |
-| Original post | 12k views · 183 likes · 10 reposts · 83 bookmarks · 23 replies (as of 2026-12-13) |
+| Original post | 62k views · 797 likes · 55 reposts · 379 bookmarks · 58 replies (as of 2026-12-14) |
 
 ## Output
 

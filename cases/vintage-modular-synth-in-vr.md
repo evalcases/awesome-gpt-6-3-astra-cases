@@ -9,7 +9,7 @@ dewitim let astra 6.3 listen to Plantasia and continue a VR vintage modular synt
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@dewitim](https://x.com/dewitim) |
-| Original post | 6k views · 7 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-13) |
+| Original post | 9.8k views · 10 likes · 0 reposts · 5 bookmarks · 1 replies (as of 2026-12-14) |
 
 ## Output
 

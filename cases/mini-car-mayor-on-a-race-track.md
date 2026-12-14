@@ -9,7 +9,7 @@ Nekoronda222 used Astra6.3 to put a previously made mini-car mayor on a race tra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Nekoronda222](https://x.com/Nekoronda222) |
-| Original post | 6.3k views · 351 likes · 69 reposts · 49 bookmarks · 2 replies (as of 2026-12-13) |
+| Original post | 9.1k views · 466 likes · 84 reposts · 69 bookmarks · 3 replies (as of 2026-12-14) |
 
 ## Output
 
