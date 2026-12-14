@@ -9,7 +9,7 @@ alin_zone compares the original Wandering Earth 2 space elevator footage with a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alin_zone](https://x.com/alin_zone) |
-| Original post | 14k views · 128 likes · 6 reposts · 38 bookmarks · 14 replies (as of 2026-12-14) |
+| Original post | 31k views · 185 likes · 9 reposts · 59 bookmarks · 22 replies (as of 2026-12-14) |
 
 ## Output
 

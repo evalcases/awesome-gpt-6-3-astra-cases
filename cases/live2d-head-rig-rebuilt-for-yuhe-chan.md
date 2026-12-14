@@ -9,7 +9,7 @@ misakagogogo shares Yuhe-chan's Live2D head rig rebuilt end-to-end by GPT-6.3 As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@misakagogogo](https://x.com/misakagogogo) |
-| Original post | 21k views · 278 likes · 18 reposts · 316 bookmarks · 10 replies (as of 2026-12-14) |
+| Original post | 25k views · 302 likes · 19 reposts · 354 bookmarks · 10 replies (as of 2026-12-14) |
 
 ## Output
 

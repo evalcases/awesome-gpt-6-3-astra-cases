@@ -9,7 +9,7 @@ chunxiangai shares a game made in one shot by Astra 6.3, with every pixel drawn 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@chunxiangai](https://x.com/chunxiangai) |
-| Original post | 21k views · 191 likes · 10 reposts · 99 bookmarks · 24 replies (as of 2026-12-14) |
+| Original post | 24k views · 210 likes · 11 reposts · 107 bookmarks · 24 replies (as of 2026-12-14) |
 
 ## Output
 

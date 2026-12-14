@@ -9,7 +9,7 @@ Layton_Gott had GPT-6.3 Astra create a 30-second film about open-weight AI.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Layton_Gott](https://x.com/Layton_Gott) |
-| Original post | 4.6k views · 59 likes · 8 reposts · 24 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 6.7k views · 59 likes · 8 reposts · 24 bookmarks · 6 replies (as of 2026-12-14) |
 
 ## Output
 

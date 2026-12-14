@@ -9,7 +9,7 @@ joemianosf had GPT-6.3 Astra make a 3D miniature lap of Laguna Seca from onboard
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@joemianosf](https://x.com/joemianosf) |
-| Original post | 9.3k views · 159 likes · 12 reposts · 91 bookmarks · 16 replies (as of 2026-12-14) |
+| Original post | 11k views · 184 likes · 15 reposts · 102 bookmarks · 21 replies (as of 2026-12-14) |
 
 ## Output
 

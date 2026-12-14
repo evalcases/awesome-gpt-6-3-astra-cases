@@ -9,7 +9,7 @@ TuyetloanP81840 gave GPT-6.3 Astra one instruction and it wrote a 44-second one-
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TuyetloanP81840](https://x.com/TuyetloanP81840) |
-| Original post | 16k views · 127 likes · 13 reposts · 83 bookmarks · 40 replies (as of 2026-12-14) |
+| Original post | 19k views · 147 likes · 13 reposts · 90 bookmarks · 45 replies (as of 2026-12-14) |
 
 ## Output
 
