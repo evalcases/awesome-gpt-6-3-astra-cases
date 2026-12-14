@@ -9,7 +9,7 @@ A native macOS app slices a playing video window into real separate macOS window
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@argofowl](https://x.com/argofowl) |
-| Original post | 2.4k views · 62 likes · 2 reposts · 9 bookmarks · 8 replies (as of 2026-12-13) |
+| Original post | 2.7k views · 65 likes · 2 reposts · 11 bookmarks · 8 replies (as of 2026-12-14) |
 
 ## Output
 

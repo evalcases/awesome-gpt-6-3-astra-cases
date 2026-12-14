@@ -9,7 +9,7 @@ A first-person sunset mountain drive POV winds between autumn trees toward snow 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@VORTEX_Promos](https://x.com/VORTEX_Promos) |
-| Original post | 84k views · 337 likes · 2 reposts · 14 bookmarks · 28 replies (as of 2026-12-13) |
+| Original post | 86k views · 338 likes · 3 reposts · 16 bookmarks · 28 replies (as of 2026-12-14) |
 
 ## Output
 

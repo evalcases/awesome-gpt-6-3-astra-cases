@@ -9,7 +9,7 @@ District 07 wet neon street fills with cybernetic pedestrians, lanterns, and ref
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@helei32](https://x.com/helei32) |
-| Original post | 7.8k views · 12 likes · 1 reposts · 2 bookmarks · 5 replies (as of 2026-12-13) |
+| Original post | 12k views · 16 likes · 1 reposts · 5 bookmarks · 6 replies (as of 2026-12-14) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Famous NBA highlights get player grades, including OG Anunoby’s tip-in from th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TrungTPhan](https://x.com/TrungTPhan) |
-| Original post | 97k views · 404 likes · 16 reposts · 233 bookmarks · 27 replies (as of 2026-12-13) |
+| Original post | 116k views · 443 likes · 19 reposts · 269 bookmarks · 31 replies (as of 2026-12-14) |
 
 ## Output
 
