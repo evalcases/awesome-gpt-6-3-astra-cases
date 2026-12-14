@@ -10,7 +10,7 @@ KanaWorks_AI shows a Godot 4.7 3D aquarium scene coded by GPT-6.3 Astra, with a 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Game Engine |
 | Author | [@KanaWorks_AI](https://x.com/KanaWorks_AI) |
-| Original post | 5.7k views · 139 likes · 17 reposts · 89 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 9.5k views · 157 likes · 18 reposts · 99 bookmarks · 7 replies (as of 2026-12-14) |
 
 ## Output
 
