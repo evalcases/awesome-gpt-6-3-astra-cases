@@ -9,7 +9,7 @@ realEstateTrent asked GPT-6.3 Astra to take them on a tour of Charlie Munger's o
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@realEstateTrent](https://x.com/realEstateTrent) |
-| Original post | 8.5k views · 57 likes · 3 reposts · 16 bookmarks · 4 replies (as of 2026-12-13) |
+| Original post | 18k views · 134 likes · 4 reposts · 41 bookmarks · 7 replies (as of 2026-12-14) |
 
 ## Output
 

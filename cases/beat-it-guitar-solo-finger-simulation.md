@@ -9,7 +9,7 @@ _mnat_ used GPT 6.3 Astra to physically simulate the Beat It guitar solo as play
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@_mnat_](https://x.com/_mnat_) |
-| Original post | 11k views · 252 likes · 32 reposts · 134 bookmarks · 23 replies (as of 2026-12-13) |
+| Original post | 555k views · 5.6k likes · 568 reposts · 3.1k bookmarks · 244 replies (as of 2026-12-14) |
 
 ## Output
 
