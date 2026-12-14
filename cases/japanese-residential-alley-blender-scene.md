@@ -10,7 +10,7 @@ A walk through a narrow Japanese residential alley lined with wooden houses, pot
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@sankakuten91256](https://x.com/sankakuten91256) |
-| Original post | 18k views · 349 likes · 27 reposts · 203 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 20k views · 382 likes · 32 reposts · 226 bookmarks · 10 replies (as of 2026-12-14) |
 
 ## Output
 

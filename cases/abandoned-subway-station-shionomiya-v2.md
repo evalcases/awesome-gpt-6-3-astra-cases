@@ -9,7 +9,7 @@ Hemi3AI made version 2 of the abandoned subway station Shionomiya with GPT-6.3 A
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Hemi3AI](https://x.com/Hemi3AI) |
-| Original post | 25k views · 455 likes · 48 reposts · 306 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 29k views · 478 likes · 51 reposts · 335 bookmarks · 7 replies (as of 2026-12-14) |
 
 ## Output
 

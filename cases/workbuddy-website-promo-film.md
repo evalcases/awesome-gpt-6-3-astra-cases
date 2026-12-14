@@ -9,7 +9,7 @@ vincentzhangzx used GPT-Astra 6.3 with one prompt containing the WorkBuddy websi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@vincentzhangzx](https://x.com/vincentzhangzx) |
-| Original post | 11k views · 29 likes · 1 reposts · 2 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 53k views · 72 likes · 2 reposts · 9 bookmarks · 24 replies (as of 2026-12-14) |
 
 ## Output
 

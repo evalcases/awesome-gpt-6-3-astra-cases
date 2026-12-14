@@ -9,7 +9,7 @@ rascal8023 attached three images and one prompt, and GPT-6.3 Astra made a cute l
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@rascal8023](https://x.com/rascal8023) |
-| Original post | 5.1k views · 91 likes · 14 reposts · 46 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 7.4k views · 106 likes · 18 reposts · 52 bookmarks · 3 replies (as of 2026-12-14) |
 
 ## Output
 
