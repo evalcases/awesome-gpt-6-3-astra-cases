@@ -9,7 +9,7 @@ The author asked Astra 6.3 to write a song and make a real-time interactive vide
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@None](https://x.com/None) |
-| Original post | 205k views · 2.4k likes · 230 reposts · 1.3k bookmarks · 21 replies (as of 2026-12-13) |
+| Original post | 324k views · 3.2k likes · 308 reposts · 1.7k bookmarks · 30 replies (as of 2026-12-14) |
 
 ## Output
 
