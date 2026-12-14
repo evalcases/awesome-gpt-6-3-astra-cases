@@ -9,7 +9,7 @@ Summit Valley is a ski-resort tycoon with designed runs, first-person skiing, an
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@nateliason](https://x.com/nateliason) |
-| Original post | 22k views · 202 likes · 6 reposts · 92 bookmarks · 23 replies (as of 2026-12-13) |
+| Original post | 29k views · 208 likes · 6 reposts · 98 bookmarks · 25 replies (as of 2026-12-14) |
 
 ## Output
 

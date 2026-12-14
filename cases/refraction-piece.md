@@ -9,7 +9,7 @@ A piece titled "Refraction" made with GPT-6.3 Astra, moving from a sunset over t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@super_bonochin](https://x.com/super_bonochin) |
-| Original post | 5.7k views · 119 likes · 13 reposts · 20 bookmarks · 2 replies (as of 2026-12-13) |
+| Original post | 176k views · 2.2k likes · 160 reposts · 996 bookmarks · 69 replies (as of 2026-12-14) |
 
 ## Output
 

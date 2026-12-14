@@ -9,7 +9,7 @@ GPT-6.3 Astra builds a Roblox horror game through Studio MCP and then tries to e
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@shiqway92](https://x.com/shiqway92) |
-| Original post | 1.8k views · 56 likes · 0 reposts · 26 bookmarks · 7 replies (as of 2026-12-13) |
+| Original post | 2.3k views · 59 likes · 0 reposts · 31 bookmarks · 7 replies (as of 2026-12-14) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A film about outsourcing your thinking moves through industrial pipes, couplings
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@SyntheticBeef](https://x.com/SyntheticBeef) |
-| Original post | 11k views · 237 likes · 15 reposts · 126 bookmarks · 19 replies (as of 2026-12-13) |
+| Original post | 12k views · 244 likes · 16 reposts · 135 bookmarks · 21 replies (as of 2026-12-14) |
 
 ## Output
 

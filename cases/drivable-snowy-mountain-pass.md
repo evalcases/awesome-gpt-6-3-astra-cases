@@ -9,7 +9,7 @@ A drivable snowy mountain pass with a salmon SUV and teardrop trailer is built i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@prasenx](https://x.com/prasenx) |
-| Original post | 22k views · 346 likes · 17 reposts · 268 bookmarks · 25 replies (as of 2026-12-13) |
+| Original post | 31k views · 445 likes · 21 reposts · 344 bookmarks · 32 replies (as of 2026-12-14) |
 
 ## Output
 
