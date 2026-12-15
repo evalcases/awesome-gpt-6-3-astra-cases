@@ -9,7 +9,7 @@ lanshu used GPT-6.3 Astra to make a second version with a larger presentation, m
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lanshu](https://x.com/lanshu) |
-| Original post | 6.1k views · 28 likes · 3 reposts · 22 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 6.4k views · 30 likes · 3 reposts · 24 bookmarks · 11 replies (as of 2026-12-15) |
 
 ## Output
 

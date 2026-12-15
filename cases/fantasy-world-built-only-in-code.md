@@ -9,7 +9,7 @@ su_nagomi made a fantasy world with GPT-6.3 Astra in code only, about 20 minutes
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@su_nagomi](https://x.com/su_nagomi) |
-| Original post | 14k views · 149 likes · 10 reposts · 140 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 15k views · 152 likes · 10 reposts · 142 bookmarks · 6 replies (as of 2026-12-15) |
 
 ## Output
 

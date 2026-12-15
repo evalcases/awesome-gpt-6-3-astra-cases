@@ -9,7 +9,7 @@ GPT-6.3 Astra rebuilt the 30-second four-panel reel made by @MarkKnd's team for 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@exitcode0dev](https://x.com/exitcode0dev) |
-| Original post | 6.2k views · 108 likes · 2 reposts · 151 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 6.6k views · 110 likes · 2 reposts · 153 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Output
 
