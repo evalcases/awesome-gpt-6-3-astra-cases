@@ -9,7 +9,7 @@ A tiny soccer game was built and identical agents were trained from scratch to p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@nickbaumann_](https://x.com/nickbaumann_) |
-| Original post | 23k views · 156 likes · 10 reposts · 90 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 27k views · 167 likes · 10 reposts · 95 bookmarks · 10 replies (as of 2026-12-15) |
 
 ## Output
 

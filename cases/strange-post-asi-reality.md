@@ -9,7 +9,7 @@ A strange post-ASI reality was imagined as a short film.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Dr_Singularity](https://x.com/Dr_Singularity) |
-| Original post | 17k views · 455 likes · 47 reposts · 89 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 17k views · 464 likes · 49 reposts · 93 bookmarks · 22 replies (as of 2026-12-15) |
 
 ## Output
 
