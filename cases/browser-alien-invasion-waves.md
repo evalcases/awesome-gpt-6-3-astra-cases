@@ -9,7 +9,7 @@ A browser alien-invasion game runs four waves, a black hole, a final boss, and a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Lummox_eth](https://x.com/Lummox_eth) |
-| Original post | 2k views · 47 likes · 2 reposts · 32 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 2.1k views · 47 likes · 2 reposts · 32 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

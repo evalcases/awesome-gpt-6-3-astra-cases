@@ -9,7 +9,7 @@ A native 4K, 150-second coded 3D one-take that recreates The Wandering Earth 2 s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Khazix0918](https://x.com/Khazix0918) |
-| Original post | 336k views · 4k likes · 296 reposts · 1.3k bookmarks · 340 replies (as of 2026-12-14) |
+| Original post | 1.1M views · 10k likes · 852 reposts · 3.5k bookmarks · 598 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A coded Sound Studies-style recreation that grows Bohemian Rhapsody from one sin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ethanplusai](https://x.com/ethanplusai) |
-| Original post | 1.5M views · 7.3k likes · 536 reposts · 3.7k bookmarks · 274 replies (as of 2026-12-14) |
+| Original post | 4.4M views · 17k likes · 1.3k reposts · 7.6k bookmarks · 445 replies (as of 2026-12-15) |
 
 ## Output
 

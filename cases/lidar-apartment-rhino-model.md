@@ -9,7 +9,7 @@ An iPhone LiDAR apartment scan turned into a detailed Rhino model with window si
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@M8Mateusz](https://x.com/M8Mateusz) |
-| Original post | 94k views · 1.4k likes · 55 reposts · 1.8k bookmarks · 45 replies (as of 2026-12-14) |
+| Original post | 220k views · 2.2k likes · 103 reposts · 2.9k bookmarks · 65 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A browser 3D world of Mughal Lahore in 1675 where you can ride an elephant, expl
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@hammadtariq](https://x.com/hammadtariq) |
-| Original post | 52k views · 79 likes · 4 reposts · 24 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 98k views · 160 likes · 8 reposts · 31 bookmarks · 17 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 3D top-down arcade shooter built with GPT-6.3 Astra, with 3 playable heroes, 6
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@DonPudgy](https://x.com/DonPudgy) |
-| Original post | 2k views · 78 likes · 5 reposts · 0 bookmarks · 43 replies (as of 2026-12-14) |
+| Original post | 2.6k views · 86 likes · 5 reposts · 0 bookmarks · 51 replies (as of 2026-12-15) |
 
 ## Output
 

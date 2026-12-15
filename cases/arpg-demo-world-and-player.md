@@ -9,7 +9,7 @@ An ARPG gameplay demo where Astra builds the 3D world from a GPT image while fal
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@georgevibing](https://x.com/georgevibing) |
-| Original post | 94k views · 948 likes · 61 reposts · 462 bookmarks · 109 replies (as of 2026-12-14) |
+| Original post | 272k views · 1.6k likes · 110 reposts · 846 bookmarks · 229 replies (as of 2026-12-15) |
 
 ## Output
 

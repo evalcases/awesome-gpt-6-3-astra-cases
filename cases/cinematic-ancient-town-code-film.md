@@ -9,7 +9,7 @@ A cinematic ancient-town film computes about six hundred frames and audio entire
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@yupi996](https://x.com/yupi996) |
-| Original post | 6.3k views · 16 likes · 1 reposts · 6 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 6.7k views · 16 likes · 1 reposts · 6 bookmarks · 9 replies (as of 2026-12-15) |
 
 ## Output
 

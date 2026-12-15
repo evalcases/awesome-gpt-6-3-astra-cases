@@ -9,7 +9,7 @@ Astra turns the author's hand drawings into reconstructed 3D forms shown in a sh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 28k views · 236 likes · 22 reposts · 75 bookmarks · 15 replies (as of 2026-12-14) |
+| Original post | 44k views · 351 likes · 27 reposts · 115 bookmarks · 20 replies (as of 2026-12-15) |
 
 ## Output
 

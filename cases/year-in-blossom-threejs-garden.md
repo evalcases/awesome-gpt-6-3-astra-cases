@@ -10,7 +10,7 @@ A single persistent Codex thread builds a 184-acre three.js garden named A Year 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@victornunez](https://x.com/victornunez) |
-| Original post | 55k views · 729 likes · 48 reposts · 293 bookmarks · 78 replies (as of 2026-12-14) |
+| Original post | 73k views · 871 likes · 58 reposts · 385 bookmarks · 94 replies (as of 2026-12-15) |
 
 ## Output
 

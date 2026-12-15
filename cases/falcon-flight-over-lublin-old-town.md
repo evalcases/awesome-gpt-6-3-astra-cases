@@ -9,7 +9,7 @@ GPT-6.3 Astra gathered photos and geodetic data, rebuilt Lublin's Old Town in 3D
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@jaron_michal](https://x.com/jaron_michal) |
-| Original post | 57k views · 354 likes · 17 reposts · 210 bookmarks · 36 replies (as of 2026-12-14) |
+| Original post | 65k views · 389 likes · 18 reposts · 224 bookmarks · 42 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -10,7 +10,7 @@ GPT-6.3 Astra (max) built a photorealistic, walkable first-person Three.js scene
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 160k views · 2.2k likes · 195 reposts · 2.2k bookmarks · 27 replies (as of 2026-12-14) |
+| Original post | 213k views · 2.8k likes · 265 reposts · 2.8k bookmarks · 36 replies (as of 2026-12-15) |
 
 ## Prompt
 

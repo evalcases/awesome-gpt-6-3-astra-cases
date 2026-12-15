@@ -9,7 +9,7 @@ An abstract filament-and-void short GPT-6.3 Astra made when asked how it feels t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@blueemi99](https://x.com/blueemi99) |
-| Original post | 79k views · 1.3k likes · 106 reposts · 609 bookmarks · 97 replies (as of 2026-12-14) |
+| Original post | 100k views · 1.6k likes · 127 reposts · 736 bookmarks · 113 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ DigitalGanon shares nine renders of a 3D reproduction of the 1900 Exposition Uni
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@DigitalGanon](https://x.com/DigitalGanon) |
-| Original post | 8.9k views · 116 likes · 3 reposts · 9 bookmarks · 14 replies (as of 2026-12-14) |
+| Original post | 9.6k views · 120 likes · 3 reposts · 9 bookmarks · 14 replies (as of 2026-12-15) |
 
 ## Output
 

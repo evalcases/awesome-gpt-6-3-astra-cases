@@ -9,7 +9,7 @@ A Fortnite-style Free Build sandbox the author says GPT-6.3 Astra rebuilt in Ass
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Amirobtw](https://x.com/Amirobtw) |
-| Original post | 230k views · 1.7k likes · 52 reposts · 576 bookmarks · 95 replies (as of 2026-12-14) |
+| Original post | 288k views · 2.1k likes · 65 reposts · 669 bookmarks · 109 replies (as of 2026-12-15) |
 
 ## Output
 

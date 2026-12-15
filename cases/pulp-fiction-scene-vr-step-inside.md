@@ -9,7 +9,7 @@ A spatial demo that turns a Pulp Fiction dance shot into a room-scale VR panel w
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@h4nkdog](https://x.com/h4nkdog) |
-| Original post | 103k views · 2.1k likes · 204 reposts · 1.4k bookmarks · 117 replies (as of 2026-12-14) |
+| Original post | 181k views · 2.9k likes · 288 reposts · 2k bookmarks · 159 replies (as of 2026-12-15) |
 
 ## Output
 

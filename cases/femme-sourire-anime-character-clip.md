@@ -9,7 +9,7 @@ A gothic-cute anime character clip the author says GPT-6.3 Astra made when asked
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@studio_yebisu](https://x.com/studio_yebisu) |
-| Original post | 119k views · 880 likes · 151 reposts · 147 bookmarks · 33 replies (as of 2026-12-14) |
+| Original post | 152k views · 944 likes · 165 reposts · 161 bookmarks · 33 replies (as of 2026-12-15) |
 
 ## Output
 

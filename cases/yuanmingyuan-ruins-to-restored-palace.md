@@ -9,7 +9,7 @@ A native 4K, 92.5-second coded 3D flythrough that restores the destroyed Old Sum
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Khazix0918](https://x.com/Khazix0918) |
-| Original post | 675k views · 6.1k likes · 630 reposts · 1.9k bookmarks · 480 replies (as of 2026-12-14) |
+| Original post | 1.9M views · 15k likes · 1.5k reposts · 4.3k bookmarks · 865 replies (as of 2026-12-15) |
 
 ## Output
 

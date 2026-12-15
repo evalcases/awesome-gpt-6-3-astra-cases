@@ -9,7 +9,7 @@ A 60-second coded 3D walk through Northern Song Kaifeng rebuilt from Zhang Zedua
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Khazix0918](https://x.com/Khazix0918) |
-| Original post | 35k views · 345 likes · 21 reposts · 86 bookmarks · 99 replies (as of 2026-12-14) |
+| Original post | 81k views · 750 likes · 65 reposts · 219 bookmarks · 131 replies (as of 2026-12-15) |
 
 ## Output
 

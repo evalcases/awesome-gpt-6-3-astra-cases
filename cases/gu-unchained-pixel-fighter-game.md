@@ -9,7 +9,7 @@ GU Unchained packs twelve fighters, five districts, and Pixel plus UNDEADZ modes
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@tMAIS0N](https://x.com/tMAIS0N) |
-| Original post | 3.4k views · 107 likes · 23 reposts · 4 bookmarks · 36 replies (as of 2026-12-14) |
+| Original post | 3.5k views · 107 likes · 23 reposts · 4 bookmarks · 36 replies (as of 2026-12-15) |
 
 ## Output
 

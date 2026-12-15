@@ -9,7 +9,7 @@ A playable Minecraft End Update world adds floating islands, four biomes, custom
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alwayspriyesh](https://x.com/alwayspriyesh) |
-| Original post | 3.6k views · 65 likes · 1 reposts · 3 bookmarks · 22 replies (as of 2026-12-14) |
+| Original post | 5.3k views · 73 likes · 1 reposts · 4 bookmarks · 23 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A visualized music piece where GPT-6.3 Astra wrote both the score and the equati
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ailker](https://x.com/ailker) |
-| Original post | 87k views · 239 likes · 26 reposts · 96 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 93k views · 286 likes · 33 reposts · 121 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 
