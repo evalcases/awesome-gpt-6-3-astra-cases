@@ -9,7 +9,7 @@ TypeNora finished a prototype situation commentary tool with an evaluation gauge
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@TypeNora](https://x.com/TypeNora) |
-| Original post | 3.3k views · 79 likes · 38 reposts · 11 bookmarks · 2 replies (as of 2026-12-14) |
+| Original post | 4.3k views · 91 likes · 44 reposts · 15 bookmarks · 3 replies (as of 2026-12-15) |
 
 ## Output
 

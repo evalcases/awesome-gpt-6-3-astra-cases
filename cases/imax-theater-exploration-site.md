@@ -9,7 +9,7 @@ IMAX_cinema made a site with GPT-6.3 Astra for walking around inside IMAX theate
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@IMAX_cinema](https://x.com/IMAX_cinema) |
-| Original post | 31k views · 393 likes · 72 reposts · 264 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 32k views · 394 likes · 72 reposts · 263 bookmarks · 6 replies (as of 2026-12-15) |
 
 ## Output
 

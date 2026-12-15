@@ -9,7 +9,7 @@ robbietilton gave astra 6.3 an image generated in Midjourney, and it modeled, te
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@robbietilton](https://x.com/robbietilton) |
-| Original post | 43k views · 1.2k likes · 65 reposts · 701 bookmarks · 46 replies (as of 2026-12-14) |
+| Original post | 46k views · 1.2k likes · 65 reposts · 704 bookmarks · 48 replies (as of 2026-12-15) |
 
 ## Output
 
