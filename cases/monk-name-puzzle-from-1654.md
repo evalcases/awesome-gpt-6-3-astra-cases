@@ -9,7 +9,7 @@ DannyIO used Astra 6.3 to solve a 372-year-old monk name puzzle and visualize it
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@DannyIO](https://x.com/DannyIO) |
-| Original post | 15k views · 89 likes · 7 reposts · 8 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 16k views · 93 likes · 6 reposts · 10 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 

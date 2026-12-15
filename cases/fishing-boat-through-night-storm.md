@@ -9,7 +9,7 @@ A single goal sent a fishing boat through a night storm into harbour in about 40
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@prasenx](https://x.com/prasenx) |
-| Original post | 130k views · 1.7k likes · 102 reposts · 1.1k bookmarks · 71 replies (as of 2026-12-15) |
+| Original post | 138k views · 1.8k likes · 105 reposts · 1.1k bookmarks · 76 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ tewy asked GPT-6.3 Astra to rebuild the Titanic as a walkable browser experience
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@tewy](https://x.com/tewy) |
-| Original post | 61k views · 693 likes · 55 reposts · 238 bookmarks · 63 replies (as of 2026-12-15) |
+| Original post | 61k views · 696 likes · 55 reposts · 237 bookmarks · 63 replies (as of 2026-12-15) |
 
 ## Output
 

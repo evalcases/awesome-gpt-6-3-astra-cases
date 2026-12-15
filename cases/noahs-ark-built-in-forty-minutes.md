@@ -9,7 +9,7 @@ XRXLukePark built Noah’s Ark in about forty minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@XRXLukePark](https://x.com/XRXLukePark) |
-| Original post | 16k views · 424 likes · 37 reposts · 63 bookmarks · 7 replies (as of 2026-12-15) |
+| Original post | 25k views · 568 likes · 45 reposts · 93 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

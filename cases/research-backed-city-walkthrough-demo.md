@@ -9,7 +9,7 @@ gavinpurcell asked GPT-6.3 Astra to research a topic and turn the findings into 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gavinpurcell](https://x.com/gavinpurcell) |
-| Original post | 15k views · 182 likes · 8 reposts · 99 bookmarks · 20 replies (as of 2026-12-15) |
+| Original post | 15k views · 184 likes · 9 reposts · 100 bookmarks · 21 replies (as of 2026-12-15) |
 
 ## Output
 
