@@ -9,7 +9,7 @@ A Log Horizon game was built in under 12 hours using anime episodes and a custom
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Arm4x](https://x.com/Arm4x) |
-| Original post | 136k views · 2.3k likes · 217 reposts · 920 bookmarks · 136 replies (as of 2026-12-14) |
+| Original post | 141k views · 2.3k likes · 220 reposts · 937 bookmarks · 136 replies (as of 2026-12-15) |
 
 ## Output
 

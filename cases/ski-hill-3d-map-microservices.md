@@ -9,7 +9,7 @@ A local ski hill snow app’s 3D map was improved and basically rebuilt as micro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@jmwind](https://x.com/jmwind) |
-| Original post | 37k views · 399 likes · 12 reposts · 292 bookmarks · 41 replies (as of 2026-12-14) |
+| Original post | 38k views · 406 likes · 13 reposts · 298 bookmarks · 42 replies (as of 2026-12-15) |
 
 ## Output
 
