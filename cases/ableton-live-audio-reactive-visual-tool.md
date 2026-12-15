@@ -9,7 +9,7 @@ A demo of an open-source real-time visual tool for Ableton Live: colorful fluid,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Voltaine1](https://x.com/Voltaine1) |
-| Original post | 2.7k views · 53 likes · 7 reposts · 45 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 7.8k views · 182 likes · 15 reposts · 144 bookmarks · 11 replies (as of 2026-12-15) |
 
 ## Output
 
