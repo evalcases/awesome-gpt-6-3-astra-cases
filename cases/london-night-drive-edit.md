@@ -9,7 +9,7 @@ A London night drive edit built by Astra 6.3, moving from the London Eye to the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@charliejhills](https://x.com/charliejhills) |
-| Original post | 3.5k views · 106 likes · 2 reposts · 91 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 4k views · 116 likes · 1 reposts · 101 bookmarks · 9 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A video piece titled "Hachioji, After the Last Class" made with GPT-6.3 Astra us
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@piano_lullaby](https://x.com/piano_lullaby) |
-| Original post | 6.7k views · 72 likes · 7 reposts · 42 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 8.4k views · 89 likes · 8 reposts · 45 bookmarks · 3 replies (as of 2026-12-15) |
 
 ## Output
 

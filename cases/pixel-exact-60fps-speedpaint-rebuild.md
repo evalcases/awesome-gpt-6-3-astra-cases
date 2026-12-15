@@ -9,7 +9,7 @@ A static illustration is reverse-engineered into a 60fps speedpaint that lands p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lkzxst](https://x.com/lkzxst) |
-| Original post | 73k views · 568 likes · 30 reposts · 469 bookmarks · 26 replies (as of 2026-12-14) |
+| Original post | 74k views · 578 likes · 31 reposts · 479 bookmarks · 26 replies (as of 2026-12-15) |
 
 ## Output
 

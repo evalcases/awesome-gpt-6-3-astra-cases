@@ -9,7 +9,7 @@ An open-world concept starts as an orange supercar on a sunny highway before tra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@jl19831113](https://x.com/jl19831113) |
-| Original post | 5.1k views · 70 likes · 10 reposts · 35 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 5.3k views · 72 likes · 10 reposts · 38 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Output
 

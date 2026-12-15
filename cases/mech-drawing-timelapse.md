@@ -9,7 +9,7 @@ A drawing timelapse test with GPT Astra 6.3, showing a green mech with a large c
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@PoruKima](https://x.com/PoruKima) |
-| Original post | 6.2k views · 428 likes · 45 reposts · 41 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 18k views · 1.1k likes · 116 reposts · 125 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

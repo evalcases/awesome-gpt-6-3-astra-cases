@@ -9,7 +9,7 @@ An optical illusion animation hidden in moving noise, made while playing around 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xaneri](https://x.com/0xaneri) |
-| Original post | 6k views · 47 likes · 5 reposts · 12 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 7.5k views · 56 likes · 5 reposts · 12 bookmarks · 3 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 'Precision Delivery' landing page with an orange delivery truck shown from sev
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@heyyashd](https://x.com/heyyashd) |
-| Original post | 7k views · 172 likes · 19 reposts · 140 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 18k views · 342 likes · 31 reposts · 330 bookmarks · 15 replies (as of 2026-12-15) |
 
 ## Output
 

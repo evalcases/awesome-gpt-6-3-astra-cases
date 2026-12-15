@@ -9,7 +9,7 @@ A low-poly 3D character holding a tablet, shown turning on a plain background, m
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@nusretuzman](https://x.com/nusretuzman) |
-| Original post | 3.9k views · 62 likes · 0 reposts · 2 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 5k views · 67 likes · 0 reposts · 2 bookmarks · 9 replies (as of 2026-12-15) |
 
 ## Output
 

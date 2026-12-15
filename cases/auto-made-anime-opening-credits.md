@@ -9,7 +9,7 @@ A 60-second full HD anime-style opening made automatically by GPT-Astra 6.3 in 2
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@aoki_tosh](https://x.com/aoki_tosh) |
-| Original post | 5.8k views · 142 likes · 10 reposts · 74 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 14k views · 199 likes · 17 reposts · 129 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 

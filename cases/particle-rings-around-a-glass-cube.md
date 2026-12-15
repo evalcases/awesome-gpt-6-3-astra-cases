@@ -9,7 +9,7 @@ A 3D particle animation of bright rings orbiting a transparent cube, captioned a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xAsta](https://x.com/0xAsta) |
-| Original post | 6k views · 117 likes · 20 reposts · 3 bookmarks · 20 replies (as of 2026-12-14) |
+| Original post | 7k views · 124 likes · 21 reposts · 4 bookmarks · 21 replies (as of 2026-12-15) |
 
 ## Output
 

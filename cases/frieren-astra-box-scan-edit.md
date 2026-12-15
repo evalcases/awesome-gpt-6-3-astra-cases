@@ -9,7 +9,7 @@ Astra thickens a Frieren-style desk scene so a GPT 6.3 Astra box is scanned to a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Vtuber7144](https://x.com/Vtuber7144) |
-| Original post | 2.6k views · 59 likes · 10 reposts · 6 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 2.8k views · 62 likes · 10 reposts · 7 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 
