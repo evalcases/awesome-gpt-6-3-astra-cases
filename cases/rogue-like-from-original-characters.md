@@ -9,7 +9,7 @@ KingBootoshi had Astra 6.3 build a rogue-like from original characters, and Astr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@KingBootoshi](https://x.com/KingBootoshi) |
-| Original post | 2.8k views · 57 likes · 2 reposts · 6 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 2.9k views · 58 likes · 3 reposts · 6 bookmarks · 8 replies (as of 2026-12-14) |
 
 ## Output
 

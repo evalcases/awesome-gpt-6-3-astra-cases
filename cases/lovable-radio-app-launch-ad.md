@@ -9,7 +9,7 @@ A Lovable ad made by GPT 6.3 Astra in about 10 minutes: kinetic typography, the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Henrik_wes](https://x.com/Henrik_wes) |
-| Original post | 15k views · 244 likes · 6 reposts · 151 bookmarks · 25 replies (as of 2026-12-14) |
+| Original post | 59k views · 903 likes · 22 reposts · 542 bookmarks · 68 replies (as of 2026-12-14) |
 
 ## Output
 

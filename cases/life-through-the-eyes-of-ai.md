@@ -9,7 +9,7 @@ Nik7517 asked GPT Astra 6.3 what life looks like through the eyes of AI.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Nik7517](https://x.com/Nik7517) |
-| Original post | 15k views · 216 likes · 26 reposts · 50 bookmarks · 17 replies (as of 2026-12-14) |
+| Original post | 15k views · 216 likes · 29 reposts · 51 bookmarks · 17 replies (as of 2026-12-14) |
 
 ## Output
 

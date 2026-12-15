@@ -9,7 +9,7 @@ A short video of a waterfall and a CRT monitor, made with GPT-6.3 Astra and WebG
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@_mtrx_](https://x.com/_mtrx_) |
-| Original post | 5.3k views · 39 likes · 3 reposts · 26 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 6.1k views · 45 likes · 4 reposts · 27 bookmarks · 7 replies (as of 2026-12-14) |
 
 ## Output
 
