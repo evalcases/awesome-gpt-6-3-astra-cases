@@ -13,9 +13,9 @@ tillythecoder asked GPT-6.3 Astra to build London, including ads on the Tube esc
 
 ## Output
 
-[![Walkable London with Tube Escalator Ads — watch on EvalCases](https://files.evalcases.com/cases/walkable-london-with-tube-ads/x-poster-8cf5182d378c.jpg)](https://www.evalcases.com/cases/walkable-london-with-tube-ads)
+[![Walkable London with Tube Escalator Ads](https://files.evalcases.com/cases/walkable-london-with-tube-ads/x-poster-8cf5182d378c.jpg)](https://www.evalcases.com/cases/walkable-london-with-tube-ads)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/walkable-london-with-tube-ads)
+[Output link](https://london-on-foot.tillythecoder.chatgpt.site/)
 
 ---
 [Original post](https://x.com/tillythecoder/status/2131866180247818506) by @tillythecoder · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/walkable-london-with-tube-ads)

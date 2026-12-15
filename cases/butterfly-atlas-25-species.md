@@ -13,9 +13,9 @@ DeryaTR_ built Butterfly Atlas with GPT-6.3 Astra, an interactive 3D field guide
 
 ## Output
 
-[![Butterfly Atlas, an Interactive 3D Field Guide to 25 Species — watch on EvalCases](../assets/butterfly-atlas-25-species.jpg)](https://www.evalcases.com/cases/butterfly-atlas-25-species)
+[![Butterfly Atlas, an Interactive 3D Field Guide to 25 Species](../assets/butterfly-atlas-25-species.jpg)](https://www.evalcases.com/cases/butterfly-atlas-25-species)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/butterfly-atlas-25-species)
+[Output link](https://astra-butterfly.vercel.app/)
 
 ---
 [Original post](https://x.com/DeryaTR_/status/2131924562853921185) by @DeryaTR_ · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/butterfly-atlas-25-species)

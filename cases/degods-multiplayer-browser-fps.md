@@ -13,9 +13,9 @@ A DeGods-themed multiplayer first-person shooter that runs in the browser, with 
 
 ## Output
 
-[![DeGods multiplayer browser FPS with proximity chat — watch on EvalCases](https://files.evalcases.com/cases/degods-multiplayer-browser-fps/x-poster-2c06db96dd77.jpg)](https://www.evalcases.com/cases/degods-multiplayer-browser-fps)
+[![DeGods multiplayer browser FPS with proximity chat](https://files.evalcases.com/cases/degods-multiplayer-browser-fps/x-poster-2c06db96dd77.jpg)](https://www.evalcases.com/cases/degods-multiplayer-browser-fps)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/degods-multiplayer-browser-fps)
+[Output link](https://pastagotsauce.com)
 
 **Note:** Via @pastagotsauce on X.
 

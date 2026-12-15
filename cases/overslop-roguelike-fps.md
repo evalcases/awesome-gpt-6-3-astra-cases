@@ -13,9 +13,9 @@ Gameplay of OVERSLOP, a roguelike FPS with colorful weapons, arenas and comic-st
 
 ## Output
 
-[![OVERSLOP roguelike FPS weekend project — watch on EvalCases](https://files.evalcases.com/cases/overslop-roguelike-fps/x-poster-879aaa499d07.jpg)](https://www.evalcases.com/cases/overslop-roguelike-fps)
+[![OVERSLOP roguelike FPS weekend project](https://files.evalcases.com/cases/overslop-roguelike-fps/x-poster-879aaa499d07.jpg)](https://www.evalcases.com/cases/overslop-roguelike-fps)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/overslop-roguelike-fps)
+[Output link](https://overslop.nathanschroeder.dev)
 
 **Note:** OVERSLOP roguelike FPS weekend project. Via @nater02 on X.
 

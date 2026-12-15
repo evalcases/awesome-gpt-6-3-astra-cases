@@ -13,9 +13,9 @@ MelihKarakelle shares a lunar module landing game made by Astra 6.3, with moon s
 
 ## Output
 
-[![Lunar Module Moon Landing Game with NASA Surface Data — watch on EvalCases](https://files.evalcases.com/cases/lunar-module-moon-landing-game/x-poster-c234a8d6434b.jpg)](https://www.evalcases.com/cases/lunar-module-moon-landing-game)
+[![Lunar Module Moon Landing Game with NASA Surface Data](https://files.evalcases.com/cases/lunar-module-moon-landing-game/x-poster-c234a8d6434b.jpg)](https://www.evalcases.com/cases/lunar-module-moon-landing-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/lunar-module-moon-landing-game)
+[Output link](https://games.melihkarakelle.com/selene/)
 
 ---
 [Original post](https://x.com/MelihKarakelle/status/2132017797848809979) by @MelihKarakelle · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/lunar-module-moon-landing-game)

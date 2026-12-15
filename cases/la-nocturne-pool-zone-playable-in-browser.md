@@ -13,9 +13,9 @@ Gameplay and scenes from the pool zone of "La Nocturne": a poolside villa exteri
 
 ## Output
 
-[!["La Nocturne" pool zone made playable in the browser — watch on EvalCases](https://files.evalcases.com/cases/la-nocturne-pool-zone-playable-in-browser/x-poster-65f90728f304.jpg)](https://www.evalcases.com/cases/la-nocturne-pool-zone-playable-in-browser)
+[!["La Nocturne" pool zone made playable in the browser](https://files.evalcases.com/cases/la-nocturne-pool-zone-playable-in-browser/x-poster-65f90728f304.jpg)](https://www.evalcases.com/cases/la-nocturne-pool-zone-playable-in-browser)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/la-nocturne-pool-zone-playable-in-browser)
+[Output link](https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne)
 
 **Note:** "La Nocturne" pool zone made playable in the browser. Via @Dimillian on X.
 

@@ -13,13 +13,9 @@ A recreation of the ferry ride between Slussen and Djurgården in Stockholm.
 
 ## Output
 
-[![Stockholm ferry ride from Slussen to Djurgården — watch on EvalCases](https://files.evalcases.com/cases/stockholm-ferry-ride-recreation/x-poster-36d1cddbccbd.jpg)](https://www.evalcases.com/cases/stockholm-ferry-ride-recreation)
+[![Stockholm ferry ride from Slussen to Djurgården](https://files.evalcases.com/cases/stockholm-ferry-ride-recreation/x-poster-36d1cddbccbd.jpg)](https://www.evalcases.com/cases/stockholm-ferry-ride-recreation)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/stockholm-ferry-ride-recreation)
-
-[![Stockholm ferry ride from Slussen to Djurgården](https://files.evalcases.com/cases/stockholm-ferry-ride-recreation/x-image-b944fc3ea0f1.jpg)](https://www.evalcases.com/cases/stockholm-ferry-ride-recreation)
-
-[![Stockholm ferry ride from Slussen to Djurgården](https://files.evalcases.com/cases/stockholm-ferry-ride-recreation/x-image-2-10bdefff981e.jpg)](https://www.evalcases.com/cases/stockholm-ferry-ride-recreation)
+[Output link](https://linje82.erik496369.chatgpt.site/)
 
 **Note:** Via @valross2 on X; Slussen–Djurgården ferry.
 

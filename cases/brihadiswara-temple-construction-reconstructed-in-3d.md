@@ -13,9 +13,9 @@ A 3D reconstruction of the Brihadiswara temple: the carved tower, foundation sto
 
 ## Output
 
-[![Brihadiswara temple construction reconstructed in 3D in Blender — watch on EvalCases](https://files.evalcases.com/cases/brihadiswara-temple-construction-reconstructed-in-3d/x-poster-480c1e89704d.jpg)](https://www.evalcases.com/cases/brihadiswara-temple-construction-reconstructed-in-3d)
+[![Brihadiswara temple construction reconstructed in 3D in Blender](https://files.evalcases.com/cases/brihadiswara-temple-construction-reconstructed-in-3d/x-poster-480c1e89704d.jpg)](https://www.evalcases.com/cases/brihadiswara-temple-construction-reconstructed-in-3d)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/brihadiswara-temple-construction-reconstructed-in-3d)
+[Output link](https://samarth777.github.io/brihadiswara/)
 
 **Note:** Brihadiswara temple construction reconstructed in 3D in Blender. Via @SamarthP6 on X.
 

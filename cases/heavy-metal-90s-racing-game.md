@@ -13,9 +13,9 @@ A neon racing game with a purple sports car speeding through a city at night, a 
 
 ## Output
 
-[![Fast-paced racing game based on heavy metal and 90s aesthetics — watch on EvalCases](https://files.evalcases.com/cases/heavy-metal-90s-racing-game/x-poster-3487fd9416e8.jpg)](https://www.evalcases.com/cases/heavy-metal-90s-racing-game)
+[![Fast-paced racing game based on heavy metal and 90s aesthetics](https://files.evalcases.com/cases/heavy-metal-90s-racing-game/x-poster-3487fd9416e8.jpg)](https://www.evalcases.com/cases/heavy-metal-90s-racing-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/heavy-metal-90s-racing-game)
+[Output link](https://hellrally-by-jav.vercel.app/)
 
 **Note:** Fast-paced racing game based on heavy metal and 90s aesthetics. Via @javpixel_art on X.
 

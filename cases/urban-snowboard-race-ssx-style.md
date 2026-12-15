@@ -13,9 +13,9 @@ A browser SSX-style race: a rider in a red jacket noseslides a city slope lined 
 
 ## Output
 
-[![Snowboarder racing an urban sunset course — watch on EvalCases](https://files.evalcases.com/cases/urban-snowboard-race-ssx-style/x-poster-e98e5f8fe37a.jpg)](https://www.evalcases.com/cases/urban-snowboard-race-ssx-style)
+[![Snowboarder racing an urban sunset course](https://files.evalcases.com/cases/urban-snowboard-race-ssx-style/x-poster-e98e5f8fe37a.jpg)](https://www.evalcases.com/cases/urban-snowboard-race-ssx-style)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/urban-snowboard-race-ssx-style)
+[Output link](https://gpt-tricky.captions-9844.chatgpt.site)
 
 **Note:** Via @sirlifehacker on X; SSX Tricky recreation in Three.js.
 

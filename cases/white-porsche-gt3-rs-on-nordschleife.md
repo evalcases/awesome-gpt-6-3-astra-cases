@@ -13,9 +13,9 @@ Rear view of a white Porsche 911 GT3 RS speeding along the Nordschleife at 118 k
 
 ## Output
 
-[![White Porsche 911 GT3 RS on the Nordschleife — watch on EvalCases](https://files.evalcases.com/cases/white-porsche-gt3-rs-on-nordschleife/x-poster-cd6602e1dc98.jpg)](https://www.evalcases.com/cases/white-porsche-gt3-rs-on-nordschleife)
+[![White Porsche 911 GT3 RS on the Nordschleife](https://files.evalcases.com/cases/white-porsche-gt3-rs-on-nordschleife/x-poster-cd6602e1dc98.jpg)](https://www.evalcases.com/cases/white-porsche-gt3-rs-on-nordschleife)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/white-porsche-gt3-rs-on-nordschleife)
+[Output link](https://nordschleife-time-attack.davidiach.chatgpt.site/)
 
 **Note:** Via @davidiach on X; Nordschleife racing simulator prompted from a phone.
 

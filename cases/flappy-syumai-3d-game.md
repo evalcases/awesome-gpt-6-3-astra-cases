@@ -13,9 +13,9 @@ Flappy Syumai 3D, a colorful 3D flappy-style game that GPT-6.3 Astra made for th
 
 ## Output
 
-[![Flappy Syumai 3D game made overnight — watch on EvalCases](https://files.evalcases.com/cases/flappy-syumai-3d-game/x-poster-867e13ab0f7f.jpg)](https://www.evalcases.com/cases/flappy-syumai-3d-game)
+[![Flappy Syumai 3D game made overnight](https://files.evalcases.com/cases/flappy-syumai-3d-game/x-poster-867e13ab0f7f.jpg)](https://www.evalcases.com/cases/flappy-syumai-3d-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/flappy-syumai-3d-game)
+[Output link](https://flappy3d.syum.ai/)
 
 **Note:** Via @__syumai on X.
 

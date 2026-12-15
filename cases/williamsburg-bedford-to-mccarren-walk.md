@@ -13,9 +13,9 @@ ghosttyped had Astra 6.3 in persist mode use three.js to make Williamsburg from 
 
 ## Output
 
-[![Walk from Bedford Ave Station to McCarren in Williamsburg — watch on EvalCases](https://files.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk/x-poster-99f31013edf4.jpg)](https://www.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk)
+[![Walk from Bedford Ave Station to McCarren in Williamsburg](https://files.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk/x-poster-99f31013edf4.jpg)](https://www.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk)
+[Output link](https://gta-williamsburg.ghosttyped.chatgpt.site/)
 
 ---
 [Original post](https://x.com/ghosttyped/status/2131874414576726046) by @ghosttyped · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/williamsburg-bedford-to-mccarren-walk)

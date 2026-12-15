@@ -13,9 +13,9 @@ Web3Niels built an interactive lo-fi website with GPT-6.3 Astra where you can ch
 
 ## Output
 
-[![Interactive Lo-Fi Website with Weather, Songs and a Focus Timer — watch on EvalCases](https://files.evalcases.com/cases/interactive-lofi-website/x-poster-30fe53edcac1.jpg)](https://www.evalcases.com/cases/interactive-lofi-website)
+[![Interactive Lo-Fi Website with Weather, Songs and a Focus Timer](https://files.evalcases.com/cases/interactive-lofi-website/x-poster-30fe53edcac1.jpg)](https://www.evalcases.com/cases/interactive-lofi-website)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/interactive-lofi-website)
+[Output link](https://midnight-kyoto.web3niels.chatgpt.site/)
 
 ---
 [Original post](https://x.com/Web3Niels/status/2131924022531133711) by @Web3Niels · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/interactive-lofi-website)

@@ -13,9 +13,9 @@ ryolu_ made a real-time browser scene of Sun Moon Lake in Taiwan with GPT-6.3 As
 
 ## Output
 
-[![Real-Time WebGPU Scene of Sun Moon Lake with Rain and Sunset — watch on EvalCases](https://files.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene/x-poster-e0162069ae02.jpg)](https://www.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene)
+[![Real-Time WebGPU Scene of Sun Moon Lake with Rain and Sunset](https://files.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene/x-poster-e0162069ae02.jpg)](https://www.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene)
+[Output link](https://lake.ryo.lu)
 
 ---
 [Original post](https://x.com/ryolu_/status/2131953317786083708) by @ryolu_ · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/sun-moon-lake-realtime-webgpu-scene)

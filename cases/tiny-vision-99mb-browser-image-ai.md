@@ -13,9 +13,9 @@ A text-to-image model squeezed into 99MB that runs entirely in the browser, buil
 
 ## Output
 
-[![Tiny Vision 99MB browser image AI — watch on EvalCases](https://files.evalcases.com/cases/tiny-vision-99mb-browser-image-ai/x-poster-c00e7b8390c1.jpg)](https://www.evalcases.com/cases/tiny-vision-99mb-browser-image-ai)
+[![Tiny Vision 99MB browser image AI](https://files.evalcases.com/cases/tiny-vision-99mb-browser-image-ai/x-poster-c00e7b8390c1.jpg)](https://www.evalcases.com/cases/tiny-vision-99mb-browser-image-ai)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/tiny-vision-99mb-browser-image-ai)
+[Output link](https://tinyvision.andrewmayne.com)
 
 **Note:** Via @AndrewMayne on X.
 

@@ -13,9 +13,9 @@ A Fortnite-style Free Build sandbox the author says GPT-6.3 Astra rebuilt in Ass
 
 ## Output
 
-[![Fortnite-like Free Build game in Assembly and C++ — watch on EvalCases](https://files.evalcases.com/cases/fortsembly-fortnite-like-free-build/x-poster-40c647b93341.jpg)](https://www.evalcases.com/cases/fortsembly-fortnite-like-free-build)
+[![Fortnite-like Free Build game in Assembly and C++](https://files.evalcases.com/cases/fortsembly-fortnite-like-free-build/x-poster-40c647b93341.jpg)](https://www.evalcases.com/cases/fortsembly-fortnite-like-free-build)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/fortsembly-fortnite-like-free-build)
+[Output link](https://fortsembly.a-miro.com/)
 
 **Note:** Via @Amirobtw on X; Assembly and C++; about 3 hours.
 

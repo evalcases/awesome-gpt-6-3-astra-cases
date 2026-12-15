@@ -13,9 +13,9 @@ A few hours with Astra produced Rubcraft, a prettier Minecraft-like world instal
 
 ## Output
 
-[![Rubcraft prettier Minecraft-style world — watch on EvalCases](https://files.evalcases.com/cases/rubcraft-prettier-minecraft-pwa/x-poster-2382ca8d0dc4.jpg)](https://www.evalcases.com/cases/rubcraft-prettier-minecraft-pwa)
+[![Rubcraft prettier Minecraft-style world](https://files.evalcases.com/cases/rubcraft-prettier-minecraft-pwa/x-poster-2382ca8d0dc4.jpg)](https://www.evalcases.com/cases/rubcraft-prettier-minecraft-pwa)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rubcraft-prettier-minecraft-pwa)
+[Output link](https://lazyluigi.github.io/Rubcraft/)
 
 **Note:** Via @theLazyLuigi on X.
 

@@ -13,9 +13,9 @@ Summit Valley is a ski-resort tycoon with designed runs, first-person skiing, an
 
 ## Output
 
-[![Summit Valley Ski Resort Tycoon — watch on EvalCases](https://files.evalcases.com/cases/summit-valley-ski-resort-tycoon/x-poster-adc00f6386f4.jpg)](https://www.evalcases.com/cases/summit-valley-ski-resort-tycoon)
+[![Summit Valley Ski Resort Tycoon](https://files.evalcases.com/cases/summit-valley-ski-resort-tycoon/x-poster-adc00f6386f4.jpg)](https://www.evalcases.com/cases/summit-valley-ski-resort-tycoon)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/summit-valley-ski-resort-tycoon)
+[Output link](https://summit-valley.vercel.app/)
 
 ---
 [Original post](https://x.com/nateliason/status/2131740942574973122) by @nateliason · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/summit-valley-ski-resort-tycoon)

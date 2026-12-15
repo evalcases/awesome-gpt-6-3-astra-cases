@@ -13,9 +13,9 @@ A phone-ready racing game called SkyRift was one-shotted in twenty-nine minutes.
 
 ## Output
 
-[![SkyRift Phone Racing Game One-Shotted in Twenty-Nine Minutes — watch on EvalCases](https://files.evalcases.com/cases/skyrift-phone-racing-oneshot/x-poster-1bb2cbbad442.jpg)](https://www.evalcases.com/cases/skyrift-phone-racing-oneshot)
+[![SkyRift Phone Racing Game One-Shotted in Twenty-Nine Minutes](https://files.evalcases.com/cases/skyrift-phone-racing-oneshot/x-poster-1bb2cbbad442.jpg)](https://www.evalcases.com/cases/skyrift-phone-racing-oneshot)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/skyrift-phone-racing-oneshot)
+[Output link](https://www.astrocade.com/s/KcKHjOFiUR)
 
 ---
 [Original post](https://x.com/PlayAstrocade/status/2131795096723206491) by @PlayAstrocade · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/skyrift-phone-racing-oneshot)

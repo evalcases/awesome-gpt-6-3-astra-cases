@@ -13,13 +13,9 @@ IMAX_cinema made a site with GPT-6.3 Astra for walking around inside IMAX theate
 
 ## Output
 
-[![IMAX Theater Exploration Site — watch on EvalCases](https://files.evalcases.com/cases/imax-theater-exploration-site/x-poster-35dd80649777.jpg)](https://www.evalcases.com/cases/imax-theater-exploration-site)
+[![IMAX Theater Exploration Site](https://files.evalcases.com/cases/imax-theater-exploration-site/x-poster-35dd80649777.jpg)](https://www.evalcases.com/cases/imax-theater-exploration-site)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/imax-theater-exploration-site)
-
-[![IMAX Theater Exploration Site](https://files.evalcases.com/cases/imax-theater-exploration-site/x-image-41c12eb35ec4.jpg)](https://www.evalcases.com/cases/imax-theater-exploration-site)
-
-[![IMAX Theater Exploration Site](https://files.evalcases.com/cases/imax-theater-exploration-site/x-image-2-a50e8cb8e8ff.jpg)](https://www.evalcases.com/cases/imax-theater-exploration-site)
+[Output link](https://imax-seat-view-jp.spicyadage9.chatgpt.site/)
 
 ---
 [Original post](https://x.com/IMAX_cinema/status/2131909783947280497) by @IMAX_cinema · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/imax-theater-exploration-site)

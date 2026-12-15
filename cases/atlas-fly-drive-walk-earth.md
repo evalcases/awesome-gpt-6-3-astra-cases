@@ -13,9 +13,9 @@ Atlas, a game built in about 48 hours where you can fly, drive or walk anywhere 
 
 ## Output
 
-[![Atlas lets you fly, drive or walk anywhere on Earth — watch on EvalCases](https://files.evalcases.com/cases/atlas-fly-drive-walk-earth/x-poster-483f1d0fcdec.jpg)](https://www.evalcases.com/cases/atlas-fly-drive-walk-earth)
+[![Atlas lets you fly, drive or walk anywhere on Earth](https://files.evalcases.com/cases/atlas-fly-drive-walk-earth/x-poster-483f1d0fcdec.jpg)](https://www.evalcases.com/cases/atlas-fly-drive-walk-earth)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/atlas-fly-drive-walk-earth)
+[Output link](https://atlas-by-talkaboutdesign.designhunt.chatgpt.site)
 
 **Note:** Via @talkaboutdesign on X.
 

@@ -13,9 +13,9 @@ Shotmaker, a browser basketball game with 1v1, 2v2 and 3v3 streetball and custom
 
 ## Output
 
-[![Shotmaker browser basketball game for 1v1 to 3v3 streetball — watch on EvalCases](https://files.evalcases.com/cases/shotmaker-browser-basketball-game/x-poster-be9cf000a35f.jpg)](https://www.evalcases.com/cases/shotmaker-browser-basketball-game)
+[![Shotmaker browser basketball game for 1v1 to 3v3 streetball](https://files.evalcases.com/cases/shotmaker-browser-basketball-game/x-poster-be9cf000a35f.jpg)](https://www.evalcases.com/cases/shotmaker-browser-basketball-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/shotmaker-browser-basketball-game)
+[Output link](https://three-point-club-shotmaker.vercel.app/)
 
 **Note:** Via @DeryaTR_ on X.
 

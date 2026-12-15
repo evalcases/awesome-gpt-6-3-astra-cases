@@ -13,9 +13,9 @@ Bodycam-framed night soccer pitch with players near the goal and a REC BODYCAM o
 
 ## Output
 
-[![Night pitch bodycam football training — watch on EvalCases](https://files.evalcases.com/cases/night-pitch-bodycam-football-training/x-poster-f71016187cee.jpg)](https://www.evalcases.com/cases/night-pitch-bodycam-football-training)
+[![Night pitch bodycam football training](https://files.evalcases.com/cases/night-pitch-bodycam-football-training/x-poster-f71016187cee.jpg)](https://www.evalcases.com/cases/night-pitch-bodycam-football-training)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/night-pitch-bodycam-football-training)
+[Output link](https://training-by-jav.vercel.app/)
 
 **Note:** Via @javpixel_art on X; browser football Training built with Astra and three.js.
 

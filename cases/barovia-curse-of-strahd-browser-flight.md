@@ -13,9 +13,9 @@ A photo of a Curse of Strahd map became a flyable 140+ km² Barovia running in t
 
 ## Output
 
-[![Hundred-Forty-Square-Kilometer Barovia Browser Flight From a Book Map — watch on EvalCases](https://files.evalcases.com/cases/barovia-curse-of-strahd-browser-flight/x-poster-3c8f1da17660.jpg)](https://www.evalcases.com/cases/barovia-curse-of-strahd-browser-flight)
+[![Hundred-Forty-Square-Kilometer Barovia Browser Flight From a Book Map](https://files.evalcases.com/cases/barovia-curse-of-strahd-browser-flight/x-poster-3c8f1da17660.jpg)](https://www.evalcases.com/cases/barovia-curse-of-strahd-browser-flight)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/barovia-curse-of-strahd-browser-flight)
+[Output link](https://lazyluigi.github.io/BaroviAstra/)
 
 ---
 [Original post](https://x.com/theLazyLuigi/status/2131795643161252294) by @theLazyLuigi · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/barovia-curse-of-strahd-browser-flight)

@@ -13,9 +13,9 @@ A native Mac Swift+Metal app rendering a 2.2M-cell human lung atlas UMAP with ge
 
 ## Output
 
-[![Cellglass lung atlas UMAP viewer — watch on EvalCases](https://files.evalcases.com/cases/cellglass-lung-atlas-umap-viewer/x-poster-fd09f4c2adc9.jpg)](https://www.evalcases.com/cases/cellglass-lung-atlas-umap-viewer)
+[![Cellglass lung atlas UMAP viewer](https://files.evalcases.com/cases/cellglass-lung-atlas-umap-viewer/x-poster-fd09f4c2adc9.jpg)](https://www.evalcases.com/cases/cellglass-lung-atlas-umap-viewer)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/cellglass-lung-atlas-umap-viewer)
+[Output link](https://arshamg.com/cellglass)
 
 **Note:** Via @arshamg_ on X.
 

@@ -13,9 +13,9 @@ An apartment metaverse made by GPT 6.3-Astra in two prompts: furnished rooms suc
 
 ## Output
 
-[![Multiplayer apartment metaverse with realistic humans and voice chat — watch on EvalCases](https://files.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat/x-poster-53f1e51da6a7.jpg)](https://www.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat)
+[![Multiplayer apartment metaverse with realistic humans and voice chat](https://files.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat/x-poster-53f1e51da6a7.jpg)](https://www.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat)
+[Output link](https://astrahouse.vercel.app)
 
 ---
 [Original post](https://x.com/robiot/status/2132244201215873196) by @robiot · added to EvalCases on 2026-12-14 · [View on evalcases.com](https://www.evalcases.com/cases/multiplayer-apartment-metaverse-voice-chat)

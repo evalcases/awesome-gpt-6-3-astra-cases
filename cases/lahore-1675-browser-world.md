@@ -13,9 +13,9 @@ A browser 3D world of Mughal Lahore in 1675 where you can ride an elephant, expl
 
 ## Output
 
-[![Playable 1675 Lahore browser world with elephant rides — watch on EvalCases](https://files.evalcases.com/cases/lahore-1675-browser-world/x-poster-4e5e1d0abe8b.jpg)](https://www.evalcases.com/cases/lahore-1675-browser-world)
+[![Playable 1675 Lahore browser world with elephant rides](https://files.evalcases.com/cases/lahore-1675-browser-world/x-poster-4e5e1d0abe8b.jpg)](https://www.evalcases.com/cases/lahore-1675-browser-world)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/lahore-1675-browser-world)
+[Output link](https://lahore1675.com)
 
 **Note:** Via @hammadtariq on X; playable browser world of 1675 Lahore.
 

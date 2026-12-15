@@ -13,9 +13,9 @@ angelbrodin one-shotted an indie game called Eternity Mart that also made its ow
 
 ## Output
 
-[![Eternity Mart Indie Game With Its Own Trailer — watch on EvalCases](https://files.evalcases.com/cases/eternity-mart-indie-game-and-trailer/x-poster-ab0a4d599182.jpg)](https://www.evalcases.com/cases/eternity-mart-indie-game-and-trailer)
+[![Eternity Mart Indie Game With Its Own Trailer](https://files.evalcases.com/cases/eternity-mart-indie-game-and-trailer/x-poster-ab0a4d599182.jpg)](https://www.evalcases.com/cases/eternity-mart-indie-game-and-trailer)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/eternity-mart-indie-game-and-trailer)
+[Output link](https://eternity-mart-night-shift.openai.chatgpt.site)
 
 ---
 [Original post](https://x.com/angelbrodin/status/2131849794754908369) by @angelbrodin · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/eternity-mart-indie-game-and-trailer)

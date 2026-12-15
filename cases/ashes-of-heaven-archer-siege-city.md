@@ -13,15 +13,9 @@ Massive desert siege: red-banner archers and siege towers assault a white-walled
 
 ## Output
 
-[![Archers besieging a golden-domed city — watch on EvalCases](https://files.evalcases.com/cases/ashes-of-heaven-archer-siege-city/x-poster-61678a994ca7.jpg)](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
+[![Archers besieging a golden-domed city](https://files.evalcases.com/cases/ashes-of-heaven-archer-siege-city/x-poster-61678a994ca7.jpg)](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
-
-[![Archers besieging a golden-domed city](https://files.evalcases.com/cases/ashes-of-heaven-archer-siege-city/x-image-ee473e8e5013.jpg)](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
-
-[![Archers besieging a golden-domed city](https://files.evalcases.com/cases/ashes-of-heaven-archer-siege-city/x-image-2-730f879c1cb2.jpg)](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
-
-[![Archers besieging a golden-domed city](https://files.evalcases.com/cases/ashes-of-heaven-archer-siege-city/x-image-3-7711d8155289.jpg)](https://www.evalcases.com/cases/ashes-of-heaven-archer-siege-city)
+[Output link](https://sael.net/siege)
 
 **Note:** Via @RyanSael on X; one HTML file Ashes of Heaven siege demo.
 

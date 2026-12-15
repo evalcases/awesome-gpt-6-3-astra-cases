@@ -13,9 +13,9 @@ An interactive 3D retelling of The Little Prince in Persian and English, where y
 
 ## Output
 
-[![Interactive 3D Little Prince story in Persian and English — watch on EvalCases](https://files.evalcases.com/cases/little-prince-interactive-3d-story/x-poster-75549e86de87.jpg)](https://www.evalcases.com/cases/little-prince-interactive-3d-story)
+[![Interactive 3D Little Prince story in Persian and English](https://files.evalcases.com/cases/little-prince-interactive-3d-story/x-poster-75549e86de87.jpg)](https://www.evalcases.com/cases/little-prince-interactive-3d-story)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/little-prince-interactive-3d-story)
+[Output link](https://little-prince-journey.amirhossein693.chatgpt.site/)
 
 **Note:** Via @amirhossein693 on X.
 

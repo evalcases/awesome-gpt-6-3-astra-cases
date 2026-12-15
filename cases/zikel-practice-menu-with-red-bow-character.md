@@ -15,6 +15,8 @@ AION2 Zikel practice screen: difficulty and movement settings beside a character
 
 [![Zikel practice menu with red-bow character](https://files.evalcases.com/cases/zikel-practice-menu-with-red-bow-character/x-image-68f476c383ae.jpg)](https://www.evalcases.com/cases/zikel-practice-menu-with-red-bow-character)
 
+[Output link](https://zikel-practice.saketya.chatgpt.site/)
+
 **Note:** Via @sakepon_diary on X; second Astra build, a Zikel practice tool.
 
 ---

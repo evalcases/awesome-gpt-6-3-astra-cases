@@ -13,9 +13,9 @@ A red-and-black tugboat with lit cabin windows pushes through turquoise storm se
 
 ## Output
 
-[![Red tugboat in storm waves under god rays — watch on EvalCases](https://files.evalcases.com/cases/red-tugboat-in-stormy-god-rays/x-poster-7b3f857d0a17.jpg)](https://www.evalcases.com/cases/red-tugboat-in-stormy-god-rays)
+[![Red tugboat in storm waves under god rays](https://files.evalcases.com/cases/red-tugboat-in-stormy-god-rays/x-poster-7b3f857d0a17.jpg)](https://www.evalcases.com/cases/red-tugboat-in-stormy-god-rays)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/red-tugboat-in-stormy-god-rays)
+[Output link](https://storm-passage.pages.dev)
 
 **Note:** Via @0xGoldTooth on X; storm tugboat playable scene.
 

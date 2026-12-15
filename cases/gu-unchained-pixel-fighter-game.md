@@ -13,9 +13,9 @@ GU Unchained packs twelve fighters, five districts, and Pixel plus UNDEADZ modes
 
 ## Output
 
-[![GU Unchained Pixel Fighter Game — watch on EvalCases](https://files.evalcases.com/cases/gu-unchained-pixel-fighter-game/x-poster-21d6d66d03ca.jpg)](https://www.evalcases.com/cases/gu-unchained-pixel-fighter-game)
+[![GU Unchained Pixel Fighter Game](https://files.evalcases.com/cases/gu-unchained-pixel-fighter-game/x-poster-21d6d66d03ca.jpg)](https://www.evalcases.com/cases/gu-unchained-pixel-fighter-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/gu-unchained-pixel-fighter-game)
+[Output link](https://gu-unchained.vercel.app/)
 
 ---
 [Original post](https://x.com/tMAIS0N/status/2131760428476928465) by @tMAIS0N · added to EvalCases on 2026-12-13 · [View on evalcases.com](https://www.evalcases.com/cases/gu-unchained-pixel-fighter-game)
