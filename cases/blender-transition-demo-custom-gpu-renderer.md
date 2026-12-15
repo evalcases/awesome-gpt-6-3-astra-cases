@@ -9,7 +9,7 @@ lemomo_ai asked GPT 6.3 Astra for a transition demo; it built a 3D world in Blen
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lemomo_ai](https://x.com/lemomo_ai) |
-| Original post | 8.1k views · 47 likes · 6 reposts · 10 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 8.4k views · 47 likes · 6 reposts · 11 bookmarks · 21 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ op7418 had GPT-6.3 Astra cut a promo trailer for a game demo.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@op7418](https://x.com/op7418) |
-| Original post | 6.7k views · 24 likes · 0 reposts · 4 bookmarks · 27 replies (as of 2026-12-14) |
+| Original post | 6.9k views · 24 likes · 0 reposts · 4 bookmarks · 27 replies (as of 2026-12-15) |
 
 ## Output
 

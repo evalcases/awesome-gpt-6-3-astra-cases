@@ -9,7 +9,7 @@ minoaimino asked GPT-6.3 Astra only to make a walk-through Japanese town, and 30
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@minoaimino](https://x.com/minoaimino) |
-| Original post | 13k views · 205 likes · 16 reposts · 77 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 14k views · 207 likes · 16 reposts · 79 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 
