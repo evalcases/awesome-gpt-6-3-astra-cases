@@ -9,7 +9,7 @@ A Castle in the Sky style short is written in C++ in about thirteen minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@LanzhiAI](https://x.com/LanzhiAI) |
-| Original post | 29k views · 154 likes · 12 reposts · 124 bookmarks · 46 replies (as of 2026-12-14) |
+| Original post | 29k views · 155 likes · 12 reposts · 125 bookmarks · 47 replies (as of 2026-12-15) |
 
 ## Output
 

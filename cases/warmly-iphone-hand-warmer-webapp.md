@@ -16,6 +16,8 @@ A minimalist Safari web app that warms a phone with CPU workers and a WebGL2 sha
 
 [![Warmly Safari web app that heats an iPhone on purpose](https://files.evalcases.com/cases/warmly-iphone-hand-warmer-webapp/x-image-9c108022de17.jpg)](https://www.evalcases.com/cases/warmly-iphone-hand-warmer-webapp)
 
+[Output link](https://warmly.webly.site/)
+
 **Note:** Via @tokifyi on X; Safari web app with WebGL2 heater shader.
 
 ---
