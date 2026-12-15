@@ -9,7 +9,7 @@ A desktop tool for viewing and analyzing complex-valued SAR data with tilt-shift
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 16k views · 306 likes · 20 reposts · 118 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 23k views · 341 likes · 23 reposts · 133 bookmarks · 13 replies (as of 2026-12-15) |
 
 ## Output
 

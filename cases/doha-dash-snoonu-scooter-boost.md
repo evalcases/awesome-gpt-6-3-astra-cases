@@ -9,7 +9,7 @@ Cel-shaded delivery scooter with Snoonu box boosts down Corniche Street under a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 34k views · 68 likes · 5 reposts · 44 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 91k views · 109 likes · 7 reposts · 76 bookmarks · 10 replies (as of 2026-12-15) |
 
 ## Output
 

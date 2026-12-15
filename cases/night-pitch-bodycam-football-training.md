@@ -9,7 +9,7 @@ Bodycam-framed night soccer pitch with players near the goal and a REC BODYCAM o
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 130 likes · 13 reposts · 167 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 40k views · 390 likes · 30 reposts · 432 bookmarks · 22 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Split screen of the same pirate-ship-in-storm task: Fable 5.2 left (mostly empty
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.2k views · 49 likes · 3 reposts · 7 bookmarks · 9 replies (as of 2026-12-14) |
+| Original post | 18k views · 80 likes · 3 reposts · 19 bookmarks · 11 replies (as of 2026-12-15) |
 
 ## Side-by-side output
 

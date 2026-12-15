@@ -9,7 +9,7 @@ A travel-style video about Saudi Arabia made while trying a new generation workf
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 23k views · 215 likes · 8 reposts · 217 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 81k views · 615 likes · 19 reposts · 585 bookmarks · 31 replies (as of 2026-12-15) |
 
 ## Output
 

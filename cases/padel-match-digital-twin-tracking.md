@@ -9,7 +9,7 @@ A padel broadcast is rebuilt as a digital twin with tracked players, 3D court, a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@erik_kokalj](https://x.com/erik_kokalj) |
-| Original post | 26k views · 328 likes · 18 reposts · 298 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 26k views · 332 likes · 19 reposts · 301 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

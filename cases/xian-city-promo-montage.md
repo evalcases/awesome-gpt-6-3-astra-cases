@@ -9,7 +9,7 @@ A one-pass promotional montage of Xi'an landmarks and streets.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 24k views · 96 likes · 14 reposts · 44 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 35k views · 140 likes · 19 reposts · 67 bookmarks · 28 replies (as of 2026-12-15) |
 
 ## Output
 

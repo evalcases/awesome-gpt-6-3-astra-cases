@@ -9,7 +9,7 @@ A top-down look through aligned circular floor openings forming a deep trash chu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 14k views · 1.1k likes · 37 reposts · 26 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 16k views · 1.3k likes · 41 reposts · 33 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Output
 

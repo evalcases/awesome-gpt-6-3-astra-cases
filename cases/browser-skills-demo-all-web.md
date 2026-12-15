@@ -9,7 +9,7 @@ A skills-driven demo that runs wholly in the browser without a separate desktop 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 23k views · 691 likes · 28 reposts · 277 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 29k views · 822 likes · 39 reposts · 347 bookmarks · 23 replies (as of 2026-12-15) |
 
 ## Output
 

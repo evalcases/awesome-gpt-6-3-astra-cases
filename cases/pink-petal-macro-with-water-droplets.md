@@ -9,7 +9,7 @@ An extreme close-up of a pale pink petal veined with cream, dotted with sharp wa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 402 likes · 5 reposts · 160 bookmarks · 27 replies (as of 2026-12-14) |
+| Original post | 18k views · 561 likes · 13 reposts · 239 bookmarks · 36 replies (as of 2026-12-15) |
 
 ## Output
 

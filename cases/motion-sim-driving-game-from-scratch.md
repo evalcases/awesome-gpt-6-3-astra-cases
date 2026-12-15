@@ -9,7 +9,7 @@ A motion-simulator driving game made from scratch, including drivers written to 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@bijanbowen](https://x.com/bijanbowen) |
-| Original post | 6.5k views · 290 likes · 8 reposts · 27 bookmarks · 30 replies (as of 2026-12-14) |
+| Original post | 9.6k views · 319 likes · 8 reposts · 35 bookmarks · 31 replies (as of 2026-12-15) |
 
 ## Output
 

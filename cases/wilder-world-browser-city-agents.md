@@ -9,7 +9,7 @@ A browser version of the Wilder World city, moved from Unreal with Blender, Thre
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@real_n3o](https://x.com/real_n3o) |
-| Original post | 6.6k views · 127 likes · 23 reposts · 23 bookmarks · 20 replies (as of 2026-12-14) |
+| Original post | 17k views · 214 likes · 47 reposts · 47 bookmarks · 36 replies (as of 2026-12-15) |
 
 ## Output
 

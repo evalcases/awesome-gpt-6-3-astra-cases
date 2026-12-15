@@ -9,7 +9,7 @@ A launch video for Four and OpenFour made in 15 minutes, with glowing green logo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@covachong](https://x.com/covachong) |
-| Original post | 11k views · 106 likes · 2 reposts · 0 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 11k views · 137 likes · 1 reposts · 1 bookmarks · 14 replies (as of 2026-12-15) |
 
 ## Prompt
 

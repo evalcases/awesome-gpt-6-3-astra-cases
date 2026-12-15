@@ -9,7 +9,7 @@ A stylized owl character in T-pose with a red-gold scarf, shown with its UV atla
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 15k views · 208 likes · 16 reposts · 96 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 20k views · 266 likes · 20 reposts · 142 bookmarks · 5 replies (as of 2026-12-15) |
 
 ## Output
 

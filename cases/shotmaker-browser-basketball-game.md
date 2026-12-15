@@ -9,7 +9,7 @@ Shotmaker, a browser basketball game with 1v1, 2v2 and 3v3 streetball and custom
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@DeryaTR_](https://x.com/DeryaTR_) |
-| Original post | 6.5k views · 57 likes · 4 reposts · 22 bookmarks · 10 replies (as of 2026-12-14) |
+| Original post | 11k views · 86 likes · 5 reposts · 34 bookmarks · 14 replies (as of 2026-12-15) |
 
 ## Output
 

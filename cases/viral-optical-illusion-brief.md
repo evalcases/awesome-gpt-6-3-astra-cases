@@ -9,7 +9,7 @@ A viral optical illusion animation made of colored noise, where a hidden shape i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@skwp](https://x.com/skwp) |
-| Original post | 5.1k views · 51 likes · 0 reposts · 10 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 6.1k views · 59 likes · 2 reposts · 11 bookmarks · 5 replies (as of 2026-12-15) |
 
 ## Output
 

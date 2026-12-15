@@ -9,7 +9,7 @@ An anime girl with magenta bob hair, cat-ear beanie and cream sweater standing b
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 18k views · 381 likes · 11 reposts · 167 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 37k views · 546 likes · 24 reposts · 272 bookmarks · 24 replies (as of 2026-12-15) |
 
 ## Output
 

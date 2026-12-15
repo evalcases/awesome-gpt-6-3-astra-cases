@@ -9,7 +9,7 @@ A cyberpunk game prototype built in a few hours with Blender and Unreal Engine, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@everestchris6](https://x.com/everestchris6) |
-| Original post | 9.6k views · 156 likes · 13 reposts · 156 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 22k views · 300 likes · 17 reposts · 314 bookmarks · 19 replies (as of 2026-12-15) |
 
 ## Output
 

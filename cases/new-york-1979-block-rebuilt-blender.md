@@ -9,7 +9,7 @@ A New York street block rebuilt in Blender from one faded 1979 photo, with cabs 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@DarkFactorr](https://x.com/DarkFactorr) |
-| Original post | 6k views · 67 likes · 14 reposts · 47 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 10k views · 104 likes · 16 reposts · 73 bookmarks · 5 replies (as of 2026-12-15) |
 
 ## Output
 

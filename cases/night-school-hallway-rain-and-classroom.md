@@ -9,7 +9,7 @@ Rainy Japanese school corridor at night: shoe rack, umbrellas, and warm light fr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 15k views · 277 likes · 18 reposts · 127 bookmarks · 20 replies (as of 2026-12-14) |
+| Original post | 23k views · 406 likes · 19 reposts · 199 bookmarks · 22 replies (as of 2026-12-15) |
 
 ## Output
 

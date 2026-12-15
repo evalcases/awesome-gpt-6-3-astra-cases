@@ -9,7 +9,7 @@ Damp reddish maple leaf rests on weathered wood beside dark water under dim twil
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 24k views · 127 likes · 8 reposts · 49 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 68k views · 387 likes · 17 reposts · 135 bookmarks · 31 replies (as of 2026-12-15) |
 
 ## Output
 

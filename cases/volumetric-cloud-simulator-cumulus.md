@@ -9,7 +9,7 @@ Three.js volumetric cloud tool showing a dense white cumulus bank with Japanese 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.8k views · 265 likes · 8 reposts · 156 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 16k views · 416 likes · 16 reposts · 231 bookmarks · 5 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Three men around a Palantir-branded conference table; the center figure spreads 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 13k views · 589 likes · 38 reposts · 180 bookmarks · 17 replies (as of 2026-12-14) |
+| Original post | 22k views · 888 likes · 63 reposts · 259 bookmarks · 21 replies (as of 2026-12-15) |
 
 ## Output
 

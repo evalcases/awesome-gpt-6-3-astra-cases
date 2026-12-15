@@ -9,7 +9,7 @@ A 3D rebuild of the proteasome—the cell's protein shredder—from raw microsco
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 17k views · 207 likes · 36 reposts · 125 bookmarks · 18 replies (as of 2026-12-14) |
+| Original post | 19k views · 245 likes · 43 reposts · 141 bookmarks · 20 replies (as of 2026-12-15) |
 
 ## Output
 

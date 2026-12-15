@@ -9,7 +9,7 @@ A brand design for Cape, shown as a video of brand boards, logos and mockups; th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jrgarciadev](https://x.com/jrgarciadev) |
-| Original post | 6.1k views · 111 likes · 5 reposts · 94 bookmarks · 10 replies (as of 2026-12-14) |
+| Original post | 7.2k views · 126 likes · 5 reposts · 112 bookmarks · 13 replies (as of 2026-12-15) |
 
 ## Output
 

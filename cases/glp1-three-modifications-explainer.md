@@ -9,7 +9,7 @@ An animated explainer on how three modifications made GLP-1 a $35 billion-a-year
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@DrSamuelBHume](https://x.com/DrSamuelBHume) |
-| Original post | 5.2k views · 36 likes · 8 reposts · 27 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 5.7k views · 37 likes · 8 reposts · 27 bookmarks · 5 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A recreation of the ferry ride between Slussen and Djurgården in Stockholm.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 18k views · 98 likes · 4 reposts · 50 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 32k views · 171 likes · 6 reposts · 90 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

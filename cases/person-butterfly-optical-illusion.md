@@ -9,7 +9,7 @@ An optical illusion animation in which a person, a butterfly and a 3D shape hidd
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@evgenia_vibes](https://x.com/evgenia_vibes) |
-| Original post | 6.7k views · 59 likes · 3 reposts · 38 bookmarks · 17 replies (as of 2026-12-14) |
+| Original post | 8.7k views · 68 likes · 4 reposts · 45 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

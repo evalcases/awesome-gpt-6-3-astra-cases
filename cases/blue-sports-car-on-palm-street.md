@@ -9,7 +9,7 @@ An in-engine shot of a light-blue rear-wing coupe on a sunny palm-lined street i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 14k views · 303 likes · 18 reposts · 99 bookmarks · 39 replies (as of 2026-12-14) |
+| Original post | 21k views · 373 likes · 23 reposts · 135 bookmarks · 48 replies (as of 2026-12-15) |
 
 ## Output
 

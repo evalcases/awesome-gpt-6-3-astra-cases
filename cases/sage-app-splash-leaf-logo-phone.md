@@ -9,7 +9,7 @@ Phone mockup of the Sage splash screen: glassy multicolor leaf mark above a 0% p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.8k views · 139 likes · 11 reposts · 142 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 18k views · 228 likes · 14 reposts · 258 bookmarks · 13 replies (as of 2026-12-15) |
 
 ## Output
 

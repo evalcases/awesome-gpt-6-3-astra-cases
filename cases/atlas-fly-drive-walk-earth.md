@@ -9,7 +9,7 @@ Atlas, a game built in about 48 hours where you can fly, drive or walk anywhere 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@talkaboutdesign](https://x.com/talkaboutdesign) |
-| Original post | 5.9k views · 33 likes · 4 reposts · 24 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 12k views · 56 likes · 5 reposts · 41 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

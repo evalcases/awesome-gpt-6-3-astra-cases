@@ -9,7 +9,7 @@ A lyric motion music video for the song 'Hanasanaide', with all visuals made in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@akakuma0219](https://x.com/akakuma0219) |
-| Original post | 5.9k views · 110 likes · 7 reposts · 83 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 8.3k views · 161 likes · 14 reposts · 102 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 

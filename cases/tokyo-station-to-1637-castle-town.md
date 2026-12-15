@@ -9,7 +9,7 @@ Aerial modern Tokyo Station district cuts to a 1637 castle town of dark roofs be
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 8.1k views · 80 likes · 1 reposts · 26 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 14k views · 121 likes · 3 reposts · 56 bookmarks · 6 replies (as of 2026-12-15) |
 
 ## Output
 

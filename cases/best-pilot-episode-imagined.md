@@ -9,7 +9,7 @@ An animated pilot episode in a cartoon style, with a boy and a station worker at
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gabriel1](https://x.com/gabriel1) |
-| Original post | 11k views · 97 likes · 1 reposts · 35 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 32k views · 244 likes · 9 reposts · 111 bookmarks · 42 replies (as of 2026-12-15) |
 
 ## Output
 

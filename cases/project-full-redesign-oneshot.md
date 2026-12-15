@@ -9,7 +9,7 @@ A full redesign of one of the author's projects, done in one shot by Astra 6.3, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@orcdev](https://x.com/orcdev) |
-| Original post | 4.6k views · 61 likes · 0 reposts · 16 bookmarks · 11 replies (as of 2026-12-14) |
+| Original post | 5k views · 65 likes · 0 reposts · 17 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

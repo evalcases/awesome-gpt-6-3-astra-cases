@@ -9,7 +9,7 @@ A spectacle the author calls their most impressive AI output so far, made entire
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 14k views · 357 likes · 34 reposts · 68 bookmarks · 16 replies (as of 2026-12-14) |
+| Original post | 16k views · 417 likes · 38 reposts · 82 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

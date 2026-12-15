@@ -9,7 +9,7 @@ A 3D apartment model and floor plans produced from a plain horizontal video of t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@enginozoren](https://x.com/enginozoren) |
-| Original post | 8.8k views · 47 likes · 0 reposts · 35 bookmarks · 5 replies (as of 2026-12-14) |
+| Original post | 32k views · 137 likes · 6 reposts · 149 bookmarks · 9 replies (as of 2026-12-15) |
 
 ## Output
 

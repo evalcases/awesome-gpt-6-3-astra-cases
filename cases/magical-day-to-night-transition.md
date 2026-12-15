@@ -9,7 +9,7 @@ A short animation that flips a scene between bright day and dark night with a ma
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 17k views · 327 likes · 4 reposts · 140 bookmarks · 10 replies (as of 2026-12-14) |
+| Original post | 22k views · 399 likes · 6 reposts · 171 bookmarks · 12 replies (as of 2026-12-15) |
 
 ## Output
 

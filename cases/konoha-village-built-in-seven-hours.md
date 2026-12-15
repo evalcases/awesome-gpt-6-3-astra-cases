@@ -9,7 +9,7 @@ A 3D recreation of Konoha, the hidden leaf village, with streets, shops, a bridg
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@riyadinhoo_](https://x.com/riyadinhoo_) |
-| Original post | 6.7k views · 128 likes · 8 reposts · 20 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 82k views · 1.6k likes · 110 reposts · 278 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A poetic interface interaction that switches between light mode and dark mode, b
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@gizakdag](https://x.com/gizakdag) |
-| Original post | 5.9k views · 62 likes · 2 reposts · 13 bookmarks · 2 replies (as of 2026-12-14) |
+| Original post | 8.1k views · 76 likes · 2 reposts · 16 bookmarks · 4 replies (as of 2026-12-15) |
 
 ## Output
 
