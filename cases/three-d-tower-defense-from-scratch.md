@@ -9,7 +9,7 @@ alexcooldev built an entire 3D tower defense game from scratch.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexcooldev](https://x.com/alexcooldev) |
-| Original post | 36k views · 499 likes · 28 reposts · 340 bookmarks · 40 replies (as of 2026-12-14) |
+| Original post | 39k views · 508 likes · 28 reposts · 351 bookmarks · 40 replies (as of 2026-12-15) |
 
 ## Output
 

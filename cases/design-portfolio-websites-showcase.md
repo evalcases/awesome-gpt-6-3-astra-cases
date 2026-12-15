@@ -9,7 +9,7 @@ athrix_codes posts "it's done bro" with a video touring design websites such as 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@athrix_codes](https://x.com/athrix_codes) |
-| Original post | 22k views · 663 likes · 24 reposts · 641 bookmarks · 15 replies (as of 2026-12-14) |
+| Original post | 29k views · 909 likes · 39 reposts · 859 bookmarks · 16 replies (as of 2026-12-15) |
 
 ## Output
 

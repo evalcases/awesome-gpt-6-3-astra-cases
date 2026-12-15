@@ -9,7 +9,7 @@ eliott__mogenet built the entire set of a next short film in about three hours.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@eliott__mogenet](https://x.com/eliott__mogenet) |
-| Original post | 5.1k views · 94 likes · 5 reposts · 95 bookmarks · 27 replies (as of 2026-12-14) |
+| Original post | 5.4k views · 101 likes · 6 reposts · 96 bookmarks · 28 replies (as of 2026-12-15) |
 
 ## Output
 

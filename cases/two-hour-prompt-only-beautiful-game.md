@@ -9,7 +9,7 @@ condzxyz made a beautiful game in two hours using only free internet models via 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@condzxyz](https://x.com/condzxyz) |
-| Original post | 163k views · 1.1k likes · 65 reposts · 444 bookmarks · 80 replies (as of 2026-12-14) |
+| Original post | 285k views · 1.2k likes · 70 reposts · 500 bookmarks · 106 replies (as of 2026-12-15) |
 
 ## Output
 

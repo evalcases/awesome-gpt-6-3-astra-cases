@@ -9,7 +9,7 @@ MelihKarakelle shares a lunar module landing game made by Astra 6.3, with moon s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MelihKarakelle](https://x.com/MelihKarakelle) |
-| Original post | 8.5k views · 63 likes · 5 reposts · 23 bookmarks · 6 replies (as of 2026-12-14) |
+| Original post | 13k views · 72 likes · 7 reposts · 25 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Output
 
