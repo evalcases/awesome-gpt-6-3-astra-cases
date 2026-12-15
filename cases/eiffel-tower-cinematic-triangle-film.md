@@ -9,7 +9,7 @@ A short cinematic film of a 3.8-million-triangle Eiffel Tower model, pushed thro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@VaibhavLab](https://x.com/VaibhavLab) |
-| Original post | 2.6k views · 58 likes · 2 reposts · 3 bookmarks · 44 replies (as of 2026-12-14) |
+| Original post | 2.8k views · 58 likes · 2 reposts · 3 bookmarks · 44 replies (as of 2026-12-15) |
 
 ## Output
 

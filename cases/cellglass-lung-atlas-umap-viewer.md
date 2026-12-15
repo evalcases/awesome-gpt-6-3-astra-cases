@@ -9,7 +9,7 @@ A native Mac Swift+Metal app rendering a 2.2M-cell human lung atlas UMAP with ge
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@arshamg_](https://x.com/arshamg_) |
-| Original post | 7.1k views · 123 likes · 14 reposts · 75 bookmarks · 10 replies (as of 2026-12-14) |
+| Original post | 21k views · 306 likes · 38 reposts · 208 bookmarks · 21 replies (as of 2026-12-15) |
 
 ## Output
 

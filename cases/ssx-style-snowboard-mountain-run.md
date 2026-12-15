@@ -9,7 +9,7 @@ SSX Tricky-style mountain snowboard run built with GPT-6.3 Astra, shown as a sti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kloss_xyz](https://x.com/kloss_xyz) |
-| Original post | 3.8k views · 53 likes · 0 reposts · 10 bookmarks · 17 replies (as of 2026-12-14) |
+| Original post | 4.7k views · 58 likes · 0 reposts · 10 bookmarks · 17 replies (as of 2026-12-15) |
 
 ## Output
 

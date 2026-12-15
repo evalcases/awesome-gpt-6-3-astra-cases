@@ -9,7 +9,7 @@ A grid of nine soft UI cards—calendar, weather, music, chat and more—showcas
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@felixleezd](https://x.com/felixleezd) |
-| Original post | 4.5k views · 105 likes · 4 reposts · 72 bookmarks · 4 replies (as of 2026-12-14) |
+| Original post | 7.1k views · 152 likes · 8 reposts · 119 bookmarks · 8 replies (as of 2026-12-15) |
 
 ## Output
 

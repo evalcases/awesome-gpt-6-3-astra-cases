@@ -9,7 +9,7 @@ A robot PCB disassembles in 3D into chip, memory, camera and battery with eight 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xKapri](https://x.com/0xKapri) |
-| Original post | 3.9k views · 95 likes · 12 reposts · 57 bookmarks · 16 replies (as of 2026-12-14) |
+| Original post | 6.8k views · 137 likes · 15 reposts · 82 bookmarks · 18 replies (as of 2026-12-15) |
 
 ## Output
 

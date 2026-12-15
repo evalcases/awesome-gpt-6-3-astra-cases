@@ -9,7 +9,7 @@ A 36-second one-take of a fictional 1981 Tokyo camera shop synced to a passing t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@KanaWorks_AI](https://x.com/KanaWorks_AI) |
-| Original post | 2.7k views · 44 likes · 10 reposts · 28 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 3.4k views · 56 likes · 12 reposts · 36 bookmarks · 3 replies (as of 2026-12-15) |
 
 ## Output
 

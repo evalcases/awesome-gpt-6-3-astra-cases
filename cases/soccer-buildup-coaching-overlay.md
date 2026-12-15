@@ -9,7 +9,7 @@ FC match footage turned into a coaching cut: build-up phase, controller overlay 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nizimarr](https://x.com/nizimarr) |
-| Original post | 10k views · 91 likes · 9 reposts · 71 bookmarks · 2 replies (as of 2026-12-14) |
+| Original post | 19k views · 132 likes · 12 reposts · 108 bookmarks · 3 replies (as of 2026-12-15) |
 
 ## Output
 

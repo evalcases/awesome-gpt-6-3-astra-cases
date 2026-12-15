@@ -9,7 +9,7 @@ A bright anime-styled village of curly red roofs, a great tree, stream and sheep
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@NymkinGame](https://x.com/NymkinGame) |
-| Original post | 4.1k views · 131 likes · 7 reposts · 58 bookmarks · 12 replies (as of 2026-12-14) |
+| Original post | 7.4k views · 190 likes · 11 reposts · 89 bookmarks · 16 replies (as of 2026-12-15) |
 
 ## Output
 

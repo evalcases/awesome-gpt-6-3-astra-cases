@@ -9,7 +9,7 @@ A browser Three.js game: burning vehicles, volumetric fog, radcats and schizopos
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@10xdegendev](https://x.com/10xdegendev) |
-| Original post | 3.4k views · 113 likes · 12 reposts · 5 bookmarks · 24 replies (as of 2026-12-14) |
+| Original post | 5.6k views · 135 likes · 14 reposts · 11 bookmarks · 25 replies (as of 2026-12-15) |
 
 ## Output
 

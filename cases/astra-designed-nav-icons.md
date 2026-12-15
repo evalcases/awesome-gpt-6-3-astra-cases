@@ -9,7 +9,7 @@ Navigation icons designed by GPT Astra 6.3, shown live on the site.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@alexgilev](https://x.com/alexgilev) |
-| Original post | 2.7k views · 42 likes · 1 reposts · 36 bookmarks · 1 replies (as of 2026-12-14) |
+| Original post | 4.1k views · 62 likes · 2 reposts · 51 bookmarks · 2 replies (as of 2026-12-15) |
 
 ## Output
 
