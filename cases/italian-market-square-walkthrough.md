@@ -9,7 +9,7 @@ A photoreal Italian market square includes a live 24mm viewfinder UI and smooth 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@HamidoAI1](https://x.com/HamidoAI1) |
-| Original post | 17k views · 218 likes · 29 reposts · 199 bookmarks · 14 replies (as of 2026-12-16) |
+| Original post | 18k views · 219 likes · 29 reposts · 201 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 
