@@ -9,7 +9,7 @@ Player tracking data generation was tested on a 4K60 HDR ESPN feed, with visible
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@neilmjohnson](https://x.com/neilmjohnson) |
-| Original post | 25k views · 269 likes · 9 reposts · 279 bookmarks · 7 replies (as of 2026-12-15) |
+| Original post | 26k views · 269 likes · 9 reposts · 278 bookmarks · 7 replies (as of 2026-12-16) |
 
 ## Output
 
