@@ -9,7 +9,7 @@ ryolu_ made a real-time browser scene of Sun Moon Lake in Taiwan with GPT-6.3 As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ryolu_](https://x.com/ryolu_) |
-| Original post | 44k views · 956 likes · 38 reposts · 261 bookmarks · 62 replies (as of 2026-12-15) |
+| Original post | 57k views · 980 likes · 38 reposts · 274 bookmarks · 63 replies (as of 2026-12-16) |
 
 ## Output
 

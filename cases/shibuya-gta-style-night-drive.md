@@ -9,7 +9,7 @@ SuguruKun_ai used GPT-6.3 Astra in persistent mode for about 6 hours to build a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@SuguruKun_ai](https://x.com/SuguruKun_ai) |
-| Original post | 167k views · 1.2k likes · 117 reposts · 1.3k bookmarks · 27 replies (as of 2026-12-15) |
+| Original post | 170k views · 1.3k likes · 118 reposts · 1.3k bookmarks · 27 replies (as of 2026-12-16) |
 
 ## Output
 

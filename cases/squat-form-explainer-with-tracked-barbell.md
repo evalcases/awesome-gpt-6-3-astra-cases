@@ -9,7 +9,7 @@ aoiwhale_fit used GPT-6.3 Astra to make a squat form explainer with barbell path
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@aoiwhale_fit](https://x.com/aoiwhale_fit) |
-| Original post | 7.2k views · 20 likes · 2 reposts · 13 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 7.2k views · 20 likes · 2 reposts · 13 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 
