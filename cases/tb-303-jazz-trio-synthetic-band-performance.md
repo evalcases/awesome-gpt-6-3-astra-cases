@@ -9,7 +9,7 @@ A black-and-white music video of the TB-303 Jazz Trio, a 100% synthetic jazz ban
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cocktailpeanut](https://x.com/cocktailpeanut) |
-| Original post | 9.7k views · 61 likes · 3 reposts · 50 bookmarks · 11 replies (as of 2026-12-15) |
+| Original post | 21k views · 80 likes · 8 reposts · 67 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 

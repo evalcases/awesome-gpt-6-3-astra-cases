@@ -9,7 +9,7 @@ A video of a shape that reads as Bouba from the front, a rounded blob, and as Ki
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@archived_videos](https://x.com/archived_videos) |
-| Original post | 6k views · 87 likes · 2 reposts · 10 bookmarks · 13 replies (as of 2026-12-15) |
+| Original post | 407k views · 189 likes · 11 reposts · 38 bookmarks · 41 replies (as of 2026-12-16) |
 
 ## Output
 

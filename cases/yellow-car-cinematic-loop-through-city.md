@@ -9,7 +9,7 @@ A cinematic loop of a yellow car speeding and drifting through city streets, sho
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AmirMushich](https://x.com/AmirMushich) |
-| Original post | 8.8k views · 172 likes · 12 reposts · 182 bookmarks · 10 replies (as of 2026-12-15) |
+| Original post | 27k views · 378 likes · 28 reposts · 440 bookmarks · 15 replies (as of 2026-12-16) |
 
 ## Output
 

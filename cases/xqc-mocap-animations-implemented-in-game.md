@@ -9,7 +9,7 @@ A stream clip: xQc swings a sword and staff in a mocap suit, with labels such as
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AkademiksTV](https://x.com/AkademiksTV) |
-| Original post | 6.7k views · 35 likes · 1 reposts · 6 bookmarks · 1 replies (as of 2026-12-15) |
+| Original post | 9k views · 50 likes · 3 reposts · 10 bookmarks · 1 replies (as of 2026-12-16) |
 
 ## Output
 

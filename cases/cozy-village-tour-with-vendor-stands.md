@@ -9,7 +9,7 @@ A tour of a cozy village game: grassy hills, market stalls with striped awnings,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@NymkinGame](https://x.com/NymkinGame) |
-| Original post | 6.6k views · 204 likes · 15 reposts · 109 bookmarks · 14 replies (as of 2026-12-15) |
+| Original post | 9.3k views · 259 likes · 21 reposts · 142 bookmarks · 22 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 3D reconstruction of the Brihadiswara temple: the carved tower, foundation sto
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@SamarthP6](https://x.com/SamarthP6) |
-| Original post | 8.7k views · 207 likes · 19 reposts · 95 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 13k views · 323 likes · 29 reposts · 153 bookmarks · 9 replies (as of 2026-12-16) |
 
 ## Output
 

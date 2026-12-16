@@ -9,7 +9,7 @@ A playable construction-style sim that starts as a data center build and expands
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@PSInvestor](https://x.com/PSInvestor) |
-| Original post | 5.9k views · 9 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 6.9k views · 9 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Prompt
 
