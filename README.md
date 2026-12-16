@@ -945,8 +945,8 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one-prompt-astra-showcase"><img src="assets/thumbs/one-prompt-astra-showcase.jpg" width="200" alt="One-prompt Astra showcase"></a><br><a href="cases/one-prompt-astra-showcase.md">One-prompt Astra showcase</a> · 👍 23</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/game-demo-promo-trailer"><img src="assets/thumbs/game-demo-promo-trailer.jpg" width="200" alt="Promo Trailer Cut for a Game Demo"></a><br><a href="cases/game-demo-promo-trailer.md">Promo Trailer Cut for a Game Demo</a> · 👍 24</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/notre-dame-after-2019-fire"><img src="assets/thumbs/notre-dame-after-2019-fire.jpg" width="200" alt="Notre-Dame de Paris Recreated After the 2019 Fire"></a><br><a href="cases/notre-dame-after-2019-fire.md">Notre-Dame de Paris Recreated After the 2019 Fire</a> · 👍 18</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/game-demo-promo-trailer"><img src="assets/thumbs/game-demo-promo-trailer.jpg" width="200" alt="Promo Trailer Cut for a Game Demo"></a><br><a href="cases/game-demo-promo-trailer.md">Promo Trailer Cut for a Game Demo</a> · 👍 24</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/space-elevator-blender-reproduction"><img src="assets/thumbs/space-elevator-blender-reproduction.jpg" width="200" alt="Space Elevator Blender Reproduction Verified Locally"></a><br><a href="cases/space-elevator-blender-reproduction.md">Space Elevator Blender Reproduction Verified Locally</a> · 👍 17</td>
 </tr>
 <tr>
