@@ -9,7 +9,7 @@ kikanbou_dob had GPT-6.3 Astra create a short RPG Maker piece, leaving the chara
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kikanbou_dob](https://x.com/kikanbou_dob) |
-| Original post | 6.3k views · 70 likes · 6 reposts · 35 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 6.4k views · 71 likes · 6 reposts · 35 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 

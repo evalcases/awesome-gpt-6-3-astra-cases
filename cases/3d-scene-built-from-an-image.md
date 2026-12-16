@@ -9,7 +9,7 @@ chuhang1122 asked Astra 6.3 to build a full 3D scene from an image and explain t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@chuhang1122](https://x.com/chuhang1122) |
-| Original post | 69k views · 97 likes · 6 reposts · 35 bookmarks · 3 replies (as of 2026-12-15) |
+| Original post | 81k views · 109 likes · 6 reposts · 38 bookmarks · 3 replies (as of 2026-12-16) |
 
 ## Output
 
