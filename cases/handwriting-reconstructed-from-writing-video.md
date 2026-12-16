@@ -9,7 +9,7 @@ A split video: on the left a woman writes on paper, on the right the reconstruct
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@kucharmartin_](https://x.com/kucharmartin_) |
-| Original post | 4.8k views · 71 likes · 4 reposts · 3 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 6k views · 93 likes · 6 reposts · 4 bookmarks · 2 replies (as of 2026-12-16) |
 
 ## Output
 

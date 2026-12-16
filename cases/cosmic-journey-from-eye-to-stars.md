@@ -9,7 +9,7 @@ A cinematic sequence: an extreme close-up of eyes, the sun, a colorful nebula, a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@pradeepXkapoor](https://x.com/pradeepXkapoor) |
-| Original post | 8.7k views · 153 likes · 6 reposts · 124 bookmarks · 11 replies (as of 2026-12-15) |
+| Original post | 12k views · 212 likes · 10 reposts · 155 bookmarks · 13 replies (as of 2026-12-16) |
 
 ## Output
 

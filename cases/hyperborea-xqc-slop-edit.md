@@ -9,7 +9,7 @@ A fast edit mixing a streamer (xQc) on camera with neon graphics, text overlays 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@samisa_btc](https://x.com/samisa_btc) |
-| Original post | 5.5k views · 171 likes · 15 reposts · 34 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 9.9k views · 335 likes · 27 reposts · 74 bookmarks · 12 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A side-by-side video: the left labeled DeepSeek v4.1 Flash 1214 and the right la
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@camperaigg](https://x.com/camperaigg) |
-| Original post | 5.2k views · 42 likes · 2 reposts · 6 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 8.7k views · 64 likes · 3 reposts · 9 bookmarks · 13 replies (as of 2026-12-16) |
 
 ## Side-by-side output
 
