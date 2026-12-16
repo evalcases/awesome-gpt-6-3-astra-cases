@@ -9,7 +9,7 @@ A turntable-style video showing the wireframe topology of a hard-surface armored
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@hectorVFX](https://x.com/hectorVFX) |
-| Original post | 8.6k views · 130 likes · 2 reposts · 73 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 11k views · 149 likes · 4 reposts · 86 bookmarks · 18 replies (as of 2026-12-16) |
 
 ## Output
 

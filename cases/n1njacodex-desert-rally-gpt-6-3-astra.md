@@ -9,7 +9,7 @@ Desert rally game built with GPT-6.3 Astra around a Tripo-made truck model.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@N1njaCodex](https://x.com/N1njaCodex) |
-| Original post | 31k views · 162 likes · 21 reposts · 81 bookmarks · 23 replies (as of 2026-12-15) |
+| Original post | 32k views · 162 likes · 21 reposts · 81 bookmarks · 23 replies (as of 2026-12-16) |
 
 ## Output
 
