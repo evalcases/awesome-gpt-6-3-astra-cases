@@ -10,7 +10,7 @@ A video labeled GPT-6.3 Astra - Blender comparing two attempts at the same figur
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@ignattoo](https://x.com/ignattoo) |
-| Original post | 15k views · 87 likes · 7 reposts · 138 bookmarks · 5 replies (as of 2026-12-15) |
+| Original post | 18k views · 106 likes · 8 reposts · 170 bookmarks · 5 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A commercial-style video: a black screen with "120 BPM", a woman running up stai
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Glitch_Master0](https://x.com/Glitch_Master0) |
-| Original post | 5.3k views · 44 likes · 9 reposts · 46 bookmarks · 12 replies (as of 2026-12-15) |
+| Original post | 6k views · 52 likes · 9 reposts · 52 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 

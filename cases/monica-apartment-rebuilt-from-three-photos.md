@@ -9,7 +9,7 @@ A camera tour through a stylized 3D rebuild of Monica's apartment from Friends: 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Almorgand](https://x.com/Almorgand) |
-| Original post | 4.2k views · 82 likes · 4 reposts · 66 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 4.9k views · 92 likes · 5 reposts · 77 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Output
 

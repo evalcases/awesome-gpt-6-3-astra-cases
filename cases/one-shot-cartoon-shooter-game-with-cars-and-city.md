@@ -10,7 +10,7 @@ Gameplay of a colorful cartoon first-person shooter: the player holds a weapon o
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | One-shot |
 | Author | [@rfleury](https://x.com/rfleury) |
-| Original post | 42k views · 1.2k likes · 56 reposts · 81 bookmarks · 119 replies (as of 2026-12-15) |
+| Original post | 61k views · 1.4k likes · 68 reposts · 106 bookmarks · 148 replies (as of 2026-12-16) |
 
 ## Output
 
