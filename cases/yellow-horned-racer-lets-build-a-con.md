@@ -9,7 +9,7 @@ A yellow winged Roblox-style racer with horns and a caption overlay saying Let's
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 11k views · 131 likes · 4 reposts · 29 bookmarks · 38 replies (as of 2026-12-15) |
+| Original post | 14k views · 140 likes · 4 reposts · 31 bookmarks · 41 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Neo's room from The Matrix recreated as a browser 3D scene with Three.js, CC0 te
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 22k views · 679 likes · 52 reposts · 649 bookmarks · 28 replies (as of 2026-12-15) |
+| Original post | 24k views · 704 likes · 55 reposts · 687 bookmarks · 31 replies (as of 2026-12-16) |
 
 ## Output
 

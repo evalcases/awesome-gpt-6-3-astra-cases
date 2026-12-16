@@ -9,7 +9,7 @@ A screen recording of a driving game in a GTA-style city, with a code editor or 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@firlamaol](https://x.com/firlamaol) |
-| Original post | 11k views · 76 likes · 2 reposts · 20 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 16k views · 101 likes · 1 reposts · 27 bookmarks · 10 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Side-by-side frog bicycle test: a green frog rides a bicycle along a cobbled tow
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@sunset_evm](https://x.com/sunset_evm) |
-| Original post | 21k views · 260 likes · 22 reposts · 33 bookmarks · 18 replies (as of 2026-12-15) |
+| Original post | 43k views · 386 likes · 27 reposts · 63 bookmarks · 29 replies (as of 2026-12-16) |
 
 ## Side-by-side output
 

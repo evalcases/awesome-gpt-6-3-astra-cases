@@ -9,7 +9,7 @@ A geometric visualization of a legal-agent benchmark compiled in Lean.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 66k views · 406 likes · 48 reposts · 458 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 171k views · 612 likes · 55 reposts · 624 bookmarks · 28 replies (as of 2026-12-16) |
 
 ## Output
 

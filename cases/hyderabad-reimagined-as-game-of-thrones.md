@@ -9,7 +9,7 @@ A flyover of Hyderabad landmarks reimagined in a Game of Thrones style, includin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@teja2495](https://x.com/teja2495) |
-| Original post | 19k views · 480 likes · 26 reposts · 113 bookmarks · 5 replies (as of 2026-12-15) |
+| Original post | 56k views · 1.5k likes · 94 reposts · 399 bookmarks · 14 replies (as of 2026-12-16) |
 
 ## Output
 

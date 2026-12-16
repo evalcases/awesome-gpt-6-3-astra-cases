@@ -9,7 +9,7 @@ A first-pass reconstruction of Paris Metro Line 1 without polishing every detail
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 25k views · 176 likes · 7 reposts · 53 bookmarks · 19 replies (as of 2026-12-15) |
+| Original post | 25k views · 178 likes · 7 reposts · 55 bookmarks · 19 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Browser gameplay recreating the Zelda Ocarina of Time remake: Link in a temple i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AlexReibman](https://x.com/AlexReibman) |
-| Original post | 187k views · 547 likes · 30 reposts · 457 bookmarks · 114 replies (as of 2026-12-15) |
+| Original post | 187k views · 547 likes · 30 reposts · 457 bookmarks · 114 replies (as of 2026-12-16) |
 
 ## Output
 

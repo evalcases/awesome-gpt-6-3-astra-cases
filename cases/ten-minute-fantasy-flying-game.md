@@ -9,7 +9,7 @@ A colorful fantasy game in which a small character flies through rings over a st
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Jakeronthia_](https://x.com/Jakeronthia_) |
-| Original post | 27k views · 180 likes · 6 reposts · 83 bookmarks · 30 replies (as of 2026-12-15) |
+| Original post | 27k views · 186 likes · 7 reposts · 84 bookmarks · 30 replies (as of 2026-12-16) |
 
 ## Output
 

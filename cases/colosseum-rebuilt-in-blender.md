@@ -9,7 +9,7 @@ A 3D rebuild of the Roman Colosseum made in Blender, shown in an orbiting flyaro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@LexnLin](https://x.com/LexnLin) |
-| Original post | 10k views · 302 likes · 9 reposts · 88 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 11k views · 304 likes · 9 reposts · 88 bookmarks · 16 replies (as of 2026-12-16) |
 
 ## Output
 

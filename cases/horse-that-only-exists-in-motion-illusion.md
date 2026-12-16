@@ -9,7 +9,7 @@ A square video filled with dense colored noise; the author says they asked GPT-6
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@abxxai](https://x.com/abxxai) |
-| Original post | 12k views · 32 likes · 2 reposts · 20 bookmarks · 6 replies (as of 2026-12-15) |
+| Original post | 17k views · 53 likes · 9 reposts · 28 bookmarks · 7 replies (as of 2026-12-16) |
 
 ## Output
 

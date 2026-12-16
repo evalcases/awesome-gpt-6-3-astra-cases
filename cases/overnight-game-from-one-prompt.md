@@ -9,7 +9,7 @@ A gameplay demo of a game built overnight from a single prompt using Unreal, Cod
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 46k views · 283 likes · 31 reposts · 145 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 59k views · 286 likes · 32 reposts · 149 bookmarks · 16 replies (as of 2026-12-16) |
 
 ## Output
 

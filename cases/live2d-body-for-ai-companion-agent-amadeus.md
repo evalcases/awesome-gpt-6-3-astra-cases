@@ -9,7 +9,7 @@ An anime girl with long red hair and a school uniform stands in a room and on a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@linaqruf_](https://x.com/linaqruf_) |
-| Original post | 18k views · 660 likes · 53 reposts · 365 bookmarks · 19 replies (as of 2026-12-15) |
+| Original post | 75k views · 2k likes · 172 reposts · 1.2k bookmarks · 46 replies (as of 2026-12-16) |
 
 ## Output
 

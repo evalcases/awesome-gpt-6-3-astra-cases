@@ -9,7 +9,7 @@ A browser SSX-style race: a rider in a red jacket noseslides a city slope lined 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 23k views · 227 likes · 17 reposts · 147 bookmarks · 21 replies (as of 2026-12-15) |
+| Original post | 24k views · 232 likes · 17 reposts · 153 bookmarks · 22 replies (as of 2026-12-16) |
 
 ## Output
 

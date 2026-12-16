@@ -9,7 +9,7 @@ Gameplay and scenes from the pool zone of "La Nocturne": a poolside villa exteri
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 31k views · 564 likes · 45 reposts · 361 bookmarks · 60 replies (as of 2026-12-15) |
+| Original post | 49k views · 837 likes · 65 reposts · 593 bookmarks · 72 replies (as of 2026-12-16) |
 
 ## Output
 

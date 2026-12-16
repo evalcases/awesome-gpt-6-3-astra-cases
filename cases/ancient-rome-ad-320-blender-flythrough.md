@@ -1,0 +1,26 @@
+# Ancient Rome Around AD 320 Flythrough Rendered in Blender
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/ancient-rome-ad-320-blender-flythrough
+
+GPT 6.3 Astra renders a flythrough of Ancient Rome around AD 320 in Blender, moving over the forum, temples, streets and the Colosseum.
+
+| | |
+|---|---|
+| Model | [GPT-6.3 Astra](../README.md) |
+| Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Tags | Blender |
+| Author | [@ausaf_rashid](https://x.com/ausaf_rashid) |
+| Original post | 13k views · 91 likes · 8 reposts · 31 bookmarks · 3 replies (as of 2026-12-16) |
+
+## Output
+
+[![Ancient Rome Around AD 320 Flythrough Rendered in Blender — watch on EvalCases](https://files.evalcases.com/cases/ancient-rome-ad-320-blender-flythrough/x-poster-d0dbf3b063f9.jpg)](https://www.evalcases.com/cases/ancient-rome-ad-320-blender-flythrough)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ancient-rome-ad-320-blender-flythrough)
+
+**Note:** Via @ausaf_rashid on X. The post says the entire video was rendered in Blender by Astra.
+
+---
+[Original post](https://x.com/ausaf_rashid/status/2132953562137416146) by @ausaf_rashid · added to EvalCases on 2026-12-16 · [View on evalcases.com](https://www.evalcases.com/cases/ancient-rome-ad-320-blender-flythrough)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-3-astra-cases/issues/new)._

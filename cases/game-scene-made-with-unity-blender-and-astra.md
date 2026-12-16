@@ -9,7 +9,7 @@ A third-person game scene: a character in a green outfit and cap stands in a roo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mertcobanov](https://x.com/mertcobanov) |
-| Original post | 9k views · 96 likes · 1 reposts · 25 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 17k views · 145 likes · 1 reposts · 41 bookmarks · 10 replies (as of 2026-12-16) |
 
 ## Output
 

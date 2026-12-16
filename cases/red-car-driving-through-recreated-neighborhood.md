@@ -9,7 +9,7 @@ A red car drives through streets of a recreated neighborhood, seen from behind i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@WojciechMucha](https://x.com/WojciechMucha) |
-| Original post | 13k views · 104 likes · 3 reposts · 49 bookmarks · 13 replies (as of 2026-12-15) |
+| Original post | 79k views · 294 likes · 8 reposts · 134 bookmarks · 41 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An elven ranger sculpted in Blender from a pile of spheres using 4 reference ima
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@zuvexxx](https://x.com/zuvexxx) |
-| Original post | 21k views · 239 likes · 21 reposts · 197 bookmarks · 21 replies (as of 2026-12-15) |
+| Original post | 22k views · 244 likes · 22 reposts · 199 bookmarks · 21 replies (as of 2026-12-16) |
 
 ## Output
 

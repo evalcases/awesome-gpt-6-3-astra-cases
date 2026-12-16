@@ -9,7 +9,7 @@ A continuous open-world style shot of a blue convertible on wet Ocean Drive unde
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 15k views · 36 likes · 4 reposts · 10 bookmarks · 28 replies (as of 2026-12-15) |
+| Original post | 16k views · 42 likes · 4 reposts · 10 bookmarks · 34 replies (as of 2026-12-16) |
 
 ## Output
 

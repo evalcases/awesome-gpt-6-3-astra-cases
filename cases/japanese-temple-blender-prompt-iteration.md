@@ -9,7 +9,7 @@ A Japanese temple recreated in Blender, showing first-prompt versus final-prompt
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 48k views · 281 likes · 17 reposts · 493 bookmarks · 7 replies (as of 2026-12-15) |
+| Original post | 48k views · 283 likes · 17 reposts · 498 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Output
 

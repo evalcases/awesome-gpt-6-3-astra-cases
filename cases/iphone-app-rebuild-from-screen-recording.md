@@ -9,7 +9,7 @@ An iPhone app rebuilt in seventeen minutes from a three-minute screen recording 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 58k views · 255 likes · 5 reposts · 163 bookmarks · 20 replies (as of 2026-12-15) |
+| Original post | 61k views · 267 likes · 5 reposts · 168 bookmarks · 21 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A figure made of tangled red cables stands alone in a dark hall on a reflective 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 17k views · 133 likes · 13 reposts · 61 bookmarks · 20 replies (as of 2026-12-15) |
+| Original post | 17k views · 135 likes · 14 reposts · 60 bookmarks · 20 replies (as of 2026-12-16) |
 
 ## Prompt
 
