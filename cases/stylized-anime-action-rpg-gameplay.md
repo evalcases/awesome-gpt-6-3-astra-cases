@@ -9,7 +9,7 @@ RagerrrYT shares gameplay of a stylized anime action RPG created in 4 hours with
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RagerrrYT](https://x.com/RagerrrYT) |
-| Original post | 6.8k views · 103 likes · 11 reposts · 50 bookmarks · 28 replies (as of 2026-12-15) |
+| Original post | 6.8k views · 102 likes · 11 reposts · 50 bookmarks · 28 replies (as of 2026-12-16) |
 
 ## Output
 
