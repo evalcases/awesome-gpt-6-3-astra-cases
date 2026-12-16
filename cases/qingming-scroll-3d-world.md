@@ -9,7 +9,7 @@ A walkable 3D Song-dynasty town based on the Qingming scroll, with a canal, wood
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Khazix0918](https://x.com/Khazix0918) |
-| Original post | 1.1M views · 6k likes · 451 reposts · 1.7k bookmarks · 619 replies (as of 2026-12-15) |
+| Original post | 1.1M views · 6.1k likes · 452 reposts · 1.7k bookmarks · 617 replies (as of 2026-12-16) |
 
 ## Output
 

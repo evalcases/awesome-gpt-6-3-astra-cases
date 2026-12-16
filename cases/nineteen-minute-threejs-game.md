@@ -9,7 +9,7 @@ capn_pirate had GPT Astra 6.3 build a game in Three.js on Ultracode in 19 minute
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@capn_pirate](https://x.com/capn_pirate) |
-| Original post | 18k views · 48 likes · 4 reposts · 17 bookmarks · 5 replies (as of 2026-12-15) |
+| Original post | 18k views · 48 likes · 4 reposts · 17 bookmarks · 5 replies (as of 2026-12-16) |
 
 ## Output
 

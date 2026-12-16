@@ -9,7 +9,7 @@ daniel_nguyenx shares a Temu-version character-movement test made with Astra 6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@daniel_nguyenx](https://x.com/daniel_nguyenx) |
-| Original post | 170k views · 670 likes · 17 reposts · 426 bookmarks · 203 replies (as of 2026-12-15) |
+| Original post | 171k views · 670 likes · 17 reposts · 426 bookmarks · 203 replies (as of 2026-12-16) |
 
 ## Output
 
