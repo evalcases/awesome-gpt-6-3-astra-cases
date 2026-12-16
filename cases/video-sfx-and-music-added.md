@@ -9,7 +9,7 @@ Sound effects and music added by Astra 6.3 to a video of design details from a G
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bnj](https://x.com/bnj) |
-| Original post | 7.7k views · 125 likes · 4 reposts · 79 bookmarks · 11 replies (as of 2026-12-15) |
+| Original post | 8.1k views · 126 likes · 4 reposts · 82 bookmarks · 12 replies (as of 2026-12-16) |
 
 ## Output
 

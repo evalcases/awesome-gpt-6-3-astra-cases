@@ -9,7 +9,7 @@ A Blender scene of a stone castle on a rocky island in a lake, with a bridge lea
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@danikkk_wqs](https://x.com/danikkk_wqs) |
-| Original post | 14k views · 252 likes · 29 reposts · 120 bookmarks · 16 replies (as of 2026-12-15) |
+| Original post | 14k views · 254 likes · 29 reposts · 121 bookmarks · 16 replies (as of 2026-12-16) |
 
 ## Output
 

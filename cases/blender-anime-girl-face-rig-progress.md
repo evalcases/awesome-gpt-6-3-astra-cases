@@ -9,7 +9,7 @@ A Blender anime character study progresses through face sculpt, blinks, gaze, mo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@SKCATSTUDIO](https://x.com/SKCATSTUDIO) |
-| Original post | 1.2k views · 181 likes · 17 reposts · 4 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 1.3k views · 202 likes · 19 reposts · 4 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 
