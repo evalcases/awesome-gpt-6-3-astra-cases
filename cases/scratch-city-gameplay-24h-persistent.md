@@ -9,7 +9,7 @@ Uncut gameplay of a fully playable city Astra 6.3 built from scratch in about 24
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Arm4x](https://x.com/Arm4x) |
-| Original post | 153k views · 2.7k likes · 210 reposts · 1.3k bookmarks · 96 replies (as of 2026-12-15) |
+| Original post | 156k views · 2.7k likes · 211 reposts · 1.3k bookmarks · 100 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An Osaka Nishinari street becomes a Japanese horror game with Blender-scripted e
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@yugiriworks](https://x.com/yugiriworks) |
-| Original post | 6.8k views · 71 likes · 12 reposts · 31 bookmarks · 0 replies (as of 2026-12-15) |
+| Original post | 7.1k views · 72 likes · 12 reposts · 31 bookmarks · 0 replies (as of 2026-12-16) |
 
 ## Output
 

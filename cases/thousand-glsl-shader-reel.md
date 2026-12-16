@@ -10,7 +10,7 @@ A coded reel of 1,000 animated GLSL fragment shaders written with GPT-6.3 Astra 
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Shader |
 | Author | [@gokayfem](https://x.com/gokayfem) |
-| Original post | 511k views · 2.3k likes · 175 reposts · 3.2k bookmarks · 112 replies (as of 2026-12-15) |
+| Original post | 600k views · 2.4k likes · 179 reposts · 3.4k bookmarks · 118 replies (as of 2026-12-16) |
 
 ## Output
 

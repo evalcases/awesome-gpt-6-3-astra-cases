@@ -9,7 +9,7 @@ A slopcore music video titled TRADE SECRETS about the GPU shortage, planned, pro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 61k views · 1.5k likes · 254 reposts · 733 bookmarks · 121 replies (as of 2026-12-15) |
+| Original post | 69k views · 1.6k likes · 274 reposts · 774 bookmarks · 133 replies (as of 2026-12-16) |
 
 ## Output
 

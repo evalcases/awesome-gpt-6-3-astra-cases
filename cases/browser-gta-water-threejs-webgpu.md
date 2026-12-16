@@ -10,7 +10,7 @@ A browser WebGPU Three.js water scene the author compares to GTA 6 quality, buil
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js, WebGL / WebGPU |
 | Author | [@chetanankola](https://x.com/chetanankola) |
-| Original post | 184k views · 3.9k likes · 155 reposts · 1.5k bookmarks · 140 replies (as of 2026-12-15) |
+| Original post | 187k views · 3.9k likes · 159 reposts · 1.5k bookmarks · 139 replies (as of 2026-12-16) |
 
 ## Output
 

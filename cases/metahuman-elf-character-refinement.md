@@ -9,7 +9,7 @@ An in-progress game character refined with Astra 6.3 into a MetaHuman-style elf,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@AINetworkTech](https://x.com/AINetworkTech) |
-| Original post | 281k views · 1.3k likes · 34 reposts · 429 bookmarks · 29 replies (as of 2026-12-15) |
+| Original post | 415k views · 1.8k likes · 47 reposts · 549 bookmarks · 30 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A short explainer video that breaks down Beethoven's Fifth so a newcomer can hea
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TrungTPhan](https://x.com/TrungTPhan) |
-| Original post | 79k views · 993 likes · 84 reposts · 924 bookmarks · 35 replies (as of 2026-12-15) |
+| Original post | 83k views · 1k likes · 86 reposts · 954 bookmarks · 36 replies (as of 2026-12-16) |
 
 ## Output
 

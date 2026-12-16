@@ -9,7 +9,7 @@ A pair of particle-only clips made with GPT-6.3 Astra that look full in motion a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@krypto_wurfel](https://x.com/krypto_wurfel) |
-| Original post | 44k views · 114 likes · 6 reposts · 59 bookmarks · 6 replies (as of 2026-12-15) |
+| Original post | 44k views · 115 likes · 6 reposts · 58 bookmarks · 6 replies (as of 2026-12-16) |
 
 ## Output
 

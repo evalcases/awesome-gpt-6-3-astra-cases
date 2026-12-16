@@ -9,7 +9,7 @@ First-person sci-fi weapons where Astra 6.3 reused a few Marathon marketing GLBs
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xpeezy](https://x.com/0xpeezy) |
-| Original post | 84k views · 348 likes · 14 reposts · 240 bookmarks · 34 replies (as of 2026-12-15) |
+| Original post | 85k views · 349 likes · 14 reposts · 240 bookmarks · 34 replies (as of 2026-12-16) |
 
 ## Output
 

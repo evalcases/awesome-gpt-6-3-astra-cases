@@ -9,7 +9,7 @@ An Astra-built Three.js parkour demo with FPS hands and legs, made in about 3–
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@DannyLimanseta](https://x.com/DannyLimanseta) |
-| Original post | 66k views · 555 likes · 61 reposts · 297 bookmarks · 48 replies (as of 2026-12-15) |
+| Original post | 69k views · 567 likes · 60 reposts · 310 bookmarks · 49 replies (as of 2026-12-16) |
 
 ## Output
 
