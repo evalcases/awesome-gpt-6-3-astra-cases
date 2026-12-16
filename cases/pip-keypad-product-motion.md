@@ -9,7 +9,7 @@ A pip-branded keypad product motion piece was made in under 30 minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@redkendl](https://x.com/redkendl) |
-| Original post | 109k views · 2.3k likes · 87 reposts · 2.4k bookmarks · 50 replies (as of 2026-12-15) |
+| Original post | 111k views · 2.3k likes · 88 reposts · 2.5k bookmarks · 50 replies (as of 2026-12-16) |
 
 ## Output
 
