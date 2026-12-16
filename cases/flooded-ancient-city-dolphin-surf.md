@@ -9,7 +9,7 @@ A character surfs a flooded ancient city with dolphins, water physics, and under
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Dorianxxbt](https://x.com/Dorianxxbt) |
-| Original post | 8.5k views · 80 likes · 0 reposts · 106 bookmarks · 0 replies (as of 2026-12-15) |
+| Original post | 8.9k views · 80 likes · 0 reposts · 107 bookmarks · 0 replies (as of 2026-12-16) |
 
 ## Output
 

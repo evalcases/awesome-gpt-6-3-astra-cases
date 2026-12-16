@@ -9,7 +9,7 @@ Bottom of the ninth baseball concept: the crowd celebrates a home run until the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jl19831113](https://x.com/jl19831113) |
-| Original post | 297k views · 77 likes · 6 reposts · 63 bookmarks · 77 replies (as of 2026-12-15) |
+| Original post | 619k views · 109 likes · 6 reposts · 88 bookmarks · 172 replies (as of 2026-12-16) |
 
 ## Output
 

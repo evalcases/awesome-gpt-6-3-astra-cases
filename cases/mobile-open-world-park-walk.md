@@ -9,7 +9,7 @@ A 19-second mobile open-world walk: a headbanded character in a sunny park with 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@LingoTheVaas](https://x.com/LingoTheVaas) |
-| Original post | 6k views · 97 likes · 1 reposts · 9 bookmarks · 13 replies (as of 2026-12-15) |
+| Original post | 6.1k views · 96 likes · 1 reposts · 9 bookmarks · 13 replies (as of 2026-12-16) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An Astra optical illusion where pausing the video makes the dog disappear comple
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@kari_ok6](https://x.com/kari_ok6) |
-| Original post | 6.8k views · 60 likes · 11 reposts · 11 bookmarks · 0 replies (as of 2026-12-15) |
+| Original post | 7.4k views · 61 likes · 11 reposts · 11 bookmarks · 0 replies (as of 2026-12-16) |
 
 ## Output
 

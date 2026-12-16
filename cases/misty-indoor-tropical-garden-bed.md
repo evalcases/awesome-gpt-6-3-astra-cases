@@ -9,7 +9,7 @@ An underground industrial room holds a square tropical bed under a hanging LED p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@LuisBizarro](https://x.com/LuisBizarro) |
-| Original post | 7k views · 275 likes · 13 reposts · 102 bookmarks · 14 replies (as of 2026-12-15) |
+| Original post | 7.3k views · 284 likes · 13 reposts · 104 bookmarks · 15 replies (as of 2026-12-16) |
 
 ## Output
 

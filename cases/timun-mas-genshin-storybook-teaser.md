@@ -9,7 +9,7 @@ A 10-second Timun Mas teaser in a Genshin Impact storybook style, made with GPT-
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ykbh_](https://x.com/ykbh_) |
-| Original post | 27k views · 562 likes · 39 reposts · 275 bookmarks · 21 replies (as of 2026-12-15) |
+| Original post | 27k views · 562 likes · 40 reposts · 279 bookmarks · 22 replies (as of 2026-12-16) |
 
 ## Output
 

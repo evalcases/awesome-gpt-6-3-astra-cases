@@ -9,7 +9,7 @@ The original Euston station is rebuilt from historical research in Blender.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@chandraiyengar9](https://x.com/chandraiyengar9) |
-| Original post | 140k views · 723 likes · 60 reposts · 242 bookmarks · 19 replies (as of 2026-12-15) |
+| Original post | 149k views · 732 likes · 61 reposts · 244 bookmarks · 21 replies (as of 2026-12-16) |
 
 ## Output
 
