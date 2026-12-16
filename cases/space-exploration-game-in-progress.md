@@ -9,7 +9,7 @@ A space exploration game was started with Astra 6.3 while Codex kept building in
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@filipe_almeida](https://x.com/filipe_almeida) |
-| Original post | 11k views · 21 likes · 4 reposts · 7 bookmarks · 1 replies (as of 2026-12-15) |
+| Original post | 16k views · 27 likes · 4 reposts · 7 bookmarks · 2 replies (as of 2026-12-15) |
 
 ## Output
 

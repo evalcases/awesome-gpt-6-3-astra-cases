@@ -9,7 +9,7 @@ A 3D model of the Umeda underground area in Osaka, from Izumi no Hiroba to the M
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@sumihiro](https://x.com/sumihiro) |
-| Original post | 17k views · 37 likes · 2 reposts · 11 bookmarks · 1 replies (as of 2026-12-15) |
+| Original post | 24k views · 44 likes · 3 reposts · 13 bookmarks · 1 replies (as of 2026-12-15) |
 
 ## Output
 
