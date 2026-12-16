@@ -10,7 +10,7 @@ A minimalist Safari web app that warms a phone with CPU workers and a WebGL2 sha
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Tags | WebGL / WebGPU |
 | Author | [@tokifyi](https://x.com/tokifyi) |
-| Original post | 8M views · 6.4k likes · 360 reposts · 3.7k bookmarks · 570 replies (as of 2026-12-16) |
+| Original post | 9.2M views · 7.4k likes · 476 reposts · 4.2k bookmarks · 587 replies (as of 2026-12-16) |
 
 ## Output
 

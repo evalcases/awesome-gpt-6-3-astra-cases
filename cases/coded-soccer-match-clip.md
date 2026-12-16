@@ -9,7 +9,7 @@ A soccer match short the author says was created with GPT-6.3 Astra.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@yumu19](https://x.com/yumu19) |
-| Original post | 275k views · 863 likes · 41 reposts · 126 bookmarks · 12 replies (as of 2026-12-16) |
+| Original post | 275k views · 865 likes · 41 reposts · 126 bookmarks · 12 replies (as of 2026-12-16) |
 
 ## Output
 

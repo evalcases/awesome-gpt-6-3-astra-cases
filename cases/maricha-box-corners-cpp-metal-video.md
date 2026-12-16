@@ -9,7 +9,7 @@ A nearly five-minute Maricha/Yukkuri-style video made by asking Codex GPT-6.3 As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@marichaadaisuki](https://x.com/marichaadaisuki) |
-| Original post | 219k views · 3.6k likes · 330 reposts · 1.7k bookmarks · 24 replies (as of 2026-12-16) |
+| Original post | 240k views · 3.9k likes · 356 reposts · 1.9k bookmarks · 25 replies (as of 2026-12-16) |
 
 ## Output
 

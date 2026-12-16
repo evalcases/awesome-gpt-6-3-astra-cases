@@ -9,7 +9,7 @@ An overgrown Kōenji station has flooded tracks, ivy-wrapped signs, and Z-fighti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 78k views · 494 likes · 48 reposts · 278 bookmarks · 8 replies (as of 2026-12-16) |
+| Original post | 79k views · 494 likes · 48 reposts · 275 bookmarks · 9 replies (as of 2026-12-16) |
 
 ## Output
 

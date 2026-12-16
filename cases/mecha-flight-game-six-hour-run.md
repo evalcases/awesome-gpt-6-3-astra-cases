@@ -9,7 +9,7 @@ A playable mecha flight game produced during a six-hour GPT-6.3 Astra continuous
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@op7418](https://x.com/op7418) |
-| Original post | 183k views · 1.2k likes · 106 reposts · 652 bookmarks · 150 replies (as of 2026-12-16) |
+| Original post | 188k views · 1.2k likes · 108 reposts · 658 bookmarks · 157 replies (as of 2026-12-16) |
 
 ## Output
 
