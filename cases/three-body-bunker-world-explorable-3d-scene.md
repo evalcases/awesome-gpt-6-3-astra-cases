@@ -9,7 +9,7 @@ A camera moves through a large underground bunker complex with walkways, platfor
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@bnj](https://x.com/bnj) |
-| Original post | 95k views · 1.7k likes · 116 reposts · 780 bookmarks · 83 replies (as of 2026-12-16) |
+| Original post | 110k views · 1.7k likes · 118 reposts · 792 bookmarks · 83 replies (as of 2026-12-17) |
 
 ## Output
 

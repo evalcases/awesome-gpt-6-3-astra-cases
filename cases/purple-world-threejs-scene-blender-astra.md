@@ -10,7 +10,7 @@ A purple, cloud-filled 3D scene with chrome humanoid figures and wings, shown wi
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@artficialisabel](https://x.com/artficialisabel) |
-| Original post | 6.1k views · 92 likes · 7 reposts · 48 bookmarks · 8 replies (as of 2026-12-16) |
+| Original post | 10k views · 159 likes · 11 reposts · 79 bookmarks · 11 replies (as of 2026-12-17) |
 
 ## Output
 

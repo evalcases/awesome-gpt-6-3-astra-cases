@@ -9,7 +9,7 @@ A CS2-style edit assembled in about four hours from one prompt using Unreal, fal
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 46k views · 380 likes · 12 reposts · 191 bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 46k views · 379 likes · 12 reposts · 189 bookmarks · 17 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A red-and-black tugboat with lit cabin windows pushes through turquoise storm se
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 38k views · 531 likes · 23 reposts · 368 bookmarks · 36 replies (as of 2026-12-16) |
+| Original post | 38k views · 530 likes · 23 reposts · 369 bookmarks · 36 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -10,7 +10,7 @@ GPT 6.3 Astra renders a flythrough of Ancient Rome around AD 320 in Blender, mov
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@ausaf_rashid](https://x.com/ausaf_rashid) |
-| Original post | 22k views · 159 likes · 14 reposts · 50 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 23k views · 160 likes · 14 reposts · 50 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Output
 

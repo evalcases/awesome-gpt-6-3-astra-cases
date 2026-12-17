@@ -9,7 +9,7 @@ A Blender setup where a grey 3D head rig mirrors the facial expressions of a wom
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xGoldTooth](https://x.com/0xGoldTooth) |
-| Original post | 106k views · 1.8k likes · 125 reposts · 1.7k bookmarks · 51 replies (as of 2026-12-16) |
+| Original post | 250k views · 3.6k likes · 241 reposts · 3k bookmarks · 77 replies (as of 2026-12-17) |
 
 ## Output
 

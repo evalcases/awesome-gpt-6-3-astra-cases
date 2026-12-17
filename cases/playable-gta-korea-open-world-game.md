@@ -9,7 +9,7 @@ Astra 6.3 builds a fully playable GTA-style open-world game set in Korea, only 1
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@arrakis_ai](https://x.com/arrakis_ai) |
-| Original post | 462k views · 1.6k likes · 113 reposts · 555 bookmarks · 140 replies (as of 2026-12-16) |
+| Original post | 575k views · 1.7k likes · 126 reposts · 614 bookmarks · 145 replies (as of 2026-12-17) |
 
 ## Output
 

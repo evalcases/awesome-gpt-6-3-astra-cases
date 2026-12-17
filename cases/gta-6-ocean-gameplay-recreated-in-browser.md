@@ -9,7 +9,7 @@ A boat speeds across open ocean waves with birds flying overhead, recreating GTA
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Haruk9an](https://x.com/Haruk9an) |
-| Original post | 2M views · 2k likes · 80 reposts · 778 bookmarks · 957 replies (as of 2026-12-16) |
+| Original post | 2M views · 2.1k likes · 82 reposts · 791 bookmarks · 959 replies (as of 2026-12-17) |
 
 ## Output
 

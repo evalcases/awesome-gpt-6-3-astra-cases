@@ -9,7 +9,7 @@
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 12 likes · 0 reposts · 3 bookmarks · 10 replies (as of 2026-12-16) |
+| Original post | 12k views · 12 likes · 0 reposts · 3 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Output
 

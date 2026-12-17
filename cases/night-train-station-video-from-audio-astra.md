@@ -9,7 +9,7 @@ An edited video of a Japanese train station at night, with departure boards, pla
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@10F9J](https://x.com/10F9J) |
-| Original post | 13k views · 252 likes · 38 reposts · 97 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 28k views · 454 likes · 69 reposts · 180 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Output
 

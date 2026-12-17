@@ -9,7 +9,7 @@ A green noise field that forms an abstract image only while the video plays and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@nabu_lines](https://x.com/nabu_lines) |
-| Original post | 3.8k views · 110 likes · 10 reposts · 1 bookmarks · 32 replies (as of 2026-12-16) |
+| Original post | 4.9k views · 128 likes · 10 reposts · 3 bookmarks · 33 replies (as of 2026-12-17) |
 
 ## Output
 
