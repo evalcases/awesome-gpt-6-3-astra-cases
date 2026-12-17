@@ -9,7 +9,7 @@ A 3 minute explainer video titled How Your Body Builds a Human, opening on a sin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Dr_Singularity](https://x.com/Dr_Singularity) |
-| Original post | 8.7k views · 178 likes · 24 reposts · 66 bookmarks · 6 replies (as of 2026-12-16) |
+| Original post | 11k views · 237 likes · 37 reposts · 101 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 

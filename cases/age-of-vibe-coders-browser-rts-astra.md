@@ -9,7 +9,7 @@ A playable browser real-time strategy demo called Age of Vibe Coders, with units
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Linus_K_AI](https://x.com/Linus_K_AI) |
-| Original post | 4.5k views · 50 likes · 7 reposts · 9 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 6.5k views · 62 likes · 7 reposts · 18 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

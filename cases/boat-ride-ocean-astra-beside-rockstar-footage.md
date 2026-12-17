@@ -9,7 +9,7 @@ A browser boat ride with real-time ocean, wake, coastline and a driver at the wh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@shmopixbzn](https://x.com/shmopixbzn) |
-| Original post | 84k views · 286 likes · 16 reposts · 144 bookmarks · 76 replies (as of 2026-12-16) |
+| Original post | 266k views · 576 likes · 25 reposts · 298 bookmarks · 221 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A walk through a Kowloon Walled City scene built in Unreal Engine, where the ped
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@mizugame_22](https://x.com/mizugame_22) |
-| Original post | 6.9k views · 102 likes · 6 reposts · 36 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 8.3k views · 120 likes · 9 reposts · 49 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Output
 
