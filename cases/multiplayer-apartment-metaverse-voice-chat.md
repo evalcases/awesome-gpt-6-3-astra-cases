@@ -9,7 +9,7 @@ An apartment metaverse made by GPT 6.3-Astra in two prompts: furnished rooms suc
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@robiot](https://x.com/robiot) |
-| Original post | 2.9k views · 61 likes · 2 reposts · 9 bookmarks · 10 replies (as of 2026-12-16) |
+| Original post | 2.9k views · 61 likes · 2 reposts · 9 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Output
 

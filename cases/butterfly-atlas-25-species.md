@@ -9,7 +9,7 @@ DeryaTR_ built Butterfly Atlas with GPT-6.3 Astra, an interactive 3D field guide
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@DeryaTR_](https://x.com/DeryaTR_) |
-| Original post | 11k views · 166 likes · 15 reposts · 31 bookmarks · 10 replies (as of 2026-12-16) |
+| Original post | 11k views · 165 likes · 15 reposts · 31 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Output
 

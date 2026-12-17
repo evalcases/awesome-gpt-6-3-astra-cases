@@ -9,7 +9,7 @@ kabumaru555 built a production setup of text-effect parts and shader assets that
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kabumaru555](https://x.com/kabumaru555) |
-| Original post | 5.8k views · 107 likes · 8 reposts · 82 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 5.9k views · 107 likes · 8 reposts · 82 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 

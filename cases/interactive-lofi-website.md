@@ -9,7 +9,7 @@ Web3Niels built an interactive lo-fi website with GPT-6.3 Astra where you can ch
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Web3Niels](https://x.com/Web3Niels) |
-| Original post | 2.7k views · 95 likes · 4 reposts · 1 bookmarks · 60 replies (as of 2026-12-16) |
+| Original post | 2.7k views · 95 likes · 4 reposts · 1 bookmarks · 60 replies (as of 2026-12-17) |
 
 ## Output
 
