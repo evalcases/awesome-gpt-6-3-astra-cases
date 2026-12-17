@@ -9,7 +9,7 @@ GPT-6.3 Astra adds real-time salary labels above each player in an NBA broadcast
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@setupspawn](https://x.com/setupspawn) |
-| Original post | 12k views · 119 likes · 15 reposts · 47 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 14k views · 135 likes · 15 reposts · 54 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Output
 

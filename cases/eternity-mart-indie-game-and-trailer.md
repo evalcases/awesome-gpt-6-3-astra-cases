@@ -9,7 +9,7 @@ angelbrodin one-shotted an indie game called Eternity Mart that also made its ow
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@angelbrodin](https://x.com/angelbrodin) |
-| Original post | 2.4k views · 58 likes · 1 reposts · 7 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 2.4k views · 58 likes · 1 reposts · 7 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A vertical promo video showing Binance merchandise: people in front of a yellow 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Sure5J](https://x.com/Sure5J) |
-| Original post | 27k views · 46 likes · 1 reposts · 5 bookmarks · 21 replies (as of 2026-12-16) |
+| Original post | 40k views · 53 likes · 1 reposts · 6 bookmarks · 22 replies (as of 2026-12-17) |
 
 ## Output
 
