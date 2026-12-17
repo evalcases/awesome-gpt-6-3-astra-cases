@@ -9,7 +9,7 @@ An AAA-style game in zombie mode with a huge boss, made from one prompt with GPT
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@aymducking](https://x.com/aymducking) |
-| Original post | 18k views · 147 likes · 6 reposts · 83 bookmarks · 24 replies (as of 2026-12-16) |
+| Original post | 22k views · 144 likes · 9 reposts · 109 bookmarks · 24 replies (as of 2026-12-17) |
 
 ## Output
 

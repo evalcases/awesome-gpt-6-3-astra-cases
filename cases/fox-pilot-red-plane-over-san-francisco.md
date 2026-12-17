@@ -9,7 +9,7 @@ Toy-like red AT-07 plane with a fox pilot flies over green SF hills and blue wat
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 24k views · 216 likes · 17 reposts · 149 bookmarks · 9 replies (as of 2026-12-16) |
+| Original post | 24k views · 217 likes · 17 reposts · 148 bookmarks · 9 replies (as of 2026-12-17) |
 
 ## Output
 

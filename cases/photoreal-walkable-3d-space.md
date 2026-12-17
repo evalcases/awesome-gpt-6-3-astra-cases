@@ -9,7 +9,7 @@ A photoreal-looking 3D space made with GPT-6.3 Astra that can be walked through 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ish_creative](https://x.com/ish_creative) |
-| Original post | 131k views · 1.5k likes · 136 reposts · 1k bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 174k views · 1.5k likes · 136 reposts · 1.1k bookmarks · 17 replies (as of 2026-12-17) |
 
 ## Output
 

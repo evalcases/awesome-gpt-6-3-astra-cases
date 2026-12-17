@@ -9,7 +9,7 @@ A plain grey Krampus sculpt textured without Substance or UV painting: GPT-6.3 A
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@andreysuperior](https://x.com/andreysuperior) |
-| Original post | 6k views · 91 likes · 4 reposts · 85 bookmarks · 6 replies (as of 2026-12-16) |
+| Original post | 6.1k views · 92 likes · 4 reposts · 85 bookmarks · 6 replies (as of 2026-12-17) |
 
 ## Output
 

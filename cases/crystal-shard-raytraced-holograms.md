@@ -9,7 +9,7 @@ Raytraced stereographic holograms render crystal shards in the browser.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Jaenam97](https://x.com/Jaenam97) |
-| Original post | 1.9k views · 87 likes · 10 reposts · 27 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 2k views · 88 likes · 10 reposts · 28 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

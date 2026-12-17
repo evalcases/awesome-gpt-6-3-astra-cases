@@ -9,7 +9,7 @@ Astra 6.3 pulls Overwatch Hammond assets and cuts an edit from in-game models an
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chazm_ball](https://x.com/chazm_ball) |
-| Original post | 331k views · 526 likes · 27 reposts · 234 bookmarks · 106 replies (as of 2026-12-16) |
+| Original post | 349k views · 536 likes · 27 reposts · 240 bookmarks · 107 replies (as of 2026-12-17) |
 
 ## Output
 

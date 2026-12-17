@@ -9,7 +9,7 @@ Paint-effect typography app shows the word LUMEN in glowing gold particles on bl
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 14k views · 222 likes · 18 reposts · 158 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 15k views · 222 likes · 18 reposts · 158 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

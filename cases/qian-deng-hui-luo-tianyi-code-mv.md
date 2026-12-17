@@ -9,7 +9,7 @@ A 3-minute 32-second 60 fps 3D MV for Luo Tianyi's Qian Deng Hui is written as 4
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lionman888888](https://x.com/lionman888888) |
-| Original post | 16k views · 168 likes · 9 reposts · 27 bookmarks · 45 replies (as of 2026-12-16) |
+| Original post | 16k views · 168 likes · 9 reposts · 27 bookmarks · 45 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ FPS view of a red-gold dragon-styled pistol aimed down a lantern-lit path under 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 16k views · 228 likes · 11 reposts · 110 bookmarks · 21 replies (as of 2026-12-16) |
+| Original post | 16k views · 228 likes · 11 reposts · 109 bookmarks · 21 replies (as of 2026-12-17) |
 
 ## Output
 

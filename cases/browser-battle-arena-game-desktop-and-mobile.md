@@ -9,7 +9,7 @@ Top-down battle arena gameplay with many units, spell effects and ability icons 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 609k views · 3.2k likes · 268 reposts · 1.7k bookmarks · 189 replies (as of 2026-12-16) |
+| Original post | 722k views · 3.3k likes · 274 reposts · 1.8k bookmarks · 193 replies (as of 2026-12-17) |
 
 ## Output
 

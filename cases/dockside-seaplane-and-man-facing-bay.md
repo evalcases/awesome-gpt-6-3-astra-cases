@@ -9,7 +9,7 @@ Stacked frames: a man on a dock looks toward a seaplane on turquoise water, orig
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 13k views · 51 likes · 1 reposts · 25 bookmarks · 14 replies (as of 2026-12-16) |
+| Original post | 14k views · 51 likes · 2 reposts · 25 bookmarks · 14 replies (as of 2026-12-17) |
 
 ## Output
 

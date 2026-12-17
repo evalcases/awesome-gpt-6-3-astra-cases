@@ -9,7 +9,7 @@ A 3D tower defense game built with GPT-6.3 Astra in Codex through many rounds of
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexcooldev](https://x.com/alexcooldev) |
-| Original post | 10k views · 126 likes · 9 reposts · 96 bookmarks · 18 replies (as of 2026-12-16) |
+| Original post | 10k views · 126 likes · 9 reposts · 96 bookmarks · 18 replies (as of 2026-12-17) |
 
 ## Output
 

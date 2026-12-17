@@ -9,7 +9,7 @@ A 10-second, one-camera drone shot flying through a bursting firework shell over
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mizugame_22](https://x.com/mizugame_22) |
-| Original post | 14k views · 119 likes · 7 reposts · 85 bookmarks · 7 replies (as of 2026-12-16) |
+| Original post | 15k views · 120 likes · 7 reposts · 85 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 
