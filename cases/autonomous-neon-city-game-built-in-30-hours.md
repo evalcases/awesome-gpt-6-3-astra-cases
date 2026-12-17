@@ -9,7 +9,7 @@ A full-featured city game with neon streets, a carousel and a Ferris wheel, whic
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AlexFinn](https://x.com/AlexFinn) |
-| Original post | 96k views · 877 likes · 48 reposts · 454 bookmarks · 198 replies (as of 2026-12-16) |
+| Original post | 98k views · 878 likes · 49 reposts · 455 bookmarks · 199 replies (as of 2026-12-17) |
 
 ## Output
 
