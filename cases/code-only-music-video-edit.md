@@ -9,7 +9,7 @@ An MV assembled entirely in code—no After Effects—with the track from Suno.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 44k views · 496 likes · 31 reposts · 396 bookmarks · 7 replies (as of 2026-12-16) |
+| Original post | 46k views · 522 likes · 31 reposts · 427 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 
