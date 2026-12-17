@@ -9,7 +9,7 @@ GPT-6.3 Astra, given a skill of design and coding rules, produced three design d
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@showheyohtaki](https://x.com/showheyohtaki) |
-| Original post | 6.4k views · 75 likes · 0 reposts · 56 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 16k views · 164 likes · 4 reposts · 159 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 

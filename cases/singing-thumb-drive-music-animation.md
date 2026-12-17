@@ -9,7 +9,7 @@ A music animation built around a USB thumb drive character: close-ups of a bird-
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OranguNation](https://x.com/OranguNation) |
-| Original post | 4.5k views · 117 likes · 18 reposts · 4 bookmarks · 37 replies (as of 2026-12-16) |
+| Original post | 4.6k views · 119 likes · 18 reposts · 4 bookmarks · 37 replies (as of 2026-12-17) |
 
 ## Output
 

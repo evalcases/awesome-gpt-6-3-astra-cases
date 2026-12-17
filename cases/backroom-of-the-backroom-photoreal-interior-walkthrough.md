@@ -9,7 +9,7 @@ A photoreal walkthrough through a worn apartment living room, stairwell, hallway
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 29k views · 578 likes · 31 reposts · 265 bookmarks · 27 replies (as of 2026-12-16) |
+| Original post | 47k views · 844 likes · 43 reposts · 382 bookmarks · 33 replies (as of 2026-12-17) |
 
 ## Output
 
