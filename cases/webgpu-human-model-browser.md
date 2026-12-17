@@ -9,7 +9,7 @@ A human model built in the browser with WebGPU over two days of persistent work,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@daradoescode](https://x.com/daradoescode) |
-| Original post | 2.3k views · 58 likes · 1 reposts · 7 bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 2.4k views · 59 likes · 1 reposts · 7 bookmarks · 17 replies (as of 2026-12-17) |
 
 ## Output
 
