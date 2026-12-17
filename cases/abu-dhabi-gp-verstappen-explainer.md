@@ -9,7 +9,7 @@ A Max Verstappen Abu Dhabi GP explainer grades Verstappen, Antonelli, and Piastr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Av1dlive](https://x.com/Av1dlive) |
-| Original post | 134k views · 859 likes · 69 reposts · 423 bookmarks · 43 replies (as of 2026-12-16) |
+| Original post | 135k views · 871 likes · 71 reposts · 426 bookmarks · 43 replies (as of 2026-12-17) |
 
 ## Output
 

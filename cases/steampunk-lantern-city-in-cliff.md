@@ -9,7 +9,7 @@ A cliffside steampunk town of glowing lantern streets and stacked towers, built 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@iskanime](https://x.com/iskanime) |
-| Original post | 8.7k views · 44 likes · 0 reposts · 8 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 9.5k views · 46 likes · 0 reposts · 8 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 

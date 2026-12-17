@@ -9,7 +9,7 @@ A 28-second sneak peek recreating the Cars opening race zoom-out as a real Blend
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@krishnerkar](https://x.com/krishnerkar) |
-| Original post | 4.3k views · 67 likes · 6 reposts · 19 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 4.4k views · 67 likes · 6 reposts · 19 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Output
 
