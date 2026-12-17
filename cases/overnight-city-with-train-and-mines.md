@@ -9,7 +9,7 @@ A fully playable overnight city: five districts, forty train stops, neighbor que
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 20k views · 462 likes · 44 reposts · 89 bookmarks · 53 replies (as of 2026-12-16) |
+| Original post | 20k views · 461 likes · 44 reposts · 89 bookmarks · 53 replies (as of 2026-12-16) |
 
 ## Output
 

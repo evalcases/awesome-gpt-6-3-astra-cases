@@ -9,7 +9,7 @@ A 3D world that runs in the browser: industrial corridors and platforms with a l
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) |
-| Original post | 28k views · 565 likes · 37 reposts · 408 bookmarks · 40 replies (as of 2026-12-16) |
+| Original post | 29k views · 573 likes · 37 reposts · 411 bookmarks · 43 replies (as of 2026-12-16) |
 
 ## Output
 

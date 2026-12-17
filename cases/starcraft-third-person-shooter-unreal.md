@@ -9,7 +9,7 @@ A StarCraft-themed third-person shooter prototype that came up in Unreal Engine 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 88k views · 652 likes · 45 reposts · 258 bookmarks · 83 replies (as of 2026-12-16) |
+| Original post | 89k views · 656 likes · 45 reposts · 258 bookmarks · 82 replies (as of 2026-12-16) |
 
 ## Output
 

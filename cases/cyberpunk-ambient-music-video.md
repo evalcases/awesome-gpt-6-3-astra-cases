@@ -9,7 +9,7 @@ A five-minute cyberpunk ambient music video credited to GPT-6.3 Astra, moving th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alexwg](https://x.com/alexwg) |
-| Original post | 11k views · 270 likes · 16 reposts · 29 bookmarks · 29 replies (as of 2026-12-16) |
+| Original post | 21k views · 492 likes · 28 reposts · 64 bookmarks · 40 replies (as of 2026-12-16) |
 
 ## Output
 

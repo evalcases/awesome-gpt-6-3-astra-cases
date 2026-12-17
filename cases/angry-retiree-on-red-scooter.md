@@ -9,7 +9,7 @@ A trailer beat of a furious white-haired retiree on a decorated red scooter unde
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 58k views · 453 likes · 54 reposts · 138 bookmarks · 36 replies (as of 2026-12-16) |
+| Original post | 58k views · 451 likes · 55 reposts · 140 bookmarks · 37 replies (as of 2026-12-16) |
 
 ## Output
 

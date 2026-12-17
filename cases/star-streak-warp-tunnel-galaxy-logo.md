@@ -9,7 +9,7 @@ A WebGL galaxy logo: radial white star streaks rush toward a black center like a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@i](https://x.com/i) |
-| Original post | 10k views · 72 likes · 1 reposts · 30 bookmarks · 12 replies (as of 2026-12-16) |
+| Original post | 10k views · 71 likes · 1 reposts · 31 bookmarks · 12 replies (as of 2026-12-16) |
 
 ## Output
 

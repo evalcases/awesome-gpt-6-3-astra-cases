@@ -9,7 +9,7 @@ Twenty-three hours of modeling, tracking, compositing and review on the author's
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 96k views · 819 likes · 59 reposts · 878 bookmarks · 28 replies (as of 2026-12-16) |
+| Original post | 97k views · 823 likes · 59 reposts · 885 bookmarks · 29 replies (as of 2026-12-16) |
 
 ## Output
 

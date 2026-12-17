@@ -9,7 +9,7 @@ A DeGods-themed multiplayer first-person shooter that runs in the browser, with 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@pastagotsauce](https://x.com/pastagotsauce) |
-| Original post | 29k views · 266 likes · 40 reposts · 50 bookmarks · 54 replies (as of 2026-12-16) |
+| Original post | 29k views · 267 likes · 40 reposts · 51 bookmarks · 54 replies (as of 2026-12-16) |
 
 ## Output
 
