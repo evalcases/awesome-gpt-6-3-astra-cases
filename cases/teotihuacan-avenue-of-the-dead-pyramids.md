@@ -9,7 +9,7 @@ Aerial 3D recreation of Teotihuacan: stepped pyramids along the Avenue of the De
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 28k views · 440 likes · 82 reposts · 195 bookmarks · 18 replies (as of 2026-12-17) |
+| Original post | 29k views · 443 likes · 83 reposts · 197 bookmarks · 18 replies (as of 2026-12-17) |
 
 ## Output
 

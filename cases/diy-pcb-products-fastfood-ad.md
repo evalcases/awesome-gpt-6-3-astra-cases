@@ -9,7 +9,7 @@ A fast-food TV ad style video for DIY hardware the author designed with GPT 6.3 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@timzaman](https://x.com/timzaman) |
-| Original post | 5.3k views · 53 likes · 2 reposts · 33 bookmarks · 3 replies (as of 2026-12-17) |
+| Original post | 5.4k views · 54 likes · 2 reposts · 34 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 
