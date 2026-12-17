@@ -9,7 +9,7 @@ A sixty-second 4K cathedral reclaimed by forest is built in pure code across ref
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@teddyaisi](https://x.com/teddyaisi) |
-| Original post | 14k views · 239 likes · 11 reposts · 122 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 15k views · 239 likes · 11 reposts · 125 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Output
 

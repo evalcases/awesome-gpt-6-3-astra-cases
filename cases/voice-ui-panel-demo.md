@@ -9,7 +9,7 @@ A Voice UI panel built with GPT-6.3 Astra, shown as an interactive interface dem
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@guanmo_ai](https://x.com/guanmo_ai) |
-| Original post | 37k views · 668 likes · 47 reposts · 541 bookmarks · 14 replies (as of 2026-12-17) |
+| Original post | 38k views · 668 likes · 47 reposts · 541 bookmarks · 14 replies (as of 2026-12-17) |
 
 ## Output
 

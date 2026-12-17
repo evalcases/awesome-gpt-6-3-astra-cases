@@ -9,7 +9,7 @@ Blender and Unreal recreation of the 1893 World’s Fair White City from histori
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ARTiV3RSE](https://x.com/ARTiV3RSE) |
-| Original post | 3.8k views · 80 likes · 7 reposts · 42 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 3.9k views · 80 likes · 7 reposts · 44 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 
