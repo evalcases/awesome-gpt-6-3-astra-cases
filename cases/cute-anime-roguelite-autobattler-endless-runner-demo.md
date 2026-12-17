@@ -9,7 +9,7 @@ After hours of design discussion, concept art and an 8-hour persistent run, Astr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BobClowdr](https://x.com/BobClowdr) |
-| Original post | 11k views · 57 likes · 2 reposts · 45 bookmarks · 12 replies (as of 2026-12-16) |
+| Original post | 28k views · 132 likes · 8 reposts · 112 bookmarks · 33 replies (as of 2026-12-17) |
 
 ## Output
 

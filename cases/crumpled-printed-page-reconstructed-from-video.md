@@ -9,7 +9,7 @@ The author crumpled a printed page into a ball, rotated it in hand and showed GP
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@UniverseIce](https://x.com/UniverseIce) |
-| Original post | 22k views · 118 likes · 1 reposts · 24 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 1.2M views · 6.8k likes · 370 reposts · 2.3k bookmarks · 72 replies (as of 2026-12-17) |
 
 ## Output
 

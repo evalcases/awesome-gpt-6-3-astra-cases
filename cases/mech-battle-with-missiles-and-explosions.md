@@ -9,7 +9,7 @@ A stylized battle scene in a rainy futuristic city: mechs fire missiles and lase
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Belbizaz](https://x.com/Belbizaz) |
-| Original post | 8.5k views · 327 likes · 11 reposts · 87 bookmarks · 14 replies (as of 2026-12-16) |
+| Original post | 8.7k views · 334 likes · 11 reposts · 88 bookmarks · 14 replies (as of 2026-12-17) |
 
 ## Output
 

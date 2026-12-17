@@ -9,7 +9,7 @@ After 24 hours in Persistent mode, GPT 6.3 Astra recreated the music of Daft Pun
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@pedroh96](https://x.com/pedroh96) |
-| Original post | 30k views · 543 likes · 55 reposts · 272 bookmarks · 49 replies (as of 2026-12-16) |
+| Original post | 216k views · 1.7k likes · 140 reposts · 1.1k bookmarks · 99 replies (as of 2026-12-17) |
 
 ## Output
 

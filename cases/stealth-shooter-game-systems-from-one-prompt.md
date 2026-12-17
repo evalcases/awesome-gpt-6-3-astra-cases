@@ -9,7 +9,7 @@ From one prompt, GPT-6.3-Astra built a game with all models and VFX, a full shoo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Suvitruf](https://x.com/Suvitruf) |
-| Original post | 26k views · 360 likes · 2 reposts · 37 bookmarks · 60 replies (as of 2026-12-16) |
+| Original post | 56k views · 599 likes · 2 reposts · 66 bookmarks · 79 replies (as of 2026-12-17) |
 
 ## Output
 

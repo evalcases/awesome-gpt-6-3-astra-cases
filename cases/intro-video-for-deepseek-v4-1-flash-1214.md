@@ -9,7 +9,7 @@ An introduction video for DeepSeek V4.1 Flash 1214: a Codex-style prompt screen,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 6.4k views · 43 likes · 2 reposts · 12 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 6.5k views · 44 likes · 2 reposts · 14 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

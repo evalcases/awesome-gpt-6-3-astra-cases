@@ -9,7 +9,7 @@ A photorealistic Three.js scene of the railway crossing near Kamakura-Kokomae st
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 15k views · 183 likes · 18 reposts · 105 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 16k views · 187 likes · 18 reposts · 107 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Prompt
 

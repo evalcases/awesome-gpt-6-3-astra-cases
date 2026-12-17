@@ -9,7 +9,7 @@ The author used Astra 6.3 with Unreal Engine, ElevenLabs, NVIDIA and fal to buil
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@cemnahit](https://x.com/cemnahit) |
-| Original post | 8.5k views · 193 likes · 7 reposts · 61 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 23k views · 549 likes · 24 reposts · 188 bookmarks · 9 replies (as of 2026-12-17) |
 
 ## Output
 

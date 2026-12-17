@@ -9,7 +9,7 @@ Given access to about 20 TB of the author's projects, samples and unfinished ide
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 6.8k views · 96 likes · 6 reposts · 72 bookmarks · 15 replies (as of 2026-12-16) |
+| Original post | 15k views · 211 likes · 18 reposts · 169 bookmarks · 26 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Les Catalan Rooms, a short first-person horror experience set at Christmas 1996 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@senyorfont](https://x.com/senyorfont) |
-| Original post | 4.2k views · 90 likes · 17 reposts · 44 bookmarks · 18 replies (as of 2026-12-16) |
+| Original post | 9.6k views · 132 likes · 24 reposts · 64 bookmarks · 22 replies (as of 2026-12-17) |
 
 ## Output
 
