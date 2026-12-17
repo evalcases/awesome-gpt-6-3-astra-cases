@@ -9,7 +9,7 @@ Rubzem made an open-world racing game from scratch in one day with GPT-6.3 Astra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Rubzem](https://x.com/Rubzem) |
-| Original post | 45k views · 81 likes · 15 reposts · 61 bookmarks · 31 replies (as of 2026-12-16) |
+| Original post | 45k views · 82 likes · 15 reposts · 62 bookmarks · 31 replies (as of 2026-12-17) |
 
 ## Output
 
