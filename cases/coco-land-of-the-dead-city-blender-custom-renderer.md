@@ -10,7 +10,7 @@ Two videos flying through a recreation of the land of the dead from the movie Co
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@krishnerkar](https://x.com/krishnerkar) |
-| Original post | 15k views · 274 likes · 17 reposts · 147 bookmarks · 25 replies (as of 2026-12-16) |
+| Original post | 15k views · 277 likes · 17 reposts · 149 bookmarks · 25 replies (as of 2026-12-17) |
 
 ## Output
 
