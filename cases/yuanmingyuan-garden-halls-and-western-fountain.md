@@ -9,7 +9,7 @@ A 30-second view of Yuanmingyuan with lakeside halls, a stone arch bridge and bi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@shenfanlaogou](https://x.com/shenfanlaogou) |
-| Original post | 7.3k views · 54 likes · 1 reposts · 9 bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 7.3k views · 54 likes · 1 reposts · 9 bookmarks · 17 replies (as of 2026-12-17) |
 
 ## Output
 

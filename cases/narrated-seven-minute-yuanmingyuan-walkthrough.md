@@ -9,7 +9,7 @@ A revised 7-minute 4K walkthrough of Yuanmingyuan before it was destroyed, addin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Delroy715](https://x.com/Delroy715) |
-| Original post | 42k views · 295 likes · 61 reposts · 192 bookmarks · 18 replies (as of 2026-12-16) |
+| Original post | 42k views · 295 likes · 61 reposts · 190 bookmarks · 18 replies (as of 2026-12-17) |
 
 ## Prompt
 
