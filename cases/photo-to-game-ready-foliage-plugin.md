@@ -9,7 +9,7 @@ A custom Unity plugin that takes one plant photo, builds a paintable foliage ass
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 304k views · 3.4k likes · 257 reposts · 1.4k bookmarks · 61 replies (as of 2026-12-17) |
+| Original post | 356k views · 3.7k likes · 278 reposts · 1.5k bookmarks · 62 replies (as of 2026-12-18) |
 
 ## Output
 

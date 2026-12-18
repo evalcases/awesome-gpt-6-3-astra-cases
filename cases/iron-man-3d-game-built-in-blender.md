@@ -9,7 +9,7 @@ A 3D game scene with Iron Man in red armor, a neon city and a large ring structu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Mnilax](https://x.com/Mnilax) |
-| Original post | 18k views · 181 likes · 13 reposts · 158 bookmarks · 29 replies (as of 2026-12-17) |
+| Original post | 18k views · 180 likes · 13 reposts · 160 bookmarks · 29 replies (as of 2026-12-18) |
 
 ## Output
 

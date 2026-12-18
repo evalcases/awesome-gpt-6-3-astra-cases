@@ -9,7 +9,7 @@ A video made with one prompt that moves through German landmarks, including Colo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@krypto_wurfel](https://x.com/krypto_wurfel) |
-| Original post | 21k views · 7 likes · 0 reposts · 0 bookmarks · 2 replies (as of 2026-12-17) |
+| Original post | 21k views · 7 likes · 0 reposts · 0 bookmarks · 2 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Gameplay of Fortsembly, a building and survival game with trees, ramps and woode
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Amirobtw](https://x.com/Amirobtw) |
-| Original post | 8.5k views · 89 likes · 0 reposts · 59 bookmarks · 9 replies (as of 2026-12-17) |
+| Original post | 8.7k views · 89 likes · 0 reposts · 59 bookmarks · 9 replies (as of 2026-12-18) |
 
 ## Output
 
