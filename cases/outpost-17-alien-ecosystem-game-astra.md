@@ -9,7 +9,7 @@ Outpost 17, a playable alien ecosystem game demo built with GPT-6.3 Astra direct
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) |
-| Original post | 7.9k views · 201 likes · 18 reposts · 91 bookmarks · 20 replies (as of 2026-12-17) |
+| Original post | 12k views · 305 likes · 20 reposts · 142 bookmarks · 28 replies (as of 2026-12-18) |
 
 ## Output
 

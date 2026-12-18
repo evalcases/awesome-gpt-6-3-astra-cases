@@ -9,7 +9,7 @@ An animated explainer titled Robotics Engineering, made with GPT-6.3 Astra, that
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xKapri](https://x.com/0xKapri) |
-| Original post | 4.7k views · 123 likes · 21 reposts · 87 bookmarks · 13 replies (as of 2026-12-17) |
+| Original post | 7.6k views · 172 likes · 30 reposts · 134 bookmarks · 14 replies (as of 2026-12-18) |
 
 ## Output
 

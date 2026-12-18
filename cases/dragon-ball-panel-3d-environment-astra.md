@@ -9,7 +9,7 @@ An iconic Dragon Ball manga panel turned into a full 3D explorable environment w
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@skirano](https://x.com/skirano) |
-| Original post | 49k views · 1.6k likes · 115 reposts · 638 bookmarks · 42 replies (as of 2026-12-17) |
+| Original post | 204k views · 4.7k likes · 371 reposts · 1.8k bookmarks · 122 replies (as of 2026-12-18) |
 
 ## Output
 

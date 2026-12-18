@@ -9,7 +9,7 @@ A game that turns cleaning into play: the author's apartment was scanned and the
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@boowazo](https://x.com/boowazo) |
-| Original post | 30k views · 212 likes · 18 reposts · 127 bookmarks · 15 replies (as of 2026-12-17) |
+| Original post | 68k views · 482 likes · 40 reposts · 274 bookmarks · 20 replies (as of 2026-12-18) |
 
 ## Output
 

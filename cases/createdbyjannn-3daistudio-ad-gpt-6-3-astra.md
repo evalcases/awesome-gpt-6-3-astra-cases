@@ -10,7 +10,7 @@ One-shot promotional ad clip generated with GPT-6.3 Astra for 3DAI Studio.
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@CreatedByJannn](https://x.com/CreatedByJannn) |
-| Original post | 6.8k views · 79 likes · 2 reposts · 41 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 6.9k views · 79 likes · 2 reposts · 41 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 
