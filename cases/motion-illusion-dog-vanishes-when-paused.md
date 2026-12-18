@@ -9,7 +9,7 @@ A viral optical illusion made by GPT-6.3 Astra: a moving field of colorful noise
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@RodmanAi](https://x.com/RodmanAi) |
-| Original post | 400k views · 2.2k likes · 295 reposts · 1k bookmarks · 79 replies (as of 2026-12-17) |
+| Original post | 402k views · 2.2k likes · 295 reposts · 1k bookmarks · 79 replies (as of 2026-12-18) |
 
 ## Output
 
