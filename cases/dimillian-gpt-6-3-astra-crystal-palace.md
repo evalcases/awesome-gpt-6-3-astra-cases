@@ -10,7 +10,7 @@ Dimillian shows GPT-6.3 Astra reconstructing London’s destroyed Crystal Palace
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 893k views · 7.1k likes · 527 reposts · 2.7k bookmarks · 243 replies (as of 2026-12-17) |
+| Original post | 898k views · 7.1k likes · 526 reposts · 2.7k bookmarks · 243 replies (as of 2026-12-18) |
 
 ## Output
 
