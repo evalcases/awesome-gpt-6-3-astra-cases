@@ -19,7 +19,7 @@ Watch the uploaded reference videos purely as inspiration and style direction wi
 
 ## Output
 
-[![ElevenLabs launch video with code-made motion graphics — watch on EvalCases](https://files.evalcases.com/cases/elevenlabs-launch-motion-video/x-poster-4c3c6b8bedb4.jpg)](https://www.evalcases.com/cases/elevenlabs-launch-motion-video)
+[![ElevenLabs launch video with code-made motion graphics — watch on EvalCases](https://files.evalcases.com/cases/elevenlabs-launch-motion-video/poster-03f42a9a17d2.jpg)](https://www.evalcases.com/cases/elevenlabs-launch-motion-video)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/elevenlabs-launch-motion-video)
 

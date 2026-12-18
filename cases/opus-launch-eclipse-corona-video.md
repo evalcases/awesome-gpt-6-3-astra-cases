@@ -29,7 +29,7 @@ And yeah, try to make it fast without compromising the quality.
 
 ## Output
 
-[![Eclipse corona launch video made for Opus 5.6 — watch on EvalCases](https://files.evalcases.com/cases/opus-launch-eclipse-corona-video/x-poster-5e4c4d947e24.jpg)](https://www.evalcases.com/cases/opus-launch-eclipse-corona-video)
+[![Eclipse corona launch video made for Opus 5.6 — watch on EvalCases](https://files.evalcases.com/cases/opus-launch-eclipse-corona-video/poster-7e484045158f.jpg)](https://www.evalcases.com/cases/opus-launch-eclipse-corona-video)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/opus-launch-eclipse-corona-video)
 

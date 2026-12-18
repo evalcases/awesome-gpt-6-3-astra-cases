@@ -9,7 +9,7 @@ A 4K ray-traced afternoon in a coastal town harbor, where boats climb 20 meters 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@teddyaisi](https://x.com/teddyaisi) |
-| Original post | 2.9k views · 89 likes · 6 reposts · 39 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 11k views · 317 likes · 24 reposts · 176 bookmarks · 16 replies (as of 2026-12-18) |
 
 ## Output
 
