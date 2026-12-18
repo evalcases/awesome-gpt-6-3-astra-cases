@@ -11,6 +11,12 @@ A mirror selfie video in which the person in the reflection holds a fireball, fo
 | Author | [@senyorfont](https://x.com/senyorfont) |
 | Original post | 14k views · 171 likes · 7 reposts · 47 bookmarks · 13 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Vale, mira, aquest vídeo sóc jo davant del mirall i em trec una pilota de tenis de la butxaca del jersei i més endavant l’ensenyo a càmera. Vull que facis un efecte visual en què aquesta pilota és una bola de foc i al final de tot veuràs que bufo la bola i s’apaga. Vull que aleshores s’apagui. Pots fer servir tots els recursos que vulguis, inclús Blender, el que sigui, però ha de ser molt realista. És una demostració molt important. ha de ser el mes fotorealista possible i professional
+```
+
 ## Output
 
 [![Mirror Selfie VFX with a Fireball and an Apple — watch on EvalCases](https://files.evalcases.com/cases/mirror-selfie-fireball-then-apple-vfx-astra/x-poster-ccaf506ae5b7.jpg)](https://www.evalcases.com/cases/mirror-selfie-fireball-then-apple-vfx-astra)

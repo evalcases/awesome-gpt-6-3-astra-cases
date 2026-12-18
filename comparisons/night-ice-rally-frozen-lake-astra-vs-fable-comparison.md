@@ -9,7 +9,13 @@ A video stacked top and bottom, labeled CHATGPT 6.3 ASTRA above and CLAUDE FABLE
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Dain0x](https://x.com/Dain0x) |
-| Original post | 9.9k views · 56 likes · 1 reposts · 38 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 9.9k views · 56 likes · 1 reposts · 38 bookmarks · 5 replies (as of 2026-12-18) |
+
+## Prompt
+
+```text
+night rally up a frozen mountain road, roof lights on, then straight out onto a frozen lake. three.js, 16 seconds
+```
 
 ## Side-by-side output
 

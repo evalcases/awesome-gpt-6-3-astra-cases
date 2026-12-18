@@ -9,7 +9,7 @@ HououinTyouma asked Astra 6.3 to make the least AI-slop video it possibly can.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@HououinTyouma](https://x.com/HououinTyouma) |
-| Original post | 20k views · 328 likes · 7 reposts · 61 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 20k views · 328 likes · 7 reposts · 60 bookmarks · 10 replies (as of 2026-12-18) |
 
 ## Output
 
