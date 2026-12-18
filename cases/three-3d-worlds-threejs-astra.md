@@ -9,7 +9,7 @@ Three 3D worlds, including a cherry-blossom valley, a seaside village and a blue
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Bhavani_00007](https://x.com/Bhavani_00007) |
-| Original post | 15k views · 340 likes · 37 reposts · 180 bookmarks · 42 replies (as of 2026-12-18) |
+| Original post | 15k views · 344 likes · 37 reposts · 182 bookmarks · 44 replies (as of 2026-12-18) |
 
 ## Prompt
 

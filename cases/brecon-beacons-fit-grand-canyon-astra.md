@@ -9,7 +9,7 @@ A burst of vibe coding with GPT-6.3 Astra produced an interactive 3D tool that d
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@simonw](https://x.com/simonw) |
-| Original post | 9.3k views · 61 likes · 5 reposts · 14 bookmarks · 41 replies (as of 2026-12-18) |
+| Original post | 22k views · 152 likes · 8 reposts · 38 bookmarks · 94 replies (as of 2026-12-18) |
 
 ## Output
 

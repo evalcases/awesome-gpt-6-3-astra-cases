@@ -9,7 +9,7 @@ A captioned vertical edit of a talking-head video, cut with city footage, a guit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@rileybrown](https://x.com/rileybrown) |
-| Original post | 42k views · 464 likes · 34 reposts · 344 bookmarks · 36 replies (as of 2026-12-18) |
+| Original post | 44k views · 516 likes · 39 reposts · 369 bookmarks · 36 replies (as of 2026-12-18) |
 
 ## Output
 

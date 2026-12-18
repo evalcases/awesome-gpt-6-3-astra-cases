@@ -9,7 +9,7 @@ Astra 6.3 used historical photos to bring back the demolished 1915 Panama-Pacifi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@snowmaker](https://x.com/snowmaker) |
-| Original post | 388k views · 3.5k likes · 298 reposts · 1.5k bookmarks · 229 replies (as of 2026-12-18) |
+| Original post | 682k views · 5k likes · 416 reposts · 2.1k bookmarks · 308 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A single prompt in Astra 6.3 produced a boss hunt: a swordsman and his party fig
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | One-shot |
 | Author | [@Kuzoxbt](https://x.com/Kuzoxbt) |
-| Original post | 8.6k views · 82 likes · 5 reposts · 57 bookmarks · 20 replies (as of 2026-12-18) |
+| Original post | 32k views · 188 likes · 13 reposts · 124 bookmarks · 37 replies (as of 2026-12-18) |
 
 ## Output
 

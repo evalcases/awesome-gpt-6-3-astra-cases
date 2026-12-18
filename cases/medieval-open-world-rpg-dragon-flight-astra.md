@@ -9,7 +9,7 @@ A Witcher 3-inspired medieval open-world RPG that runs in the browser, with a dr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@TokenGremlin](https://x.com/TokenGremlin) |
-| Original post | 87k views · 1.5k likes · 106 reposts · 764 bookmarks · 123 replies (as of 2026-12-18) |
+| Original post | 92k views · 1.6k likes · 114 reposts · 808 bookmarks · 128 replies (as of 2026-12-18) |
 
 ## Output
 

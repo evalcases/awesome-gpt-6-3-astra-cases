@@ -9,7 +9,7 @@ The author asked ChatGPT Astra 6.3 to scan the Lego blocks dumped out and create
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@setupspawn](https://x.com/setupspawn) |
-| Original post | 16k views · 250 likes · 16 reposts · 104 bookmarks · 32 replies (as of 2026-12-18) |
+| Original post | 80k views · 707 likes · 52 reposts · 332 bookmarks · 55 replies (as of 2026-12-18) |
 
 ## Output
 

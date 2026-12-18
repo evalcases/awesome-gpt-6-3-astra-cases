@@ -9,7 +9,7 @@ A cinematic scene of yellow taxis and cars flying and tumbling over a rainy city
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mansfieldrv6](https://x.com/mansfieldrv6) |
-| Original post | 35k views · 180 likes · 7 reposts · 74 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 39k views · 207 likes · 7 reposts · 84 bookmarks · 7 replies (as of 2026-12-18) |
 
 ## Output
 
