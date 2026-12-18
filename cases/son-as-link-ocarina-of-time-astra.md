@@ -9,7 +9,7 @@ A captioned video that puts the author's son into the original N64 Ocarina of Ti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@SimEdw](https://x.com/SimEdw) |
-| Original post | 87k views · 151 likes · 6 reposts · 53 bookmarks · 36 replies (as of 2026-12-17) |
+| Original post | 337k views · 240 likes · 9 reposts · 88 bookmarks · 67 replies (as of 2026-12-18) |
 
 ## Output
 

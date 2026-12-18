@@ -9,7 +9,7 @@ A hockey game concept with advanced skating mechanics, interactive shooting, goa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@jl19831113](https://x.com/jl19831113) |
-| Original post | 208k views · 161 likes · 5 reposts · 92 bookmarks · 101 replies (as of 2026-12-17) |
+| Original post | 866k views · 278 likes · 11 reposts · 180 bookmarks · 291 replies (as of 2026-12-18) |
 
 ## Output
 

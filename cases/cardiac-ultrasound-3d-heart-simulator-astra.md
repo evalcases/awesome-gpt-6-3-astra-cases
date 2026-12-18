@@ -9,7 +9,7 @@ A free simulator for learning cardiac ultrasound: a 3D heart with every structur
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@olachancemd](https://x.com/olachancemd) |
-| Original post | 16k views · 352 likes · 79 reposts · 291 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 31k views · 599 likes · 131 reposts · 511 bookmarks · 18 replies (as of 2026-12-18) |
 
 ## Output
 

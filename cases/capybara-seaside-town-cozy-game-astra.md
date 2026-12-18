@@ -9,7 +9,7 @@ A fully interactive cozy game set in a simulated Japanese seaside town, where th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@venturetwins](https://x.com/venturetwins) |
-| Original post | 5.6k views · 52 likes · 10 reposts · 13 bookmarks · 14 replies (as of 2026-12-17) |
+| Original post | 8.6k views · 77 likes · 13 reposts · 17 bookmarks · 15 replies (as of 2026-12-18) |
 
 ## Output
 

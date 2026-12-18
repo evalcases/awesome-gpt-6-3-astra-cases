@@ -9,7 +9,7 @@ A twin-crescent void sickle with a glowing crystal blade, hooked steel head and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@shmopixbzn](https://x.com/shmopixbzn) |
-| Original post | 25k views · 215 likes · 12 reposts · 279 bookmarks · 22 replies (as of 2026-12-17) |
+| Original post | 94k views · 618 likes · 25 reposts · 703 bookmarks · 55 replies (as of 2026-12-18) |
 
 ## Prompt
 

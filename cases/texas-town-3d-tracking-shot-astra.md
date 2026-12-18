@@ -9,7 +9,7 @@ A 9-second one-take tracking shot through a 3D-built Texas town with neon diners
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@eliott__mogenet](https://x.com/eliott__mogenet) |
-| Original post | 27k views · 630 likes · 56 reposts · 587 bookmarks · 87 replies (as of 2026-12-17) |
+| Original post | 63k views · 1.3k likes · 98 reposts · 1.2k bookmarks · 169 replies (as of 2026-12-18) |
 
 ## Output
 

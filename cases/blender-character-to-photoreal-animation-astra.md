@@ -9,7 +9,7 @@ A grey Blender head model is turned into a photorealistic animated woman with ch
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@barkmeta](https://x.com/barkmeta) |
-| Original post | 56k views · 1k likes · 102 reposts · 667 bookmarks · 88 replies (as of 2026-12-17) |
+| Original post | 170k views · 2.4k likes · 189 reposts · 1.5k bookmarks · 128 replies (as of 2026-12-18) |
 
 ## Output
 

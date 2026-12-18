@@ -9,7 +9,7 @@ A speed painting timelapse made with GPT Astra 6.3.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@promptprxncess](https://x.com/promptprxncess) |
-| Original post | 24k views · 33 likes · 2 reposts · 7 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 42k views · 51 likes · 4 reposts · 13 bookmarks · 6 replies (as of 2026-12-18) |
 
 ## Output
 

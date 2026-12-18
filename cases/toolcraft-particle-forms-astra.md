@@ -9,7 +9,7 @@ Glowing blue particle clouds in a dark editor with control panels, morphing betw
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@kubadesign](https://x.com/kubadesign) |
-| Original post | 4.7k views · 146 likes · 1 reposts · 85 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 6.9k views · 205 likes · 3 reposts · 129 bookmarks · 11 replies (as of 2026-12-18) |
 
 ## Output
 

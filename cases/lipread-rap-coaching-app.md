@@ -9,7 +9,7 @@ A screen recording of an app titled Starin' Through My Rear View: a webcam view 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@alliekmiller](https://x.com/alliekmiller) |
-| Original post | 10k views · 70 likes · 3 reposts · 21 bookmarks · 15 replies (as of 2026-12-17) |
+| Original post | 11k views · 74 likes · 3 reposts · 21 bookmarks · 16 replies (as of 2026-12-18) |
 
 ## Output
 

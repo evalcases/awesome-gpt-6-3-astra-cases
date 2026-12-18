@@ -9,7 +9,7 @@ A 3D simulator of Buenos Aires city transport built from public data with Astra 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@0xBizk](https://x.com/0xBizk) |
-| Original post | 14k views · 297 likes · 22 reposts · 143 bookmarks · 19 replies (as of 2026-12-17) |
+| Original post | 21k views · 443 likes · 43 reposts · 224 bookmarks · 32 replies (as of 2026-12-18) |
 
 ## Output
 

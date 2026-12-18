@@ -9,7 +9,7 @@ A realistic medieval 3D environment with stained glass windows and puddle reflec
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@densemodel](https://x.com/densemodel) |
-| Original post | 12k views · 30 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-17) |
+| Original post | 28k views · 185 likes · 6 reposts · 20 bookmarks · 2 replies (as of 2026-12-18) |
 
 ## Output
 

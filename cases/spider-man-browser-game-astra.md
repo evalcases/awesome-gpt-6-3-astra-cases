@@ -9,7 +9,7 @@ A Spider-Man style game playable in the browser, built with GPT 6.3 Astra, Blend
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@16_shazeb](https://x.com/16_shazeb) |
-| Original post | 6.7k views · 20 likes · 1 reposts · 17 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 29k views · 55 likes · 3 reposts · 39 bookmarks · 26 replies (as of 2026-12-18) |
 
 ## Output
 

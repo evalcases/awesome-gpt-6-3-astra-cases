@@ -9,7 +9,7 @@ BX3D, a NES 3D engine prototype that runs on original MMC5 hardware without 3D a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@benjedwards](https://x.com/benjedwards) |
-| Original post | 273k views · 4.4k likes · 409 reposts · 1.4k bookmarks · 197 replies (as of 2026-12-17) |
+| Original post | 1.1M views · 12k likes · 1k reposts · 3.8k bookmarks · 444 replies (as of 2026-12-18) |
 
 ## Output
 

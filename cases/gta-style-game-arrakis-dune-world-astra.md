@@ -9,7 +9,7 @@ A GTA6-style game set in the world of Arrakis, made with GPT-6.3 Astra, fal, Ble
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@dabit3](https://x.com/dabit3) |
-| Original post | 34k views · 861 likes · 27 reposts · 121 bookmarks · 42 replies (as of 2026-12-17) |
+| Original post | 43k views · 972 likes · 29 reposts · 143 bookmarks · 50 replies (as of 2026-12-18) |
 
 ## Output
 

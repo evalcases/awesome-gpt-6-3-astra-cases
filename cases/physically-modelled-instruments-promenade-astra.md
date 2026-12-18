@@ -9,7 +9,7 @@ A demo of physically modelled instruments, including a trumpet and strings shown
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mgeorgi](https://x.com/mgeorgi) |
-| Original post | 19k views · 97 likes · 10 reposts · 80 bookmarks · 26 replies (as of 2026-12-17) |
+| Original post | 48k views · 155 likes · 20 reposts · 145 bookmarks · 50 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A side-by-side guessing game with two gun models of about 60k triangles each in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 5.6k views · 48 likes · 6 reposts · 33 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 16k views · 111 likes · 7 reposts · 87 bookmarks · 36 replies (as of 2026-12-18) |
 
 ## Output
 

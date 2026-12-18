@@ -9,7 +9,7 @@ A Crystal Mountain skiing game made for the author's son and featuring him, buil
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ChanceKelch](https://x.com/ChanceKelch) |
-| Original post | 5.3k views · 34 likes · 6 reposts · 11 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 11k views · 63 likes · 7 reposts · 29 bookmarks · 16 replies (as of 2026-12-18) |
 
 ## Output
 

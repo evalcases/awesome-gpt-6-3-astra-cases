@@ -9,7 +9,7 @@ A recreated 3D walkthrough of Jerry Seinfeld's apartment with a few interactive 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@joelcomm](https://x.com/joelcomm) |
-| Original post | 30k views · 445 likes · 31 reposts · 146 bookmarks · 43 replies (as of 2026-12-17) |
+| Original post | 34k views · 504 likes · 35 reposts · 174 bookmarks · 49 replies (as of 2026-12-18) |
 
 ## Output
 
