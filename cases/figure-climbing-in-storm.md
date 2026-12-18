@@ -9,7 +9,7 @@ Close tracking over parchment type as a neon yellow highlight lands on the i in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@pankajkumar_dev](https://x.com/pankajkumar_dev) |
-| Original post | 3.2k views · 52 likes · 2 reposts · 18 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 3.3k views · 52 likes · 2 reposts · 18 bookmarks · 7 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A YouTube live demo where commenting with Astra makes your own icon appear on st
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@nkjzm](https://x.com/nkjzm) |
-| Original post | 17k views · 115 likes · 3 reposts · 87 bookmarks · 1 replies (as of 2026-12-17) |
+| Original post | 17k views · 115 likes · 3 reposts · 87 bookmarks · 1 replies (as of 2026-12-18) |
 
 ## Output
 

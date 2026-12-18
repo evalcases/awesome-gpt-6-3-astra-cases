@@ -9,7 +9,7 @@ A Node/React timelapse encoder for camera burst frames, with Haneda flight overl
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@clockmaker](https://x.com/clockmaker) |
-| Original post | 5.4k views · 66 likes · 10 reposts · 24 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 5.4k views · 66 likes · 10 reposts · 24 bookmarks · 4 replies (as of 2026-12-18) |
 
 ## Output
 

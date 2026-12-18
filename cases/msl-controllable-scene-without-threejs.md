@@ -9,7 +9,7 @@ An almost-MSL-only controllable scene runs in about 200 lines without Three.js.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@paseriINU](https://x.com/paseriINU) |
-| Original post | 3.2k views · 55 likes · 7 reposts · 11 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 3.2k views · 55 likes · 7 reposts · 11 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 

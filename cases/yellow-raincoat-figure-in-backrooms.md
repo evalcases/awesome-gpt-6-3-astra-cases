@@ -9,7 +9,7 @@ A Blender Backrooms short GPT-6.3 Astra wrote and rendered in about 50 minutes, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@HauntedAI](https://x.com/HauntedAI) |
-| Original post | 9.9k views · 159 likes · 15 reposts · 40 bookmarks · 18 replies (as of 2026-12-17) |
+| Original post | 10k views · 161 likes · 14 reposts · 41 bookmarks · 18 replies (as of 2026-12-18) |
 
 ## Output
 
