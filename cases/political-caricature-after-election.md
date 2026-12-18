@@ -9,7 +9,7 @@ A video that builds a political caricature of a losing left-wing side from rough
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ORamosBets](https://x.com/ORamosBets) |
-| Original post | 6.3k views · 47 likes · 5 reposts · 0 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 6.4k views · 47 likes · 5 reposts · 0 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 

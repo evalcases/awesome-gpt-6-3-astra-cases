@@ -9,7 +9,7 @@ A 2D chibi concept sheet turned into a 3D mesh, shown as a build timelapse and a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@lkzxst](https://x.com/lkzxst) |
-| Original post | 12k views · 206 likes · 21 reposts · 199 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 12k views · 207 likes · 21 reposts · 201 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Prompt
 

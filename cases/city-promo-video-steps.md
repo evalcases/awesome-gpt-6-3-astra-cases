@@ -9,7 +9,7 @@ A city promotional video showing a traditional temple complex and its long stone
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Elleelledu](https://x.com/Elleelledu) |
-| Original post | 9.3k views · 48 likes · 1 reposts · 37 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 9.4k views · 48 likes · 1 reposts · 37 bookmarks · 16 replies (as of 2026-12-18) |
 
 ## Output
 

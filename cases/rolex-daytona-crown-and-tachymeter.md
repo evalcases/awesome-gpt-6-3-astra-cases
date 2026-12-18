@@ -9,7 +9,7 @@ Macro of a polished chronograph crown and black tachymeter bezel showing 400–2
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 30k views · 273 likes · 14 reposts · 187 bookmarks · 17 replies (as of 2026-12-17) |
+| Original post | 30k views · 271 likes · 14 reposts · 187 bookmarks · 17 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ First-person Roblox pirate view: hook in hand on a wooden raft toward a ship in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 12k views · 141 likes · 0 reposts · 64 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 12k views · 142 likes · 0 reposts · 64 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 
