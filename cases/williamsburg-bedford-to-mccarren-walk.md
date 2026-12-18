@@ -9,7 +9,7 @@ ghosttyped had Astra 6.3 in persist mode use three.js to make Williamsburg from 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ghosttyped](https://x.com/ghosttyped) |
-| Original post | 4.4k views · 81 likes · 2 reposts · 31 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 4.5k views · 81 likes · 2 reposts · 32 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 
