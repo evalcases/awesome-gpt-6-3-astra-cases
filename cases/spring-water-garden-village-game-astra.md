@@ -9,7 +9,7 @@ A tour of the spring water garden outside a village in a solo developer's Ghibli
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@NymkinGame](https://x.com/NymkinGame) |
-| Original post | 3.1k views · 80 likes · 4 reposts · 28 bookmarks · 15 replies (as of 2026-12-17) |
+| Original post | 13k views · 334 likes · 17 reposts · 153 bookmarks · 48 replies (as of 2026-12-18) |
 
 ## Output
 

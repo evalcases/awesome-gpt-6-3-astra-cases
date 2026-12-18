@@ -9,7 +9,7 @@ A screen recording of a GPT-6.3 Astra diagnosis demo: a dark interface asks what
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@LiorNsnd](https://x.com/LiorNsnd) |
-| Original post | 5.7k views · 37 likes · 2 reposts · 16 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 5.8k views · 37 likes · 2 reposts · 16 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 

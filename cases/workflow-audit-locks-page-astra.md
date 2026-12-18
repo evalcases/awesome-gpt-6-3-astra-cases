@@ -9,7 +9,7 @@ A dark single-screen audit page built by GPT-6.3 Astra: a route across the top f
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Voxyz_ai](https://x.com/Voxyz_ai) |
-| Original post | 10k views · 126 likes · 7 reposts · 247 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 15k views · 146 likes · 8 reposts · 301 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Prompt
 
