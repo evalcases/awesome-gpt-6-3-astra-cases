@@ -9,7 +9,7 @@ An interactive Live2D-style website featuring Skirk from Genshin Impact and Odet
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Sumus_Os](https://x.com/Sumus_Os) |
-| Original post | 91k views · 1k likes · 47 reposts · 508 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 181k views · 1.7k likes · 68 reposts · 816 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 

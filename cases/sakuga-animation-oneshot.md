@@ -9,7 +9,7 @@ A sakuga-style animation was one-shotted after other LLMs could not produce the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NEXUS_TO_NOVA](https://x.com/NEXUS_TO_NOVA) |
-| Original post | 56k views · 734 likes · 44 reposts · 521 bookmarks · 44 replies (as of 2026-12-17) |
+| Original post | 58k views · 742 likes · 44 reposts · 531 bookmarks · 44 replies (as of 2026-12-18) |
 
 ## Output
 

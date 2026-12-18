@@ -9,7 +9,7 @@ Peach Blossom Spring was built as a 3D extreme comparison: Three.js in 20 minute
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@linlin454136](https://x.com/linlin454136) |
-| Original post | 7.5k views · 31 likes · 6 reposts · 23 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 7.5k views · 31 likes · 6 reposts · 23 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 
