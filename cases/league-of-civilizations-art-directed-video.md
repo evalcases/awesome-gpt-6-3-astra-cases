@@ -9,7 +9,7 @@ SevDeutsch posted a League of Civilizations video, calling GPT 6.3 Astra an art 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@SevDeutsch](https://x.com/SevDeutsch) |
-| Original post | 5.9k views · 208 likes · 2 reposts · 37 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 5.9k views · 208 likes · 2 reposts · 37 bookmarks · 4 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ EternalLink3D posted visual effects implemented in one shot by Astra6.3.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@EternalLink3D](https://x.com/EternalLink3D) |
-| Original post | 18k views · 295 likes · 17 reposts · 225 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 18k views · 296 likes · 17 reposts · 225 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 
