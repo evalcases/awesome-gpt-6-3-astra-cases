@@ -56,6 +56,8 @@ Adapt internal resolution to frame rate. Respect reduced-motion preferences. Tes
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/scrapjaw-164kb-webgl-space-shooter-astra)
 
+[Output link](https://scrapjaw.vercel.app/)
+
 **Note:** Via @vib3coded on X. 164 KB 3D space shooter built by GPT-6.3 Astra with JavaScript and WebGL 2. The full prompt is in the author's reply.
 
 ---

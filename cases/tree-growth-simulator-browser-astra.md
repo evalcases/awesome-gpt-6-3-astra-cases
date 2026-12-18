@@ -17,6 +17,8 @@ An open-source tree simulator in the browser, built with GPT 6.3 Astra: tree gro
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/tree-growth-simulator-browser-astra)
 
+[Output link](https://patch.gg/blendi/tree-lab)
+
 **Note:** Via @BlendiByl on X.
 
 ---

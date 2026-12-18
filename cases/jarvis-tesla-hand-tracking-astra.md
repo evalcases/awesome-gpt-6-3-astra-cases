@@ -17,6 +17,8 @@ A recreation of the Jarvis scene from Iron Man in the browser: webcam hand track
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jarvis-tesla-hand-tracking-astra)
 
+[Output link](https://model-3.s4sbb.chatgpt.site/)
+
 **Note:** Via @shw1nm on X.
 
 ---

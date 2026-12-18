@@ -18,6 +18,8 @@ A real-time browser scene of ocean waves rolling onto a sandy shore, an aerial v
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/shoreline-ocean-waves-with-boat-and-sunset)
 
+[Output link](https://tideline-shore-3d-f81ab.gruberbuilds.chatgpt.site/)
+
 **Note:** Real-time shoreline ocean waves with a boat and a sunset. Via @gruberbuilds on X.
 
 ---

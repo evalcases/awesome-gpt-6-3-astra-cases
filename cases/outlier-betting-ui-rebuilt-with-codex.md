@@ -17,6 +17,8 @@ A rebuilt Outlier betting interface: player prop lists, bar charts of hit rates,
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/outlier-betting-ui-rebuilt-with-codex)
 
+[Output link](https://linefold-tools-preview.vercel.app/)
+
 **Note:** Outlier sports betting UI rebuilt with player stats, line movement, +EV and arbitrage screens. Via @Tymaschoff on X.
 
 ---

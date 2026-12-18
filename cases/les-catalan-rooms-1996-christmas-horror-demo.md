@@ -17,6 +17,8 @@ Les Catalan Rooms, a short first-person horror experience set at Christmas 1996 
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/les-catalan-rooms-1996-christmas-horror-demo)
 
+[Output link](https://catalanrooms.cat/)
+
 **Note:** Via @senyorfont on X. The Catalan post presents Les Catalan Rooms as a short horror experience testing GPT-6.3 Astra.
 
 ---

@@ -17,6 +17,8 @@ A racing game in one HTML file where holding rewind brings a collapsing bridge b
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/collapsing-bridge-rewind-racing-game)
 
+[Output link](https://bench-portal.pages.dev/games/world-in-reverse-astra63/)
+
 **Note:** Racing game that rewinds a collapsing bridge under the car. Via @superalesha on X.
 
 ---

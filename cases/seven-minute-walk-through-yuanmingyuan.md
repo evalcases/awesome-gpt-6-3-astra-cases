@@ -23,6 +23,8 @@ A 7-minute 4K walkthrough of Yuanmingyuan before it was destroyed, starting from
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seven-minute-walk-through-yuanmingyuan)
 
+[Output link](https://yuanyang749.github.io/yuanmingyuan/)
+
 **Note:** 7 minutes, 2.03 GB; Blender modeling and Three.js animation; samples and source code shared on GitHub.
 
 ---

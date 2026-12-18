@@ -17,6 +17,8 @@ A playable anime-style 3D game made by GPT-6.3 Astra entirely through code, with
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/anime-canal-town-fishing-game-astra)
 
+[Output link](https://zwheacnbv.8x.gg/)
+
 **Note:** Via @ZeroOneCodes on X.
 
 ---

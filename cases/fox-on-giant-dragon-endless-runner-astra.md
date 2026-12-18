@@ -17,6 +17,8 @@ Made with GPT-6.3 Astra in 2 hours: a tiny fox runs on the back of a giant drago
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/fox-on-giant-dragon-endless-runner-astra)
 
+[Output link](https://ivanainai.com/foxfire)
+
 **Note:** Via @ivanainai on X. Full 3D endless runner made with GPT-6.3 Astra in 2 hours.
 
 ---

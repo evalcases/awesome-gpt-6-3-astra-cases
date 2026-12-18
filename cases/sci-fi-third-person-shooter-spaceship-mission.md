@@ -17,6 +17,8 @@ Gameplay of a sci-fi third-person shooter: an armored character moves through da
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/sci-fi-third-person-shooter-spaceship-mission)
 
+[Output link](https://hollow-wake.tokengremlin.chatgpt.site/)
+
 **Note:** Sci-fi third-person shooter mission inside a spaceship. Via @iiamjeph on X.
 
 ---

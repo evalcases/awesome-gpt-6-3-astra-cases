@@ -17,6 +17,8 @@ A walkthrough of a 3D recreation of the Umeda underground passages in Osaka, wit
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/umeda-underground-dungeon-navigation-site)
 
+[Output link](https://umeda.zizly.co/)
+
 **Note:** Umeda underground dungeon site with route navigation. Via @sumihiro on X.
 
 ---

@@ -17,6 +17,8 @@ Gameplay of Swingverse: a character swings between neon skyscrapers over a dense
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/swingverse-manhattan-scale-map-swinging-through-city)
 
+[Output link](https://swingverse.app/)
+
 **Note:** Swingverse swinging game with a Manhattan-scale city map. Via @earthtojake on X.
 
 ---

@@ -17,6 +17,8 @@ A camera tour through a stylized 3D rebuild of Monica's apartment from Friends: 
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/monica-apartment-rebuilt-from-three-photos)
 
+[Output link](https://apartment20.determinedaria8.chatgpt.site/)
+
 **Note:** Monica's apartment from Friends rebuilt in 3D from three photos. Via @Almorgand on X.
 
 ---

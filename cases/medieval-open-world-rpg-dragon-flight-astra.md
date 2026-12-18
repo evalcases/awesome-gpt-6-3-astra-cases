@@ -17,6 +17,8 @@ A Witcher 3-inspired medieval open-world RPG that runs in the browser, with a dr
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/medieval-open-world-rpg-dragon-flight-astra)
 
+[Output link](https://ashen-bell-iii.tokengremlin.chatgpt.site/)
+
 **Note:** Via @TokenGremlin on X.
 
 ---

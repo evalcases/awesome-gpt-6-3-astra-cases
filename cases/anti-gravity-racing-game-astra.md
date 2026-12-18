@@ -17,6 +17,8 @@ An anti-gravity racing game through canyons and desert tracks, made with GPT-6.3
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/anti-gravity-racing-game-astra)
 
+[Output link](https://www.astrocade.com/s/PSUMF3BAdB)
+
 **Note:** Via @PlayAstrocade on X.
 
 ---

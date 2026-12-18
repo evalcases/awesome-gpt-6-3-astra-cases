@@ -17,6 +17,8 @@ VESPER, an open-source browser game made with GPT Astra 6.3, where a robotic win
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/browser-game-robotic-creature-jungle-ruins-astra)
 
+[Output link](https://vesper-sunfall.lazypers.chatgpt.site/)
+
 **Note:** Via @pradeepXkapoor on X. A browser game that took 30% of the weekly limit; the author open-sourced it and says the colors in the live game are off and being fixed.
 
 ---

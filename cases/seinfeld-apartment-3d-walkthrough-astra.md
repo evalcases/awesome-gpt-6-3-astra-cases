@@ -17,6 +17,8 @@ A recreated 3D walkthrough of Jerry Seinfeld's apartment with a few interactive 
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seinfeld-apartment-3d-walkthrough-astra)
 
+[Output link](https://apartment-5a-walkthrough.vercel.app/)
+
 **Note:** Via @joelcomm on X.
 
 ---

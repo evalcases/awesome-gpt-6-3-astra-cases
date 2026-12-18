@@ -17,6 +17,8 @@ A fully interactive cozy game set in a simulated Japanese seaside town, where th
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/capybara-seaside-town-cozy-game-astra)
 
+[Output link](https://palcade.ai/worlds/21e824b0-25ac-4140-b78e-b2e0c53b3fba)
+
 **Note:** Via @venturetwins on X.
 
 ---

@@ -17,6 +17,8 @@ Two screenshots of the author's ARPG: the first is the version from four months 
 
 [![ARPG Game Visual Overhaul with Astra 6.3 in Persistent Mode](https://files.evalcases.com/cases/arpg-game-visual-overhaul-astra/x-image-2-2a0dae9ef79b.jpg)](https://www.evalcases.com/cases/arpg-game-visual-overhaul-astra)
 
+[Output link](https://muckborn-playtest.abumech.chatgpt.site/)
+
 **Note:** Via @ErnestoMaza on X. First picture: 4-month-old version of the game; second: visual overhaul with Astra 6.3 on Persistent mode. Recorded as one Astra run.
 
 ---

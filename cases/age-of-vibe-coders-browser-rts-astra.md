@@ -17,6 +17,8 @@ A playable browser real-time strategy demo called Age of Vibe Coders, with units
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/age-of-vibe-coders-browser-rts-astra)
 
+[Output link](https://linuskon.github.io/earthworks-rts/)
+
 **Note:** Via @Linus_K_AI on X. Age of Vibe Coders Browser RTS Demo.
 
 ---

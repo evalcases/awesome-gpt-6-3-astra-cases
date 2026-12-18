@@ -17,6 +17,8 @@ After about 9 hours of work and iterations with GPT-6.3 Astra, the author built 
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/fifa-mountains-racing-game-from-real-elevation-data)
 
+[Output link](https://fayfa-rush.n200n.chatgpt.site/)
+
 **Note:** Via @NawafAi_ on X. The Arabic post says the author designed a racing game in the Fifa mountains with GPT-6.3 Astra, using real elevation data.
 
 ---

@@ -17,6 +17,8 @@ A 3D simulator of Buenos Aires city transport built from public data with Astra 
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/buenos-aires-transit-simulator-astra)
 
+[Output link](https://simulacion-transporte.csyanzon.ar/)
+
 **Note:** Via @0xBizk on X.
 
 ---

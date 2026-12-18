@@ -17,6 +17,8 @@ BX3D, a NES 3D engine prototype that runs on original MMC5 hardware without 3D a
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/nes-3d-engine-bx3d-prototype-astra)
 
+[Output link](https://www.bxfoundry.com/bx3d/)
+
 **Note:** Via @benjedwards on X.
 
 ---

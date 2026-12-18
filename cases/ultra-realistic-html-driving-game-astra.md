@@ -18,6 +18,8 @@ An ultra-realistic driving game in a rainy city at night, 41 MB in one HTML file
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ultra-realistic-html-driving-game-astra)
 
+[Output link](https://nightline-coast-drive.basicdough1.chatgpt.site/)
+
 **Note:** Via @Morax_Hub on X. 41 MB, all in one HTML file; demo link in the post.
 
 ---

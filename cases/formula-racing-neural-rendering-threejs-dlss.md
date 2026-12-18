@@ -18,6 +18,8 @@ GPT Astra 6.3 ports a Formula racing game to DLSS 5 on an RTX 5090 and trains ne
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/formula-racing-neural-rendering-threejs-dlss)
 
+[Output link](https://formula.mindblown.ai/)
+
 **Note:** Via @mindblown_ai on X. Neural rendering trained in Three.js.
 
 ---

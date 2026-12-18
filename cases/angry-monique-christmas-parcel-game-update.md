@@ -17,6 +17,8 @@ The author's game was updated with Monique, angry about her Christmas parcel, wh
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/angry-monique-christmas-parcel-game-update)
 
+[Output link](https://vincentflibustier.com/retraitesgeantes/dlc/)
+
 **Note:** Via @vinceflibustier on X. The French post says the game update was made in 30 minutes by GPT Astra 6.3, trailer included.
 
 ---

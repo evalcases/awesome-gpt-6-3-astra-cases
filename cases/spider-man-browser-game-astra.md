@@ -17,6 +17,8 @@ A Spider-Man style game playable in the browser, built with GPT 6.3 Astra, Blend
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/spider-man-browser-game-astra)
 
+[Output link](https://kestrel-open-skies.kestrelstudios.workers.dev/)
+
 **Note:** Via @16_shazeb on X.
 
 ---

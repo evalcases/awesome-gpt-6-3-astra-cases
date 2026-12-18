@@ -17,6 +17,8 @@ Three 3D worlds, including a cherry-blossom valley, a seaside village and a blue
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/three-3d-worlds-threejs-astra)
 
+[Output link](https://staubbach-valley.gardenbook512.chatgpt.site/)
+
 **Note:** Via @Bhavani_00007 on X.
 
 ---
