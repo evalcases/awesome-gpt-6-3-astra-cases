@@ -9,7 +9,7 @@ An earlier 3D recreation of the zodiac fountain at Yuanmingyuan, with close-ups 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@unclejoe_666](https://x.com/unclejoe_666) |
-| Original post | 8.9k views · 4 likes · 0 reposts · 2 bookmarks · 2 replies (as of 2026-12-17) |
+| Original post | 9k views · 4 likes · 0 reposts · 2 bookmarks · 2 replies (as of 2026-12-18) |
 
 ## Output
 

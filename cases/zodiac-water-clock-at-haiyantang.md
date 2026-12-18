@@ -9,7 +9,7 @@ A 3D rebuild of Yuanmingyuan and the zodiac water clock at Haiyantang, where a d
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@unclejoe_666](https://x.com/unclejoe_666) |
-| Original post | 37k views · 32 likes · 3 reposts · 25 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 37k views · 32 likes · 3 reposts · 25 bookmarks · 7 replies (as of 2026-12-18) |
 
 ## Output
 
