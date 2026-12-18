@@ -11,6 +11,12 @@ Six images of redesigned app icons in material styles, including brushed metal, 
 | Author | [@HHaandr](https://x.com/HHaandr) |
 | Original post | 28k views · 232 likes · 3 reposts · 437 bookmarks · 18 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Redesign my app icon in Apple’s Icon Composer. Keep the bits that make it recognizable at a glance. Pick ONE material or physical detail that fits what the app does. Build it with separate SVG layers, tune the lighting in Icon Composer, and export the light, dark, tinted and clear versions. Compare them to the original at Home Screen size. Give me the editable .icon file and one before/after image.
+```
+
 ## Output
 
 [![App icons redesigned as brushed metal, stitched felt and letterpress](https://files.evalcases.com/cases/app-icons-redesigned-in-material-styles/x-image-951f66cdd0d0.png)](https://www.evalcases.com/cases/app-icons-redesigned-in-material-styles)

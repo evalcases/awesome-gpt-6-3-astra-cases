@@ -9,7 +9,7 @@ GPT-6.3 Astra rebuilds four cross-cut shredded documents from a single overhead 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@thijs](https://x.com/thijs) |
-| Original post | 51M views · 94k likes · 11k reposts · 33k bookmarks · 3.4k replies (as of 2026-12-17) |
+| Original post | 53M views · 95k likes · 11k reposts · 33k bookmarks · 3.5k replies (as of 2026-12-18) |
 
 ## Output
 

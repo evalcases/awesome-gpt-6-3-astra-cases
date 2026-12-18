@@ -9,7 +9,7 @@ servasyy_ai shows GPT-6.3 Astra in Codex reading a handwritten English sentence 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@servasyy_ai](https://x.com/servasyy_ai) |
-| Original post | 5.1k views · 17 likes · 2 reposts · 15 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 5.1k views · 17 likes · 2 reposts · 15 bookmarks · 7 replies (as of 2026-12-18) |
 
 ## Output
 

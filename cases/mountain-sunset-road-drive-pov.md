@@ -11,6 +11,12 @@ A first-person sunset mountain drive POV winds between autumn trees toward snow 
 | Author | [@VORTEX_Promos](https://x.com/VORTEX_Promos) |
 | Original post | 91k views · 336 likes · 3 reposts · 17 bookmarks · 28 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.
+```
+
 ## Output
 
 [![Mountain Sunset Road Drive POV — watch on EvalCases](https://files.evalcases.com/cases/mountain-sunset-road-drive-pov/x-poster-95a9602970c4.jpg)](https://www.evalcases.com/cases/mountain-sunset-road-drive-pov)

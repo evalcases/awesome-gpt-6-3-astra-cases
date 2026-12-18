@@ -11,6 +11,12 @@ A local ski hill snow app’s 3D map was improved and basically rebuilt as micro
 | Author | [@jmwind](https://x.com/jmwind) |
 | Original post | 40k views · 417 likes · 13 reposts · 308 bookmarks · 43 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Transform my existing 3D terrain map into a photorealistic, interactive landscape using real winter satellite imagery, high-resolution LiDAR elevation data, natural lighting, atmospheric haze and surrounding mountains. Add a cinematic flyover that follows the actual geography, dynamically highlighting named ski runs, glades and alpine bowls while preserving all existing interactive features.
+```
+
 ## Output
 
 [![Ski Hill 3D Map Improved Into Microservices — watch on EvalCases](https://files.evalcases.com/cases/ski-hill-3d-map-microservices/x-poster-57de9950de12.jpg)](https://www.evalcases.com/cases/ski-hill-3d-map-microservices)

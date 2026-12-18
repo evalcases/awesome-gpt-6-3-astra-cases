@@ -11,6 +11,15 @@ A peacock spider built only in Python for Blender got 70,122 overlapping scales,
 | Author | [@StanleyBuilds97](https://x.com/StanleyBuilds97) |
 | Original post | 85k views · 1.1k likes · 41 reposts · 185 bookmarks · 5 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Model an endemic Australian species in Blender:
+1. Ancient/extinct/modern (simple is fine)
+2. Full form & color, max detail—polish until ready
+3. 10s animated video
+```
+
 ## Output
 
 [![Peacock Spider With Seventy Thousand Scales in Blender — watch on EvalCases](https://files.evalcases.com/cases/peacock-spider-python-blender-dance/x-poster-22ef6275ef30.jpg)](https://www.evalcases.com/cases/peacock-spider-python-blender-dance)

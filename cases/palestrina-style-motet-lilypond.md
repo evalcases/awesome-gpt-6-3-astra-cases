@@ -11,6 +11,12 @@ Da pacem, Domine for four unaccompanied voices, written in LilyPond in the style
 | Author | [@aug5thmusic](https://x.com/aug5thmusic) |
 | Original post | 3.7k views · 56 likes · 8 reposts · 25 bookmarks · 6 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+In LilyPond, write a motet in the style of Palestrina.
+```
+
 ## Output
 
 [![Palestrina-style motet in LilyPond — watch on EvalCases](https://files.evalcases.com/cases/palestrina-style-motet-lilypond/x-poster-17618eb6308b.jpg)](https://www.evalcases.com/cases/palestrina-style-motet-lilypond)

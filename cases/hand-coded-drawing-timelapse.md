@@ -11,6 +11,16 @@ A drawing timelapse coded so the frames are drawn programmatically, with no AI-g
 | Author | [@i](https://x.com/i) |
 | Original post | 61k views · 301 likes · 38 reposts · 183 bookmarks · 13 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+Collect three reference images from the internet: an official illustration of Hatsune Miku, an anime girl pose reference, and a reference image of a female outfit. Using these three images as references, create a time-lapse video of the drawing process, depicting Hatsune Miku wearing the specified outfit and striking the specified pose.
+
+Under no circumstances should AI-generated images be created or incorporated into the artwork. Every element must be drawn from scratch, step by step, using the reference images as visual guidance.
+
+Do not use any AI image generation tools or skills under any circumstances. No AI-generated images may appear at any stage of the time-lapse video.
+```
+
 ## Output
 
 [![Drawing timelapse made without AI-generated stills — watch on EvalCases](https://files.evalcases.com/cases/hand-coded-drawing-timelapse/x-poster-9b0d6a98e2d1.jpg)](https://www.evalcases.com/cases/hand-coded-drawing-timelapse)

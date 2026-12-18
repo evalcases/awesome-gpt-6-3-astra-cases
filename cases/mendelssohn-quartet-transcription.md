@@ -9,7 +9,13 @@ aug5thmusic transcribed a movement from Mendelssohn’s sixth string quartet fro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@aug5thmusic](https://x.com/aug5thmusic) |
-| Original post | 11k views · 175 likes · 31 reposts · 66 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 11k views · 175 likes · 31 reposts · 66 bookmarks · 10 replies (as of 2026-12-18) |
+
+## Prompt
+
+```text
+Transcribe this MP3 file in LilyPond: D:\01.mp3. Work exclusively from the supplied audio. Do not search for or consult existing scores.
+```
 
 ## Output
 

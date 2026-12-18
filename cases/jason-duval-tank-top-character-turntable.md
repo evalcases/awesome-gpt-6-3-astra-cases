@@ -11,6 +11,16 @@ A 3D turntable of GTA 6's Jason Duval: stubble, white tank top, silver chain and
 | Author | [@i](https://x.com/i) |
 | Original post | 15k views · 235 likes · 17 reposts · 234 bookmarks · 22 replies (as of 2026-12-17) |
 
+## Prompt
+
+```text
+inspect the whole body from different angles, zoom into each part and list anything odd
+
+---
+
+[your fix, e.g. "the shoulders are too narrow"]
+```
+
 ## Output
 
 [![Jason Duval in a dirty tank top and backward cap — watch on EvalCases](https://files.evalcases.com/cases/jason-duval-tank-top-character-turntable/x-poster-119894b21740.jpg)](https://www.evalcases.com/cases/jason-duval-tank-top-character-turntable)
