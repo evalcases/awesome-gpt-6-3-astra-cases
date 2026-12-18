@@ -9,7 +9,7 @@ The 4K short Firefly Last Bus: Moon Crossing is computed in pure C++ across four
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@LanzhiAI](https://x.com/LanzhiAI) |
-| Original post | 5.7k views · 41 likes · 5 reposts · 30 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 5.7k views · 41 likes · 5 reposts · 30 bookmarks · 16 replies (as of 2026-12-18) |
 
 ## Output
 

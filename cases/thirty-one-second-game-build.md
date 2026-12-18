@@ -9,7 +9,7 @@ A short playable game the author says GPT-6.3 Astra built in 31 seconds, shown i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@emrekocbiyik](https://x.com/emrekocbiyik) |
-| Original post | 443k views · 3k likes · 46 reposts · 212 bookmarks · 129 replies (as of 2026-12-17) |
+| Original post | 443k views · 3k likes · 46 reposts · 213 bookmarks · 129 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Two Codex agents on GPT-6.3 Astra build separate mobile games at once while the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 91k views · 1.4k likes · 108 reposts · 1.2k bookmarks · 93 replies (as of 2026-12-17) |
+| Original post | 92k views · 1.4k likes · 108 reposts · 1.2k bookmarks · 93 replies (as of 2026-12-18) |
 
 ## Output
 

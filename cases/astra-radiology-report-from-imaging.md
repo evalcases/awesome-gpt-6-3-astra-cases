@@ -9,7 +9,7 @@ Astra interprets a medical imaging study with no clinical context and drafts a f
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@rossetantoine](https://x.com/rossetantoine) |
-| Original post | 204k views · 794 likes · 96 reposts · 481 bookmarks · 55 replies (as of 2026-12-17) |
+| Original post | 205k views · 795 likes · 96 reposts · 481 bookmarks · 55 replies (as of 2026-12-18) |
 
 ## Output
 
