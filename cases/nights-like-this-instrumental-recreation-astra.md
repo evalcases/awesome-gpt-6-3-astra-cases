@@ -9,7 +9,7 @@ A recreation of the instrumental of "Nights Like This" by Kid Laroi, shown as mu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ethanplusai](https://x.com/ethanplusai) |
-| Original post | 13k views · 195 likes · 14 reposts · 195 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 25k views · 316 likes · 21 reposts · 325 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Output
 

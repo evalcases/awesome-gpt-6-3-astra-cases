@@ -9,7 +9,7 @@ Episode 5, the finale titled Kız Kıza, of the sitcom İki Kişilik Dünya, set
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
-| Original post | 69k views · 493 likes · 8 reposts · 222 bookmarks · 61 replies (as of 2026-12-17) |
+| Original post | 86k views · 533 likes · 8 reposts · 229 bookmarks · 66 replies (as of 2026-12-18) |
 
 ## Prompt
 

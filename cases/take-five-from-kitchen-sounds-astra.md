@@ -9,7 +9,7 @@ A recreation of Dave Brubeck's "Take Five" made with Astra 6.3 using only everyd
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cocktailpeanut](https://x.com/cocktailpeanut) |
-| Original post | 7.9k views · 203 likes · 21 reposts · 95 bookmarks · 14 replies (as of 2026-12-17) |
+| Original post | 12k views · 309 likes · 34 reposts · 131 bookmarks · 20 replies (as of 2026-12-18) |
 
 ## Output
 

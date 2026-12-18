@@ -9,7 +9,7 @@ An ADCC jiu-jitsu match between Mica Galvão and PJ Barch annotated live with wi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ShawnAukstak](https://x.com/ShawnAukstak) |
-| Original post | 13k views · 204 likes · 15 reposts · 100 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 14k views · 208 likes · 15 reposts · 102 bookmarks · 10 replies (as of 2026-12-18) |
 
 ## Output
 

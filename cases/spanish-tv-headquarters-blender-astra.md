@@ -10,7 +10,7 @@ The headquarters of Torrespaña, Atresmedia and Mediaset España modelled in Ble
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@pabloo_c5](https://x.com/pabloo_c5) |
-| Original post | 3.1k views · 75 likes · 7 reposts · 22 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 5.8k views · 112 likes · 11 reposts · 29 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An interactive 3D visualization of a lake house Airbnb, built with Astra 6.3 jus
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@RafalTomal](https://x.com/RafalTomal) |
-| Original post | 2.9k views · 48 likes · 0 reposts · 42 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 4.5k views · 63 likes · 0 reposts · 51 bookmarks · 6 replies (as of 2026-12-18) |
 
 ## Output
 

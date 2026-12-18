@@ -9,7 +9,7 @@ A funky house remix of Michael Jackson's "Man in the Mirror", built with GPT-6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 7.6k views · 90 likes · 2 reposts · 82 bookmarks · 21 replies (as of 2026-12-17) |
+| Original post | 22k views · 166 likes · 4 reposts · 147 bookmarks · 47 replies (as of 2026-12-18) |
 
 ## Output
 

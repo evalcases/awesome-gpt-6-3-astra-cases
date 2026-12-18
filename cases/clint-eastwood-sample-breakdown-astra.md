@@ -9,7 +9,7 @@ A sample breakdown reconstruction of Gorillaz's "Clint Eastwood", showing the pr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@byrdo_metalhead](https://x.com/byrdo_metalhead) |
-| Original post | 8.7k views · 139 likes · 17 reposts · 66 bookmarks · 2 replies (as of 2026-12-17) |
+| Original post | 20k views · 294 likes · 36 reposts · 150 bookmarks · 4 replies (as of 2026-12-18) |
 
 ## Output
 

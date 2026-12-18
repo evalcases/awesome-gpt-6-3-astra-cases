@@ -9,7 +9,7 @@ A playable game of a warrior climbing through a hillside village with a shield o
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Kuzoxbt](https://x.com/Kuzoxbt) |
-| Original post | 27k views · 259 likes · 16 reposts · 159 bookmarks · 17 replies (as of 2026-12-17) |
+| Original post | 28k views · 261 likes · 17 reposts · 159 bookmarks · 17 replies (as of 2026-12-18) |
 
 ## Output
 
