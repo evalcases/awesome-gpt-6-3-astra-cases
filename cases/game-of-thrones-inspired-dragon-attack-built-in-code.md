@@ -9,7 +9,7 @@ A dragon with red wings flies over a fantasy city and castle, breathes fire, wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Aurexelle_X](https://x.com/Aurexelle_X) |
-| Original post | 98k views · 23 likes · 7 reposts · 1 bookmarks · 1 replies (as of 2026-12-17) |
+| Original post | 99k views · 23 likes · 7 reposts · 1 bookmarks · 1 replies (as of 2026-12-18) |
 
 ## Output
 

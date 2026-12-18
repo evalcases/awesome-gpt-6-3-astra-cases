@@ -9,7 +9,7 @@ Gameplay from a Log Horizon game demo in Unreal Engine: combat was reworked and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Arm4x](https://x.com/Arm4x) |
-| Original post | 11k views · 390 likes · 24 reposts · 122 bookmarks · 16 replies (as of 2026-12-17) |
+| Original post | 11k views · 393 likes · 24 reposts · 123 bookmarks · 17 replies (as of 2026-12-18) |
 
 ## Output
 

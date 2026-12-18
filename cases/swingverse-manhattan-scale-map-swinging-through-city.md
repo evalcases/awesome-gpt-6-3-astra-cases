@@ -9,7 +9,7 @@ Gameplay of Swingverse: a character swings between neon skyscrapers over a dense
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@earthtojake](https://x.com/earthtojake) |
-| Original post | 59k views · 682 likes · 23 reposts · 300 bookmarks · 53 replies (as of 2026-12-17) |
+| Original post | 60k views · 690 likes · 23 reposts · 307 bookmarks · 53 replies (as of 2026-12-18) |
 
 ## Output
 

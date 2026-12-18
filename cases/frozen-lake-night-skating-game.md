@@ -9,7 +9,7 @@ A skating game set on one frozen lake from night to sunrise, with the skater's h
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@umorakk](https://x.com/umorakk) |
-| Original post | 4.9k views · 62 likes · 2 reposts · 3 bookmarks · 0 replies (as of 2026-12-17) |
+| Original post | 4.9k views · 61 likes · 2 reposts · 3 bookmarks · 0 replies (as of 2026-12-18) |
 
 ## Output
 
