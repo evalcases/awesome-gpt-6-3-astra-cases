@@ -9,7 +9,7 @@ Side-by-side playable voxel worlds with grassy terrain, trees and blocks being p
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@yuhasbeentaken](https://x.com/yuhasbeentaken) |
-| Original post | 7.3k views · 49 likes · 2 reposts · 10 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 7.5k views · 49 likes · 2 reposts · 10 bookmarks · 6 replies (as of 2026-12-17) |
 
 ## Side-by-side output
 

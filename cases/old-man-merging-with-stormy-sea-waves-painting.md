@@ -9,7 +9,7 @@ An "AI painting of the day": a painted portrait of an old man with closed eyes a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@DeryaTR_](https://x.com/DeryaTR_) |
-| Original post | 11k views · 125 likes · 6 reposts · 8 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 11k views · 126 likes · 6 reposts · 8 bookmarks · 9 replies (as of 2026-12-17) |
 
 ## Output
 

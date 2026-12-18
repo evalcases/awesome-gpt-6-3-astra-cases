@@ -9,7 +9,7 @@ A photorealistic realtime Three.js scene of the Enoden crossing near Kamakura Hi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 218k views · 1.9k likes · 195 reposts · 1.7k bookmarks · 35 replies (as of 2026-12-17) |
+| Original post | 221k views · 1.9k likes · 199 reposts · 1.7k bookmarks · 35 replies (as of 2026-12-17) |
 
 ## Prompt
 

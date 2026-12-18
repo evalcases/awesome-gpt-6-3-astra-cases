@@ -9,7 +9,7 @@ A rebuilt Outlier betting interface: player prop lists, bar charts of hit rates,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Tymaschoff](https://x.com/Tymaschoff) |
-| Original post | 7.4k views · 28 likes · 1 reposts · 36 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 7.5k views · 28 likes · 2 reposts · 36 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 
