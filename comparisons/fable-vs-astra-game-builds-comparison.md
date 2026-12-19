@@ -9,7 +9,7 @@ Side-by-side game builds from the same prompts, with two hours per game: Claude 
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@_MaxBlade](https://x.com/_MaxBlade) |
-| Original post | 5.4k views · 64 likes · 3 reposts · 9 bookmarks · 11 replies (as of 2026-12-18) |
+| Original post | 5.5k views · 65 likes · 3 reposts · 9 bookmarks · 11 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 

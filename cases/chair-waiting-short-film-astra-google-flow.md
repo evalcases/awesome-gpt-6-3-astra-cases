@@ -9,7 +9,7 @@ A 2 minute 30 second short film, 《留座》 (A Seat by the Sea), whose main ch
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nicekate8888](https://x.com/nicekate8888) |
-| Original post | 16k views · 128 likes · 7 reposts · 100 bookmarks · 24 replies (as of 2026-12-18) |
+| Original post | 97k views · 801 likes · 28 reposts · 606 bookmarks · 117 replies (as of 2026-12-19) |
 
 ## Output
 

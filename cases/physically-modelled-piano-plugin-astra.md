@@ -9,7 +9,7 @@ A physically modelled piano plugin with an on-screen keyboard and tone controls,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@rvm0n_](https://x.com/rvm0n_) |
-| Original post | 63k views · 984 likes · 72 reposts · 342 bookmarks · 130 replies (as of 2026-12-18) |
+| Original post | 64k views · 992 likes · 74 reposts · 343 bookmarks · 130 replies (as of 2026-12-19) |
 
 ## Output
 
