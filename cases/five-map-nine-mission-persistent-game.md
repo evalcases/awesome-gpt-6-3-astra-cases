@@ -9,7 +9,7 @@ Persistent mode ran for 11 hours and produced a game with five maps and nine mis
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MrTacticalX](https://x.com/MrTacticalX) |
-| Original post | 90k views · 1.5k likes · 87 reposts · 767 bookmarks · 70 replies (as of 2026-12-18) |
+| Original post | 90k views · 1.5k likes · 88 reposts · 769 bookmarks · 69 replies (as of 2026-12-19) |
 
 ## Output
 
