@@ -9,7 +9,7 @@ The Dragon Ball Z scene where Gohan transforms into Super Saiyan 2, recreated co
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@teKa088](https://x.com/teKa088) |
-| Original post | 584k views · 6k likes · 336 reposts · 2.1k bookmarks · 326 replies (as of 2026-12-18) |
+| Original post | 591k views · 6.2k likes · 350 reposts · 2.2k bookmarks · 331 replies (as of 2026-12-19) |
 
 ## Output
 

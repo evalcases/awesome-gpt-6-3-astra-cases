@@ -9,7 +9,7 @@ The Avengers Endgame fight recreated as a playable scene from the point of view 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kloss_xyz](https://x.com/kloss_xyz) |
-| Original post | 7.3k views · 69 likes · 3 reposts · 11 bookmarks · 8 replies (as of 2026-12-18) |
+| Original post | 7.4k views · 70 likes · 3 reposts · 12 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Output
 

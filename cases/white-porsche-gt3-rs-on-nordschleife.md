@@ -9,7 +9,7 @@ Rear view of a white Porsche 911 GT3 RS speeding along the Nordschleife at 118 k
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 16k views · 146 likes · 15 reposts · 66 bookmarks · 11 replies (as of 2026-12-18) |
+| Original post | 16k views · 146 likes · 15 reposts · 66 bookmarks · 11 replies (as of 2026-12-19) |
 
 ## Output
 

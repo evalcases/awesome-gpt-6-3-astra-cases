@@ -9,7 +9,7 @@ A viral optical illusion animation: a horse hidden in moving noise is only visib
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@thanatos_alm](https://x.com/thanatos_alm) |
-| Original post | 9.2k views · 14 likes · 24 reposts · 1 bookmarks · 1 replies (as of 2026-12-18) |
+| Original post | 9.3k views · 14 likes · 24 reposts · 1 bookmarks · 1 replies (as of 2026-12-19) |
 
 ## Output
 

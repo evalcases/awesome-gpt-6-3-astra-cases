@@ -9,7 +9,7 @@ A sample breakdown video for Eminem ft. Dido's "Stan", made with Astra 6.3, show
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@byrdo_metalhead](https://x.com/byrdo_metalhead) |
-| Original post | 68k views · 522 likes · 55 reposts · 377 bookmarks · 4 replies (as of 2026-12-18) |
+| Original post | 83k views · 687 likes · 67 reposts · 485 bookmarks · 5 replies (as of 2026-12-19) |
 
 ## Output
 

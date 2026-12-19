@@ -9,7 +9,7 @@ A four-stroke engine explainer video with narration, built in 10 minutes without
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@csaba_kissi](https://x.com/csaba_kissi) |
-| Original post | 10k views · 148 likes · 11 reposts · 81 bookmarks · 14 replies (as of 2026-12-18) |
+| Original post | 10k views · 148 likes · 11 reposts · 81 bookmarks · 14 replies (as of 2026-12-19) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A Vox-style explainer ad with bold titles and illustrated cards.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@danielfazio](https://x.com/danielfazio) |
-| Original post | 6.4k views · 61 likes · 0 reposts · 77 bookmarks · 12 replies (as of 2026-12-18) |
+| Original post | 6.4k views · 62 likes · 0 reposts · 77 bookmarks · 12 replies (as of 2026-12-19) |
 
 ## Output
 

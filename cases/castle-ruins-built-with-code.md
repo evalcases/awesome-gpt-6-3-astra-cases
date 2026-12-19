@@ -9,7 +9,7 @@ Castle ruins made with GPT 6.3 Astra, with everything made in code: torch-lit in
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Haleeeemahh](https://x.com/Haleeeemahh) |
-| Original post | 5.5k views · 39 likes · 2 reposts · 13 bookmarks · 9 replies (as of 2026-12-18) |
+| Original post | 5.5k views · 39 likes · 2 reposts · 13 bookmarks · 9 replies (as of 2026-12-19) |
 
 ## Output
 
