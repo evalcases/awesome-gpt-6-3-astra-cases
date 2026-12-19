@@ -10,7 +10,7 @@ A code-generated flight over Shibuya crossing in ukiyo-e style, where the crossw
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@shotatykr](https://x.com/shotatykr) |
-| Original post | 7.9k views · 16 likes · 3 reposts · 11 bookmarks · 3 replies (as of 2026-12-18) |
+| Original post | 9.4k views · 16 likes · 3 reposts · 11 bookmarks · 3 replies (as of 2026-12-19) |
 
 ## Prompt
 
