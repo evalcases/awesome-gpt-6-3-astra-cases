@@ -9,7 +9,7 @@ Gameplay in a Spider-Verse style city at sunset: a hero swings between skyscrape
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@sweexx9](https://x.com/sweexx9) |
-| Original post | 62k views · 319 likes · 7 reposts · 117 bookmarks · 24 replies (as of 2026-12-18) |
+| Original post | 62k views · 321 likes · 7 reposts · 119 bookmarks · 24 replies (as of 2026-12-19) |
 
 ## Output
 

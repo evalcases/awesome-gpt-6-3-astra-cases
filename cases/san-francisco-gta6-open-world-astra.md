@@ -9,7 +9,7 @@ Day 1 of letting Astra 6.3 build San Francisco in GTA 6: 177 skyline buildings m
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@TahsinAmio](https://x.com/TahsinAmio) |
-| Original post | 977k views · 3.8k likes · 178 reposts · 1.6k bookmarks · 208 replies (as of 2026-12-18) |
+| Original post | 2.5M views · 5.5k likes · 233 reposts · 2.4k bookmarks · 286 replies (as of 2026-12-19) |
 
 ## Output
 

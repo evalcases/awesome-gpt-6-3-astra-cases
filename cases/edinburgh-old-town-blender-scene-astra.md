@@ -9,7 +9,7 @@ A 3D recreation of Edinburgh's Old Town in Blender, with stone walls, clock towe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@cfenghub](https://x.com/cfenghub) |
-| Original post | 15k views · 172 likes · 11 reposts · 178 bookmarks · 23 replies (as of 2026-12-18) |
+| Original post | 15k views · 173 likes · 11 reposts · 179 bookmarks · 23 replies (as of 2026-12-19) |
 
 ## Output
 

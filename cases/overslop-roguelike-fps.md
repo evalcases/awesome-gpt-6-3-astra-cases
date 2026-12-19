@@ -9,7 +9,7 @@ Gameplay of OVERSLOP, a roguelike FPS with colorful weapons, arenas and comic-st
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@nater02](https://x.com/nater02) |
-| Original post | 17k views · 259 likes · 20 reposts · 166 bookmarks · 32 replies (as of 2026-12-18) |
+| Original post | 17k views · 261 likes · 20 reposts · 166 bookmarks · 32 replies (as of 2026-12-19) |
 
 ## Output
 

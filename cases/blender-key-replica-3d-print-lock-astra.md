@@ -10,7 +10,7 @@ Astra 6.3 was given photos of a house key and asked to recreate it in Blender; t
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@skalskip92](https://x.com/skalskip92) |
-| Original post | 1M views · 8k likes · 579 reposts · 3.4k bookmarks · 290 replies (as of 2026-12-18) |
+| Original post | 1.2M views · 8.7k likes · 632 reposts · 3.7k bookmarks · 325 replies (as of 2026-12-19) |
 
 ## Output
 

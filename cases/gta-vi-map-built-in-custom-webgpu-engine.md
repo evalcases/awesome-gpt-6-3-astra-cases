@@ -9,7 +9,7 @@ Two videos show a GTA VI-style map: overhead satellite-style views of green isla
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@its_yordi](https://x.com/its_yordi) |
-| Original post | 65k views · 371 likes · 13 reposts · 258 bookmarks · 25 replies (as of 2026-12-18) |
+| Original post | 65k views · 371 likes · 13 reposts · 258 bookmarks · 25 replies (as of 2026-12-19) |
 
 ## Output
 

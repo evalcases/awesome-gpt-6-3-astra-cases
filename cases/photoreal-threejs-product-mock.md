@@ -9,7 +9,7 @@ A photoreal product mock scene in ultramock, built entirely with Three.js.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@i](https://x.com/i) |
-| Original post | 53k views · 1.1k likes · 35 reposts · 617 bookmarks · 39 replies (as of 2026-12-18) |
+| Original post | 53k views · 1.1k likes · 35 reposts · 618 bookmarks · 39 replies (as of 2026-12-19) |
 
 ## Output
 

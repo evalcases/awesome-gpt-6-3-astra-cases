@@ -9,7 +9,7 @@ A pixel-art scene of The Office, generated from code with an 8-bit version of th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@dedene](https://x.com/dedene) |
-| Original post | 8.4k views · 111 likes · 2 reposts · 59 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 8.5k views · 112 likes · 2 reposts · 59 bookmarks · 7 replies (as of 2026-12-19) |
 
 ## Output
 

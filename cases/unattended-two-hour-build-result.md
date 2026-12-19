@@ -9,7 +9,7 @@ A build left running alone for two hours that comes back with a finished interac
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 61k views · 738 likes · 40 reposts · 189 bookmarks · 20 replies (as of 2026-12-18) |
+| Original post | 61k views · 739 likes · 40 reposts · 188 bookmarks · 20 replies (as of 2026-12-19) |
 
 ## Output
 
