@@ -10,7 +10,7 @@ A flythrough of Solaria City, a fantasy city of domed temples, canals, a worksho
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 6.5k views · 260 likes · 16 reposts · 61 bookmarks · 45 replies (as of 2026-12-18) |
+| Original post | 9.8k views · 270 likes · 17 reposts · 64 bookmarks · 46 replies (as of 2026-12-19) |
 
 ## Output
 

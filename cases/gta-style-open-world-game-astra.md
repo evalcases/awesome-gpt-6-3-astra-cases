@@ -10,7 +10,7 @@ A playable open-world game in the style of GTA 6: a character gets into a pickup
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | One-shot |
 | Author | [@holyliquidd](https://x.com/holyliquidd) |
-| Original post | 547k views · 1.2k likes · 43 reposts · 381 bookmarks · 329 replies (as of 2026-12-18) |
+| Original post | 645k views · 1.3k likes · 46 reposts · 390 bookmarks · 357 replies (as of 2026-12-19) |
 
 ## Prompt
 
