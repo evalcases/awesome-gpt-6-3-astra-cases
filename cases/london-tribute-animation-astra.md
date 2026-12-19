@@ -9,7 +9,7 @@ A London tribute animation made with Astra 6.3, compared by the author with a pr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TEDchris](https://x.com/TEDchris) |
-| Original post | 6.9k views · 29 likes · 0 reposts · 5 bookmarks · 3 replies (as of 2026-12-18) |
+| Original post | 7.1k views · 29 likes · 0 reposts · 6 bookmarks · 4 replies (as of 2026-12-19) |
 
 ## Output
 

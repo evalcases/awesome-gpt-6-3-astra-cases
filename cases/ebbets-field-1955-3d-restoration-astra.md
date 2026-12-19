@@ -9,7 +9,7 @@ From one drone shot of Crown Heights, Astra 6.3 scanned the block, removed the a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@DarkFactorr](https://x.com/DarkFactorr) |
-| Original post | 158k views · 613 likes · 74 reposts · 281 bookmarks · 89 replies (as of 2026-12-18) |
+| Original post | 168k views · 638 likes · 75 reposts · 288 bookmarks · 93 replies (as of 2026-12-19) |
 
 ## Output
 

@@ -10,7 +10,7 @@ Astra 6.3 turned the author's reference video of themself talking, gesturing and
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@gcduncombe](https://x.com/gcduncombe) |
-| Original post | 72k views · 983 likes · 74 reposts · 388 bookmarks · 61 replies (as of 2026-12-18) |
+| Original post | 79k views · 1k likes · 76 reposts · 425 bookmarks · 63 replies (as of 2026-12-19) |
 
 ## Output
 

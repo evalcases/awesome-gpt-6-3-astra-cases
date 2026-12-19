@@ -9,7 +9,7 @@ A breakdown video: the 2D illustration of the character Celeste, a 5.0M high-pol
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@pengx17](https://x.com/pengx17) |
-| Original post | 11k views · 158 likes · 12 reposts · 159 bookmarks · 8 replies (as of 2026-12-18) |
+| Original post | 11k views · 159 likes · 12 reposts · 158 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Thousands of GPT 6.3 Astra agents worked in parallel through NASA data to recrea
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@rehan_shei](https://x.com/rehan_shei) |
-| Original post | 5.3k views · 114 likes · 11 reposts · 43 bookmarks · 8 replies (as of 2026-12-18) |
+| Original post | 5.6k views · 116 likes · 11 reposts · 42 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Output
 

@@ -10,7 +10,7 @@ GPT-6.3 Astra watched every episode of Naruto and recreated Konohagakure / Leaf 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@VladShumovv](https://x.com/VladShumovv) |
-| Original post | 9.8k views · 88 likes · 4 reposts · 50 bookmarks · 16 replies (as of 2026-12-18) |
+| Original post | 11k views · 93 likes · 6 reposts · 53 bookmarks · 18 replies (as of 2026-12-19) |
 
 ## Output
 

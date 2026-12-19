@@ -9,7 +9,7 @@ Gameplay from a horror game inspired by Severance, built by xQc with GPT-6.3 Ast
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Odaversy](https://x.com/Odaversy) |
-| Original post | 14k views · 64 likes · 1 reposts · 16 bookmarks · 1 replies (as of 2026-12-18) |
+| Original post | 14k views · 64 likes · 1 reposts · 16 bookmarks · 1 replies (as of 2026-12-19) |
 
 ## Output
 

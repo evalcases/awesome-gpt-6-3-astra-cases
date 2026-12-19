@@ -9,7 +9,7 @@ A playable urban downhill bike racing simulation recreated from YouTube videos, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Split82](https://x.com/Split82) |
-| Original post | 1M views · 8.3k likes · 389 reposts · 3.7k bookmarks · 345 replies (as of 2026-12-18) |
+| Original post | 1.4M views · 9.9k likes · 548 reposts · 4.8k bookmarks · 369 replies (as of 2026-12-19) |
 
 ## Output
 
