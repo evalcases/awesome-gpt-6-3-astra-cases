@@ -9,7 +9,7 @@ A Japanese anime short with expressive faces, flowing tears and a melancholic so
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Aurexelle_X](https://x.com/Aurexelle_X) |
-| Original post | 197k views · 26 likes · 2 reposts · 1 bookmarks · 2 replies (as of 2026-12-19) |
+| Original post | 198k views · 26 likes · 2 reposts · 1 bookmarks · 2 replies (as of 2026-12-19) |
 
 ## Output
 

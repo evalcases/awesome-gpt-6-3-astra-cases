@@ -9,7 +9,7 @@ A roughly 58-second anime music video, 〖よくぼうそのもの〗, with kine
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@o8ee_L](https://x.com/o8ee_L) |
-| Original post | 29k views · 397 likes · 38 reposts · 344 bookmarks · 6 replies (as of 2026-12-19) |
+| Original post | 31k views · 418 likes · 39 reposts · 362 bookmarks · 6 replies (as of 2026-12-19) |
 
 ## Output
 
