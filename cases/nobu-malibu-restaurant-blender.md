@@ -9,7 +9,7 @@ Blender rebuild of Nobu Malibu from brochure floorplans, with model-composed mus
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@anvisha](https://x.com/anvisha) |
-| Original post | 39k views · 275 likes · 5 reposts · 147 bookmarks · 25 replies (as of 2026-12-18) |
+| Original post | 39k views · 277 likes · 5 reposts · 148 bookmarks · 25 replies (as of 2026-12-19) |
 
 ## Output
 

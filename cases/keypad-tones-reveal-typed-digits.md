@@ -9,7 +9,7 @@ From phone keypad audio alone, Astra recovers the digits that were pressed.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@liyue_ai](https://x.com/liyue_ai) |
-| Original post | 7.7k views · 9 likes · 1 reposts · 1 bookmarks · 3 replies (as of 2026-12-18) |
+| Original post | 7.9k views · 9 likes · 1 reposts · 1 bookmarks · 3 replies (as of 2026-12-19) |
 
 ## Output
 
