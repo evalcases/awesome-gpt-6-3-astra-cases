@@ -9,7 +9,7 @@ Gameplay of a third-person survival game in a snowy forest: a character walks al
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ZeroGamegg](https://x.com/ZeroGamegg) |
-| Original post | 26k views · 193 likes · 8 reposts · 66 bookmarks · 38 replies (as of 2026-12-18) |
+| Original post | 26k views · 199 likes · 8 reposts · 67 bookmarks · 38 replies (as of 2026-12-19) |
 
 ## Output
 

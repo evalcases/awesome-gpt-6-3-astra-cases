@@ -9,7 +9,7 @@ An architectural showcase video of a modern house: a planted courtyard, living r
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@mansfieldrv6](https://x.com/mansfieldrv6) |
-| Original post | 19k views · 314 likes · 25 reposts · 412 bookmarks · 51 replies (as of 2026-12-18) |
+| Original post | 19k views · 316 likes · 25 reposts · 415 bookmarks · 51 replies (as of 2026-12-19) |
 
 ## Output
 
