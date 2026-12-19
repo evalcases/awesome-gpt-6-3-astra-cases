@@ -9,7 +9,7 @@ thebuggeddev asked GPT-6.3 Astra to invent a game design of its choice and devel
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@thebuggeddev](https://x.com/thebuggeddev) |
-| Original post | 2.9k views · 51 likes · 2 reposts · 15 bookmarks · 6 replies (as of 2026-12-18) |
+| Original post | 3k views · 51 likes · 2 reposts · 15 bookmarks · 6 replies (as of 2026-12-19) |
 
 ## Output
 
