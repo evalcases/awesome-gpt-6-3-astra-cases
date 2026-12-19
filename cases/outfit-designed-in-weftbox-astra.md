@@ -9,7 +9,7 @@ A screenshot of a 3D clothing design program showing an outfit that Astra 6.3 ma
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@llennoco22](https://x.com/llennoco22) |
-| Original post | 2.3k views · 61 likes · 3 reposts · 40 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 4.3k views · 101 likes · 7 reposts · 71 bookmarks · 1 replies (as of 2026-12-18) |
 
 ## Output
 

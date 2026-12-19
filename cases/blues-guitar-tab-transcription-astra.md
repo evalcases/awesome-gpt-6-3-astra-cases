@@ -9,7 +9,7 @@ Astra 6.3 took an MP3 of Ottis Rush's "You're Breaking My Heart" and produced a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@bolltzmann](https://x.com/bolltzmann) |
-| Original post | 2k views · 52 likes · 6 reposts · 6 bookmarks · 6 replies (as of 2026-12-18) |
+| Original post | 5.7k views · 120 likes · 19 reposts · 17 bookmarks · 9 replies (as of 2026-12-18) |
 
 ## Output
 

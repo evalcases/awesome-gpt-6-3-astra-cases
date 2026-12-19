@@ -9,7 +9,7 @@ A recreation of the Jarvis scene from Iron Man in the browser: webcam hand track
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@shw1nm](https://x.com/shw1nm) |
-| Original post | 8.9k views · 21 likes · 4 reposts · 14 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 9.5k views · 23 likes · 4 reposts · 15 bookmarks · 7 replies (as of 2026-12-18) |
 
 ## Output
 
