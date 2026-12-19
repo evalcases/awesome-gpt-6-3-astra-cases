@@ -9,7 +9,7 @@ Unbuilt Antonio Palacios Madrid buildings are recreated in a two-minute 3D film.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dav_AriC](https://x.com/Dav_AriC) |
-| Original post | 162k views · 1.6k likes · 167 reposts · 637 bookmarks · 40 replies (as of 2026-12-18) |
+| Original post | 163k views · 1.6k likes · 166 reposts · 639 bookmarks · 40 replies (as of 2026-12-19) |
 
 ## Output
 

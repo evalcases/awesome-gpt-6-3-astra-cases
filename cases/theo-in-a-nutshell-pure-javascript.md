@@ -9,7 +9,7 @@ A Kurzgesagt-style Theo explainer animation coded entirely in JavaScript by GPT-
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 87k views · 1.4k likes · 36 reposts · 303 bookmarks · 64 replies (as of 2026-12-18) |
+| Original post | 87k views · 1.4k likes · 35 reposts · 306 bookmarks · 64 replies (as of 2026-12-19) |
 
 ## Output
 

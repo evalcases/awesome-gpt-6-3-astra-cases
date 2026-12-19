@@ -9,7 +9,7 @@ A full videogame with assets and code oneshotted by Astra from a single prompt a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 49k views · 1.7k likes · 121 reposts · 100 bookmarks · 17 replies (as of 2026-12-18) |
+| Original post | 49k views · 1.7k likes · 121 reposts · 100 bookmarks · 17 replies (as of 2026-12-19) |
 
 ## Output
 
