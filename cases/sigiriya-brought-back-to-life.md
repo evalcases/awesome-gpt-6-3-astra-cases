@@ -9,7 +9,7 @@ AkshikaW asked ChatGPT with Astra to bring Sigiriya back to life.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@AkshikaW](https://x.com/AkshikaW) |
-| Original post | 4.6k views · 68 likes · 6 reposts · 30 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 4.6k views · 68 likes · 6 reposts · 31 bookmarks · 7 replies (as of 2026-12-19) |
 
 ## Output
 
