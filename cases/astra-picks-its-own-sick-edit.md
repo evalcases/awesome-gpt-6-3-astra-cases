@@ -9,7 +9,7 @@ vimjoyer asked Astra 6.3 to make a sick edit of whatever video it wants.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@vimjoyer](https://x.com/vimjoyer) |
-| Original post | 1.2k views · 58 likes · 2 reposts · 4 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 1.2k views · 58 likes · 2 reposts · 4 bookmarks · 7 replies (as of 2026-12-19) |
 
 ## Output
 
