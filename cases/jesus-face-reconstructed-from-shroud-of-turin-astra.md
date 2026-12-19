@@ -9,7 +9,7 @@ A reconstruction of Jesus’ face from the Shroud of Turin, made with ChatGPT As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@trad_west_](https://x.com/trad_west_) |
-| Original post | 13k views · 603 likes · 66 reposts · 74 bookmarks · 10 replies (as of 2026-12-18) |
+| Original post | 64k views · 2.6k likes · 325 reposts · 370 bookmarks · 63 replies (as of 2026-12-19) |
 
 ## Output
 

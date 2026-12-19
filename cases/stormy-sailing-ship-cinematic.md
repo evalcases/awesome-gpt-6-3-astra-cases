@@ -9,7 +9,7 @@ A cinematic of an ancient sailing ship in a storm was made with Astra alone.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@racer_xID](https://x.com/racer_xID) |
-| Original post | 2k views · 94 likes · 34 reposts · 11 bookmarks · 47 replies (as of 2026-12-18) |
+| Original post | 2k views · 93 likes · 33 reposts · 11 bookmarks · 47 replies (as of 2026-12-19) |
 
 ## Output
 
