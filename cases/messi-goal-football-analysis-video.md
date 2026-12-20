@@ -9,7 +9,7 @@ An analysis video of a football match: match footage with player tracking, a liv
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xJeyx](https://x.com/0xJeyx) |
-| Original post | 9.1k views · 92 likes · 12 reposts · 89 bookmarks · 13 replies (as of 2026-12-19) |
+| Original post | 9.2k views · 93 likes · 13 reposts · 90 bookmarks · 13 replies (as of 2026-12-20) |
 
 ## Output
 

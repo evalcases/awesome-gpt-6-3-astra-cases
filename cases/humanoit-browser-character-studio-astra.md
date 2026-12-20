@@ -9,7 +9,7 @@ Humanoit, an open-source browser studio for realistic 3D human characters, with 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@vexkern](https://x.com/vexkern) |
-| Original post | 131k views · 2.3k likes · 185 reposts · 3k bookmarks · 51 replies (as of 2026-12-19) |
+| Original post | 133k views · 2.4k likes · 188 reposts · 3k bookmarks · 51 replies (as of 2026-12-20) |
 
 ## Output
 

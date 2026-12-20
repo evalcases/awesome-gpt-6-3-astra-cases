@@ -9,7 +9,7 @@ Two screenshots of the author's ARPG: the first is the version from four months 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ErnestoMaza](https://x.com/ErnestoMaza) |
-| Original post | 34k views · 21 likes · 0 reposts · 4 bookmarks · 4 replies (as of 2026-12-19) |
+| Original post | 34k views · 21 likes · 0 reposts · 4 bookmarks · 4 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A Mad Max style racing game through a desert wasteland, made in Three.js with no
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Leo_Elory](https://x.com/Leo_Elory) |
-| Original post | 141k views · 1.6k likes · 119 reposts · 718 bookmarks · 114 replies (as of 2026-12-19) |
+| Original post | 143k views · 1.6k likes · 119 reposts · 720 bookmarks · 115 replies (as of 2026-12-20) |
 
 ## Output
 
