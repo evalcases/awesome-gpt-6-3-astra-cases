@@ -9,7 +9,7 @@ A math-driven James Webb Space Telescope model built in a few hours with Astra 6
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@brad_rothenberg](https://x.com/brad_rothenberg) |
-| Original post | 5.3k views · 119 likes · 9 reposts · 33 bookmarks · 8 replies (as of 2026-12-19) |
+| Original post | 5.3k views · 119 likes · 9 reposts · 33 bookmarks · 8 replies (as of 2026-12-20) |
 
 ## Output
 

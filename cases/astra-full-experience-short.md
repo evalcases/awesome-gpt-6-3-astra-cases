@@ -9,7 +9,7 @@ A GPT-6.3 Astra short shared with a link for the full experience.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alexmichael](https://x.com/alexmichael) |
-| Original post | 5.6k views · 19 likes · 5 reposts · 4 bookmarks · 1 replies (as of 2026-12-19) |
+| Original post | 5.6k views · 19 likes · 5 reposts · 4 bookmarks · 1 replies (as of 2026-12-20) |
 
 ## Output
 

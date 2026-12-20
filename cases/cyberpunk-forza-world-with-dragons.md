@@ -9,7 +9,7 @@ Open-world racing turned dystopian cyberpunk: robotic dragons over skyscrapers, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@loompee01](https://x.com/loompee01) |
-| Original post | 6.2k views · 44 likes · 6 reposts · 32 bookmarks · 7 replies (as of 2026-12-19) |
+| Original post | 6.2k views · 44 likes · 6 reposts · 32 bookmarks · 7 replies (as of 2026-12-20) |
 
 ## Output
 

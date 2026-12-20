@@ -9,7 +9,7 @@ A text-to-image model squeezed into 99MB that runs entirely in the browser, buil
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@AndrewMayne](https://x.com/AndrewMayne) |
-| Original post | 8.9k views · 26 likes · 4 reposts · 11 bookmarks · 3 replies (as of 2026-12-19) |
+| Original post | 9k views · 26 likes · 4 reposts · 11 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Output
 
