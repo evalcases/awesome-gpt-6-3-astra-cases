@@ -9,7 +9,7 @@ plurvlism one-shotted a video of brushed metal cards and a color-coded dashboard
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@plurvlism](https://x.com/plurvlism) |
-| Original post | 11k views · 251 likes · 4 reposts · 227 bookmarks · 6 replies (as of 2026-12-19) |
+| Original post | 11k views · 251 likes · 4 reposts · 227 bookmarks · 6 replies (as of 2026-12-20) |
 
 ## Output
 
