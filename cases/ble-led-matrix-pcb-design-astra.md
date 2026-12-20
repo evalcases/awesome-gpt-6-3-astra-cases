@@ -9,7 +9,7 @@ A six-layer BLE LED matrix PCB designed by Astra 6.3, shown in the board layout 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@RFreverea](https://x.com/RFreverea) |
-| Original post | 9.5k views · 154 likes · 7 reposts · 53 bookmarks · 15 replies (as of 2026-12-19) |
+| Original post | 9.8k views · 155 likes · 7 reposts · 53 bookmarks · 15 replies (as of 2026-12-20) |
 
 ## Output
 
