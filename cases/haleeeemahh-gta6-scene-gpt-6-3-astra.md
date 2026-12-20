@@ -10,7 +10,7 @@ One-shot GTA VI-style scene built 100% from code with zero assets.
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | One-shot |
 | Author | [@Haleeeemahh](https://x.com/Haleeeemahh) |
-| Original post | 12k views · 123 likes · 4 reposts · 21 bookmarks · 35 replies (as of 2026-12-19) |
+| Original post | 12k views · 123 likes · 4 reposts · 21 bookmarks · 35 replies (as of 2026-12-20) |
 
 ## Output
 

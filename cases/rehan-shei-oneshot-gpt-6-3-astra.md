@@ -10,7 +10,7 @@ One-shot visual demo from GPT-6.3 Astra with an open-source link.
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@rehan_shei](https://x.com/rehan_shei) |
-| Original post | 4.1k views · 56 likes · 4 reposts · 22 bookmarks · 5 replies (as of 2026-12-19) |
+| Original post | 4.1k views · 56 likes · 4 reposts · 22 bookmarks · 5 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ The author asked Astra 6.3 for an Aeron chair and got a crude drawing of a chair
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@garand](https://x.com/garand) |
-| Original post | 5.9k views · 5 likes · 0 reposts · 1 bookmarks · 2 replies (as of 2026-12-19) |
+| Original post | 5.9k views · 5 likes · 0 reposts · 1 bookmarks · 2 replies (as of 2026-12-20) |
 
 ## Output
 
