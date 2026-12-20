@@ -9,7 +9,7 @@ A driver in a pink hoodie sits in a sim rig facing a large screen showing a firs
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 7.8k views · 241 likes · 4 reposts · 8 bookmarks · 10 replies (as of 2026-12-19) |
+| Original post | 7.9k views · 241 likes · 4 reposts · 8 bookmarks · 10 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A guitar effects simulator where pedals can be added and reordered in the chain 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@us_stock_invest](https://x.com/us_stock_invest) |
-| Original post | 5.6k views · 15 likes · 0 reposts · 2 bookmarks · 1 replies (as of 2026-12-19) |
+| Original post | 5.6k views · 15 likes · 0 reposts · 2 bookmarks · 1 replies (as of 2026-12-20) |
 
 ## Output
 

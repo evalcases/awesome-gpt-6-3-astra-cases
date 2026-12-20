@@ -9,7 +9,7 @@ A boat moves through tall reeds toward a palace hall across the water, set as an
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@XinWEN2001](https://x.com/XinWEN2001) |
-| Original post | 13k views · 41 likes · 13 reposts · 24 bookmarks · 3 replies (as of 2026-12-19) |
+| Original post | 13k views · 41 likes · 13 reposts · 24 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Output
 

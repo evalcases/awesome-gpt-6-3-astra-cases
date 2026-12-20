@@ -9,7 +9,7 @@ Gameplay of a Dragon Ball Z game made by @Mysterymoses and presented in three wa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@jev_chat](https://x.com/jev_chat) |
-| Original post | 9.3k views · 24 likes · 3 reposts · 20 bookmarks · 3 replies (as of 2026-12-19) |
+| Original post | 9.4k views · 24 likes · 3 reposts · 20 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Output
 

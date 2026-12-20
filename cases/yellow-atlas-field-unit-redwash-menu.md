@@ -9,7 +9,7 @@ Muddy yellow 4x4 ATLAS FIELD UNIT / 06 parked at a desert camp beside the REDWAS
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.3k views · 220 likes · 13 reposts · 69 bookmarks · 24 replies (as of 2026-12-19) |
+| Original post | 9.3k views · 219 likes · 13 reposts · 69 bookmarks · 24 replies (as of 2026-12-20) |
 
 ## Prompt
 

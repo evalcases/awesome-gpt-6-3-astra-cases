@@ -9,7 +9,7 @@ A multiplayer fish game in Unity URP, made as a quick test of GPT Astra 6.3 in r
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Split82](https://x.com/Split82) |
-| Original post | 7.9k views · 78 likes · 2 reposts · 25 bookmarks · 6 replies (as of 2026-12-19) |
+| Original post | 8.1k views · 79 likes · 2 reposts · 26 bookmarks · 6 replies (as of 2026-12-20) |
 
 ## Output
 

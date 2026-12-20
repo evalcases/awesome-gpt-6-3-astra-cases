@@ -9,7 +9,7 @@ A cozy 3D game with a Japanese village on the water, a sunset and realistic wate
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 6.2k views · 162 likes · 21 reposts · 60 bookmarks · 31 replies (as of 2026-12-19) |
+| Original post | 6.3k views · 162 likes · 21 reposts · 61 bookmarks · 31 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Flat silhouette scene: a red-cloaked traveler stands at the foot of a winding ri
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 11k views · 27 likes · 2 reposts · 19 bookmarks · 3 replies (as of 2026-12-19) |
+| Original post | 11k views · 27 likes · 2 reposts · 19 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Output
 
