@@ -9,7 +9,7 @@ Astra rebuilds the 1,300-year-old Martand Sun Temple in Kashmir as a walkable 3D
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 178k views · 2.2k likes · 457 reposts · 542 bookmarks · 48 replies (as of 2026-12-19) |
+| Original post | 179k views · 2.2k likes · 457 reposts · 544 bookmarks · 49 replies (as of 2026-12-20) |
 
 ## Output
 

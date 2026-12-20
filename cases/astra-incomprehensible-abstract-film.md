@@ -9,7 +9,7 @@ An abstract Astra short the author prompted to express two moments that can neve
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 133k views · 1.2k likes · 149 reposts · 844 bookmarks · 90 replies (as of 2026-12-19) |
+| Original post | 136k views · 1.3k likes · 155 reposts · 883 bookmarks · 91 replies (as of 2026-12-20) |
 
 ## Output
 

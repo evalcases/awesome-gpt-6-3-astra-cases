@@ -9,7 +9,7 @@ Astra adds a dollhouse-style 3D overview mode to the DrawFlat apartment planner,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@SwedPaul](https://x.com/SwedPaul) |
-| Original post | 127k views · 606 likes · 33 reposts · 457 bookmarks · 51 replies (as of 2026-12-19) |
+| Original post | 129k views · 606 likes · 33 reposts · 456 bookmarks · 51 replies (as of 2026-12-20) |
 
 ## Output
 

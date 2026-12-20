@@ -9,7 +9,7 @@ Astra fully rebuilds the author's GTA Marseille city project into a denser playa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 72k views · 744 likes · 18 reposts · 149 bookmarks · 69 replies (as of 2026-12-19) |
+| Original post | 72k views · 744 likes · 18 reposts · 149 bookmarks · 69 replies (as of 2026-12-20) |
 
 ## Output
 
