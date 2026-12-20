@@ -9,7 +9,7 @@ A solo developer builds a first-person horror game set in an abandoned Japanese 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 7.3k views · 139 likes · 25 reposts · 68 bookmarks · 39 replies (as of 2026-12-19) |
+| Original post | 7.5k views · 140 likes · 25 reposts · 69 bookmarks · 39 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Scenes the author had been building in Unreal since September, remade in Three.j
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 22k views · 78 likes · 3 reposts · 56 bookmarks · 0 replies (as of 2026-12-19) |
+| Original post | 22k views · 78 likes · 3 reposts · 56 bookmarks · 0 replies (as of 2026-12-20) |
 
 ## Output
 

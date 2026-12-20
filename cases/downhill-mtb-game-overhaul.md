@@ -10,7 +10,7 @@ Astra 6.3 overhauled a Three.js downhill mountain bike game with volumetric sunb
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@BananaOfMercy](https://x.com/BananaOfMercy) |
-| Original post | 7.4k views · 100 likes · 8 reposts · 68 bookmarks · 7 replies (as of 2026-12-19) |
+| Original post | 7.4k views · 99 likes · 8 reposts · 67 bookmarks · 7 replies (as of 2026-12-20) |
 
 ## Output
 

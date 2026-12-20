@@ -9,7 +9,7 @@ Characters in a jungle stone arena cast glowing ability effects: green and blue 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@MohammedAshraf](https://x.com/MohammedAshraf) |
-| Original post | 338k views · 11k likes · 305 reposts · 1.8k bookmarks · 101 replies (as of 2026-12-19) |
+| Original post | 370k views · 12k likes · 333 reposts · 2k bookmarks · 105 replies (as of 2026-12-20) |
 
 ## Output
 

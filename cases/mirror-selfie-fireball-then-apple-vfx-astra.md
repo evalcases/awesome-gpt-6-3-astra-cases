@@ -9,7 +9,7 @@ A mirror selfie video in which the person in the reflection holds a fireball, fo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@senyorfont](https://x.com/senyorfont) |
-| Original post | 14k views · 172 likes · 7 reposts · 48 bookmarks · 13 replies (as of 2026-12-19) |
+| Original post | 14k views · 172 likes · 7 reposts · 49 bookmarks · 13 replies (as of 2026-12-20) |
 
 ## Prompt
 
