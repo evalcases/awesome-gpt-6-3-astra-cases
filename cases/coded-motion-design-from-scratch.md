@@ -9,7 +9,7 @@ A motion-design video is coded from scratch with zero external assets.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@damianweb](https://x.com/damianweb) |
-| Original post | 2.7k views · 99 likes · 14 reposts · 9 bookmarks · 52 replies (as of 2026-12-19) |
+| Original post | 2.7k views · 99 likes · 14 reposts · 9 bookmarks · 52 replies (as of 2026-12-20) |
 
 ## Output
 
