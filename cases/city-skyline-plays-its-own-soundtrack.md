@@ -10,7 +10,7 @@ A 45-second code-rendered film of a night city where 152 towers are placed accor
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Python |
 | Author | [@musical_chemist](https://x.com/musical_chemist) |
-| Original post | 14k views · 271 likes · 8 reposts · 86 bookmarks · 3 replies (as of 2026-12-19) |
+| Original post | 15k views · 345 likes · 13 reposts · 99 bookmarks · 3 replies (as of 2026-12-20) |
 
 ## Output
 
