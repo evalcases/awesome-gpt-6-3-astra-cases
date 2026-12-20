@@ -9,7 +9,7 @@ An Octopath-style HD-2D pixel RPG made over two days, with a town, a tavern and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Re7_AI](https://x.com/Re7_AI) |
-| Original post | 124k views · 1.7k likes · 152 reposts · 1.6k bookmarks · 57 replies (as of 2026-12-19) |
+| Original post | 141k views · 1.8k likes · 161 reposts · 1.6k bookmarks · 60 replies (as of 2026-12-20) |
 
 ## Output
 
