@@ -9,7 +9,7 @@ A realistic MetaHuman character in Unreal Engine, built with GPT-6.3 Astra from 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@xikhar](https://x.com/xikhar) |
-| Original post | 20k views · 320 likes · 19 reposts · 179 bookmarks · 25 replies (as of 2026-12-19) |
+| Original post | 22k views · 334 likes · 23 reposts · 188 bookmarks · 25 replies (as of 2026-12-20) |
 
 ## Output
 
