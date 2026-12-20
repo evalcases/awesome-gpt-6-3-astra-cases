@@ -9,7 +9,7 @@ frewis and a 9-year-old built a bus simulator with GPT-6.3 Astra after getting f
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@frewis](https://x.com/frewis) |
-| Original post | 32k views · 156 likes · 9 reposts · 47 bookmarks · 17 replies (as of 2026-12-19) |
+| Original post | 32k views · 156 likes · 9 reposts · 47 bookmarks · 17 replies (as of 2026-12-20) |
 
 ## Output
 

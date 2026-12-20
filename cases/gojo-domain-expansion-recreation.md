@@ -9,7 +9,7 @@ filicroval gave GPT-6.3 Astra Gojo’s Domain Expansion scene and asked it to re
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@filicroval](https://x.com/filicroval) |
-| Original post | 264k views · 2.1k likes · 83 reposts · 943 bookmarks · 61 replies (as of 2026-12-19) |
+| Original post | 268k views · 2.1k likes · 86 reposts · 966 bookmarks · 62 replies (as of 2026-12-20) |
 
 ## Output
 
