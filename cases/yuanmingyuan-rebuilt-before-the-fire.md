@@ -9,7 +9,7 @@ A coded 3D recreation of Yuanmingyuan before the fire, moving from aerial views 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@canghe](https://x.com/canghe) |
-| Original post | 31k views · 190 likes · 15 reposts · 91 bookmarks · 38 replies (as of 2026-12-20) |
+| Original post | 31k views · 190 likes · 15 reposts · 91 bookmarks · 38 replies (as of 2026-12-21) |
 
 ## Output
 

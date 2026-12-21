@@ -9,7 +9,7 @@ A 75-second restoration of the Haiyantang zodiac fountain at Yuanmingyuan, showi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@nicekate8888](https://x.com/nicekate8888) |
-| Original post | 15k views · 63 likes · 4 reposts · 22 bookmarks · 16 replies (as of 2026-12-20) |
+| Original post | 15k views · 63 likes · 4 reposts · 22 bookmarks · 16 replies (as of 2026-12-21) |
 
 ## Output
 
