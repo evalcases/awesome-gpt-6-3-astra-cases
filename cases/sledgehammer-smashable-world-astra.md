@@ -9,7 +9,7 @@ An interactive world built by GPT-6.3 Astra in which the player carries a sledge
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Lumen59408892](https://x.com/Lumen59408892) |
-| Original post | 21k views · 324 likes · 19 reposts · 196 bookmarks · 16 replies (as of 2026-12-20) |
+| Original post | 21k views · 327 likes · 20 reposts · 198 bookmarks · 16 replies (as of 2026-12-21) |
 
 ## Output
 

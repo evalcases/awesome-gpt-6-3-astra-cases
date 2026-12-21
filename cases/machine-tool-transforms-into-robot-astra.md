@@ -9,7 +9,7 @@ A video in which a machine tool transforms into a robot. Made with GPT-6.3 Astra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@sibucho_labo](https://x.com/sibucho_labo) |
-| Original post | 9.3k views · 150 likes · 11 reposts · 11 bookmarks · 10 replies (as of 2026-12-20) |
+| Original post | 9.4k views · 150 likes · 11 reposts · 11 bookmarks · 10 replies (as of 2026-12-21) |
 
 ## Output
 

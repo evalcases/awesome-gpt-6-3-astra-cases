@@ -9,7 +9,7 @@ An open-source tree simulator in the browser, built with GPT 6.3 Astra: tree gro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@BlendiByl](https://x.com/BlendiByl) |
-| Original post | 7.3k views · 185 likes · 18 reposts · 170 bookmarks · 13 replies (as of 2026-12-20) |
+| Original post | 7.4k views · 186 likes · 18 reposts · 171 bookmarks · 13 replies (as of 2026-12-21) |
 
 ## Output
 
