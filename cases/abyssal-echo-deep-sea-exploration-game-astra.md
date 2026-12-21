@@ -9,7 +9,7 @@ A 3D deep-sea exploration game, Abyssal Echo, made with GPT-6.3 Astra: piloting 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Zesee](https://x.com/Zesee) |
-| Original post | 9.9k views · 62 likes · 1 reposts · 37 bookmarks · 25 replies (as of 2026-12-21) |
+| Original post | 10k views · 62 likes · 1 reposts · 37 bookmarks · 25 replies (as of 2026-12-21) |
 
 ## Output
 
