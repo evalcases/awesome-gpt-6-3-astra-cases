@@ -9,7 +9,7 @@ DJ GPT Astra 6.3 plays and crossfades three tracks at once, a 3/4 waltz at 96 BP
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cocktailpeanut](https://x.com/cocktailpeanut) |
-| Original post | 832k views · 7.1k likes · 446 reposts · 3.8k bookmarks · 316 replies (as of 2026-12-20) |
+| Original post | 841k views · 7.3k likes · 462 reposts · 3.9k bookmarks · 319 replies (as of 2026-12-21) |
 
 ## Output
 

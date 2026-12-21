@@ -9,7 +9,7 @@ The same real-cat photo is rebuilt in 3D on ChatGPT-6.3 Astra and Opus.
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Opus 5.6](https://www.evalcases.com/models/claude-opus-5-6) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@DeepStarts](https://x.com/DeepStarts) |
-| Original post | 3k views · 55 likes · 3 reposts · 5 bookmarks · 29 replies (as of 2026-12-20) |
+| Original post | 3.1k views · 55 likes · 3 reposts · 5 bookmarks · 29 replies (as of 2026-12-21) |
 
 ## Side-by-side output
 

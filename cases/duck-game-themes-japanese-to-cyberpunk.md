@@ -9,7 +9,7 @@ Theme packs added to an existing duck game, including Japanese, Midwestern, Dutc
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@daniildesigns](https://x.com/daniildesigns) |
-| Original post | 10k views · 337 likes · 18 reposts · 182 bookmarks · 19 replies (as of 2026-12-20) |
+| Original post | 11k views · 339 likes · 18 reposts · 183 bookmarks · 19 replies (as of 2026-12-21) |
 
 ## Output
 

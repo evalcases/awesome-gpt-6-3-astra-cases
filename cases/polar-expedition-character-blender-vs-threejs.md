@@ -10,7 +10,7 @@ Given the same brief (a polar expedition member with fur hood, respirator, rope 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Three.js |
 | Author | [@Dain0x](https://x.com/Dain0x) |
-| Original post | 15k views · 93 likes · 5 reposts · 126 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 15k views · 92 likes · 5 reposts · 126 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 
