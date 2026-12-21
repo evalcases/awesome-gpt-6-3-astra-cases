@@ -9,7 +9,7 @@ A Three.js browser game shows frosted industrial pipes and grated yellow stairs 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ryma_jp](https://x.com/ryma_jp) |
-| Original post | 16k views · 132 likes · 11 reposts · 55 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 16k views · 132 likes · 11 reposts · 55 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A weekend app that turns photos into little doodles was shipped with App Store s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@spenciefy](https://x.com/spenciefy) |
-| Original post | 2k views · 52 likes · 1 reposts · 13 bookmarks · 11 replies (as of 2026-12-20) |
+| Original post | 2k views · 52 likes · 1 reposts · 13 bookmarks · 11 replies (as of 2026-12-21) |
 
 ## Output
 

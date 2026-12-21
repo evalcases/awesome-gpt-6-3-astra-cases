@@ -9,7 +9,7 @@ A phone-ready racing game called SkyRift was one-shotted in twenty-nine minutes.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@PlayAstrocade](https://x.com/PlayAstrocade) |
-| Original post | 62k views · 307 likes · 26 reposts · 147 bookmarks · 28 replies (as of 2026-12-20) |
+| Original post | 62k views · 308 likes · 26 reposts · 147 bookmarks · 28 replies (as of 2026-12-21) |
 
 ## Output
 
