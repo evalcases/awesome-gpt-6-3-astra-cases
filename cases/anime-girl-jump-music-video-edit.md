@@ -9,7 +9,7 @@ neko_suno0908 tested GPT-6.3 Astra's video editing by giving it two video clips 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@neko_suno0908](https://x.com/neko_suno0908) |
-| Original post | 4.2k views · 85 likes · 11 reposts · 36 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 4.2k views · 85 likes · 11 reposts · 36 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 
