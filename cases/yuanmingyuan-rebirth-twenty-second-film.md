@@ -9,7 +9,7 @@ A 20-second 4K film imagining Yuanmingyuan before 1860, moving from the stone ru
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Untethered_X](https://x.com/Untethered_X) |
-| Original post | 5.2k views · 9 likes · 1 reposts · 1 bookmarks · 3 replies (as of 2026-12-21) |
+| Original post | 5.3k views · 9 likes · 1 reposts · 1 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Prompt
 
