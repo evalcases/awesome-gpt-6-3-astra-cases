@@ -9,7 +9,7 @@ A 40-second one-take ocean film《北冥》: Blender modeling, lighting, ocean s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 23k views · 45 likes · 5 reposts · 9 bookmarks · 4 replies (as of 2026-12-20) |
+| Original post | 23k views · 45 likes · 5 reposts · 9 bookmarks · 4 replies (as of 2026-12-21) |
 
 ## Output
 

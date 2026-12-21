@@ -10,7 +10,7 @@ GPT Astra 6.3 ports a Formula racing game to DLSS 5 on an RTX 5090 and trains ne
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@mindblown_ai](https://x.com/mindblown_ai) |
-| Original post | 8.1k views · 90 likes · 10 reposts · 84 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 8.2k views · 90 likes · 10 reposts · 84 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 

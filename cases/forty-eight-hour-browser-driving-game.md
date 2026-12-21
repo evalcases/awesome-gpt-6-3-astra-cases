@@ -9,7 +9,7 @@ A browser driving game from a 48-hour persistent run that the author calls the b
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 68k views · 948 likes · 64 reposts · 586 bookmarks · 68 replies (as of 2026-12-20) |
+| Original post | 68k views · 954 likes · 65 reposts · 589 bookmarks · 68 replies (as of 2026-12-21) |
 
 ## Output
 
