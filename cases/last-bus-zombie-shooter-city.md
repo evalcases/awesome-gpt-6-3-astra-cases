@@ -9,7 +9,7 @@ The offline 3D zombie shooter Last Bus packs dynamic weather, a explorable city,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xTanlang](https://x.com/0xTanlang) |
-| Original post | 5.7k views · 30 likes · 3 reposts · 13 bookmarks · 22 replies (as of 2026-12-20) |
+| Original post | 5.7k views · 30 likes · 3 reposts · 13 bookmarks · 22 replies (as of 2026-12-21) |
 
 ## Output
 
