@@ -9,7 +9,7 @@ A fully offline game with 64-bot battles, real-time building destruction, ground
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Lilium_Earhart](https://x.com/Lilium_Earhart) |
-| Original post | 15k views · 147 likes · 24 reposts · 63 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 15k views · 147 likes · 24 reposts · 63 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 

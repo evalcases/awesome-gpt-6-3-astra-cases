@@ -9,7 +9,7 @@ Cloaked figure with a red scarf stands in glowing ground circles facing towers a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 9.5k views · 116 likes · 10 reposts · 108 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 9.5k views · 116 likes · 10 reposts · 108 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Output
 

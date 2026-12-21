@@ -9,7 +9,7 @@ Flappy Syumai 3D, a colorful 3D flappy-style game that GPT-6.3 Astra made for th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@__syumai](https://x.com/__syumai) |
-| Original post | 8.7k views · 88 likes · 8 reposts · 3 bookmarks · 1 replies (as of 2026-12-20) |
+| Original post | 8.7k views · 88 likes · 8 reposts · 3 bookmarks · 1 replies (as of 2026-12-21) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Astra 6.3 one-shots a native Mac flight-sim game and generates its own trailer.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mert](https://x.com/mert) |
-| Original post | 90k views · 672 likes · 21 reposts · 105 bookmarks · 100 replies (as of 2026-12-20) |
+| Original post | 91k views · 672 likes · 21 reposts · 105 bookmarks · 100 replies (as of 2026-12-21) |
 
 ## Output
 

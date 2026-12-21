@@ -9,7 +9,7 @@ A code-only horror piece is made entirely with GPT-6.3 Astra, not Seedance, Klin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@EZheng66099](https://x.com/EZheng66099) |
-| Original post | 5k views · 39 likes · 4 reposts · 14 bookmarks · 10 replies (as of 2026-12-20) |
+| Original post | 5k views · 39 likes · 4 reposts · 14 bookmarks · 10 replies (as of 2026-12-21) |
 
 ## Output
 
