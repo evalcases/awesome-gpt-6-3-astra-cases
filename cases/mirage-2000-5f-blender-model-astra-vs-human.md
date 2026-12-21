@@ -10,7 +10,7 @@ A video showing two 3D models of the same Mirage 2000-5F fighter jet from severa
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 321k views · 629 likes · 24 reposts · 259 bookmarks · 154 replies (as of 2026-12-20) |
+| Original post | 321k views · 628 likes · 24 reposts · 260 bookmarks · 154 replies (as of 2026-12-21) |
 
 ## Output
 

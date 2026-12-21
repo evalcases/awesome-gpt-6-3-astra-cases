@@ -10,7 +10,7 @@ A real-time browser scene of ocean waves rolling onto a sandy shore, an aerial v
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@gruberbuilds](https://x.com/gruberbuilds) |
-| Original post | 14k views · 174 likes · 13 reposts · 137 bookmarks · 22 replies (as of 2026-12-20) |
+| Original post | 14k views · 174 likes · 13 reposts · 137 bookmarks · 22 replies (as of 2026-12-21) |
 
 ## Output
 
