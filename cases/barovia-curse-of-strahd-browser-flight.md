@@ -9,7 +9,7 @@ A photo of a Curse of Strahd map became a flyable 140+ km² Barovia running in t
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@theLazyLuigi](https://x.com/theLazyLuigi) |
-| Original post | 80k views · 1.7k likes · 122 reposts · 641 bookmarks · 99 replies (as of 2026-12-20) |
+| Original post | 80k views · 1.7k likes · 123 reposts · 645 bookmarks · 99 replies (as of 2026-12-21) |
 
 ## Output
 

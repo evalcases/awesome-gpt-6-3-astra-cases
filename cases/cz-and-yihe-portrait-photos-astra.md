@@ -9,7 +9,7 @@ Three portrait photos of CZ and YiHe, made with ChatGPT 6.3 Astra, which the aut
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@Iron868](https://x.com/Iron868) |
-| Original post | 64k views · 60 likes · 0 reposts · 3 bookmarks · 23 replies (as of 2026-12-20) |
+| Original post | 76k views · 60 likes · 0 reposts · 3 bookmarks · 23 replies (as of 2026-12-21) |
 
 ## Output
 
