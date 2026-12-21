@@ -9,7 +9,7 @@ joaoli13 used Astra 6.3 to turn a 1985 concert into an interactive guitar lesson
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@joaoli13](https://x.com/joaoli13) |
-| Original post | 7.2k views · 72 likes · 7 reposts · 44 bookmarks · 6 replies (as of 2026-12-20) |
+| Original post | 7.2k views · 72 likes · 7 reposts · 44 bookmarks · 6 replies (as of 2026-12-21) |
 
 ## Output
 

@@ -9,7 +9,7 @@ dotey remade the Peach Blossom Spring with GPT 6.3 Astra, adding falling petals,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@dotey](https://x.com/dotey) |
-| Original post | 167k views · 1k likes · 120 reposts · 685 bookmarks · 207 replies (as of 2026-12-20) |
+| Original post | 168k views · 1k likes · 120 reposts · 683 bookmarks · 207 replies (as of 2026-12-21) |
 
 ## Output
 

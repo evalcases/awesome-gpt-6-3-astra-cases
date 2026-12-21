@@ -9,7 +9,7 @@ skinscom built a fully working FPS game in 10 minutes with a single prompt to GP
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@skinscom](https://x.com/skinscom) |
-| Original post | 8k views · 79 likes · 3 reposts · 6 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 8.1k views · 79 likes · 3 reposts · 6 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 

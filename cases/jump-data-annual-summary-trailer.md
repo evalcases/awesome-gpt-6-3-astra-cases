@@ -9,7 +9,7 @@ shima_manga had Astra6.3 make a stylish trailer for a Jump data annual summary.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@shima_manga](https://x.com/shima_manga) |
-| Original post | 4.3k views · 55 likes · 11 reposts · 8 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 4.4k views · 55 likes · 11 reposts · 8 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Output
 
