@@ -9,7 +9,7 @@ An explainer video: a blue dice cup is shaken, the motion is tracked frame by fr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 26k views · 55 likes · 6 reposts · 31 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 26k views · 54 likes · 6 reposts · 31 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Output
 

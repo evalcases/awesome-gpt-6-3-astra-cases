@@ -10,7 +10,7 @@ Astra 6.3 recreated one of the most difficult scenes in Jujutsu Kaisen; the firs
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 60k views · 203 likes · 11 reposts · 137 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 65k views · 229 likes · 13 reposts · 154 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 
