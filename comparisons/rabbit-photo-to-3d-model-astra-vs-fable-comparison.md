@@ -9,7 +9,7 @@ A video stacked top and bottom, labeled GPT-6.3 ASTRA above and CLAUDE FABLE 5.2
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@AIMind_Ai](https://x.com/AIMind_Ai) |
-| Original post | 7.2k views · 29 likes · 2 reposts · 13 bookmarks · 13 replies (as of 2026-12-20) |
+| Original post | 7.2k views · 29 likes · 2 reposts · 13 bookmarks · 13 replies (as of 2026-12-21) |
 
 ## Side-by-side output
 
