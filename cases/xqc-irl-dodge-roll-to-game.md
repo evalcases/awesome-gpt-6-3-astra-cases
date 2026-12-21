@@ -9,7 +9,7 @@ Astra turns xQc’s IRL dodge-roll reference into an in-game animation, leaving 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bloomjpg](https://x.com/bloomjpg) |
-| Original post | 47k views · 810 likes · 28 reposts · 150 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 47k views · 808 likes · 27 reposts · 150 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Output
 

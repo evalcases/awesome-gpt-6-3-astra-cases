@@ -9,7 +9,7 @@ Open-world browser racing game: a red Supra on a lit mountain highway, single HT
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@TanakaDrifter](https://x.com/TanakaDrifter) |
-| Original post | 5.6k views · 85 likes · 7 reposts · 32 bookmarks · 22 replies (as of 2026-12-20) |
+| Original post | 5.6k views · 85 likes · 7 reposts · 32 bookmarks · 22 replies (as of 2026-12-21) |
 
 ## Output
 

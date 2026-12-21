@@ -9,7 +9,7 @@ One Astra short that cycles charcoal, phosphorescence, ink wash, clay, pop-up, p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@pradeepXkapoor](https://x.com/pradeepXkapoor) |
-| Original post | 3.2k views · 57 likes · 4 reposts · 45 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 3.2k views · 56 likes · 4 reposts · 45 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ Astra was pointed at a folder of footage and asked for a ~1-minute PV in the sty
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@takumi_k_jpn](https://x.com/takumi_k_jpn) |
-| Original post | 4.8k views · 64 likes · 6 reposts · 12 bookmarks · 0 replies (as of 2026-12-20) |
+| Original post | 4.8k views · 64 likes · 6 reposts · 12 bookmarks · 0 replies (as of 2026-12-21) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A horror UI beat for The Butcher: a grinning bear with a severed arm under Entra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bentcomet](https://x.com/bentcomet) |
-| Original post | 4.4k views · 63 likes · 13 reposts · 65 bookmarks · 8 replies (as of 2026-12-20) |
+| Original post | 4.4k views · 63 likes · 13 reposts · 65 bookmarks · 8 replies (as of 2026-12-21) |
 
 ## Output
 
