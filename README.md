@@ -825,8 +825,8 @@ The best real-world GPT-6.3 Astra outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yellow-horned-racer-lets-build-a-con"><img src="assets/thumbs/yellow-horned-racer-lets-build-a-con.jpg" width="200" alt="Yellow horned racer with caption Let's build a con"></a><br><a href="cases/yellow-horned-racer-lets-build-a-con.md">Yellow horned racer with caption Let's build a con</a> · 👍 144</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/open-world-racing-game-in-one-day"><img src="assets/thumbs/open-world-racing-game-in-one-day.jpg" width="200" alt="Open-World Racing Game Made in One Day"></a><br><a href="cases/open-world-racing-game-in-one-day.md">Open-World Racing Game Made in One Day</a> · 👍 83</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/galaxy-solar-system-gameplay-astra"><img src="assets/thumbs/galaxy-solar-system-gameplay-astra.jpg" width="200" alt="Galaxy and Solar System Game Built by Thousands of Astra Agents"></a><br><a href="cases/galaxy-solar-system-gameplay-astra.md">Galaxy and Solar System Game Built by Thousands of Astra Agents</a> · 👍 118</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/open-world-racing-game-in-one-day"><img src="assets/thumbs/open-world-racing-game-in-one-day.jpg" width="200" alt="Open-World Racing Game Made in One Day"></a><br><a href="cases/open-world-racing-game-in-one-day.md">Open-World Racing Game Made in One Day</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mona-lisa-in-svg"><img src="assets/thumbs/mona-lisa-in-svg.jpg" width="200" alt="Mona Lisa recreated in SVG"></a><br><a href="cases/mona-lisa-in-svg.md">Mona Lisa recreated in SVG</a> · 👍 162</td>
 </tr>
 <tr>

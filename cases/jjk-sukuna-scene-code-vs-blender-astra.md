@@ -18,11 +18,11 @@ Astra 6.3 recreated one of the most difficult scenes in Jujutsu Kaisen; the firs
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
 
-[![Jujutsu Kaisen Sukuna Scene Recreated with Code and in Blender — watch on EvalCases](https://files.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra/x-poster-2-5203203af30a.jpg)](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
+[![Jujutsu Kaisen Sukuna Scene Recreated with Code and in Blender — watch on EvalCases](https://files.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra/poster-fdd5a76c72fe.jpg)](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
 
-[![Jujutsu Kaisen Sukuna Scene Recreated with Code and in Blender — watch on EvalCases](https://files.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra/x-poster-3-e10921afa0ec.jpg)](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
+[![Jujutsu Kaisen Sukuna Scene Recreated with Code and in Blender — watch on EvalCases](https://files.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra/poster-66dc570d85a6.jpg)](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jjk-sukuna-scene-code-vs-blender-astra)
 

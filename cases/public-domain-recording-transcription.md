@@ -9,7 +9,7 @@ aug5thmusic used Astra 6.3 on a public-domain recording that was too hissy, prod
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@aug5thmusic](https://x.com/aug5thmusic) |
-| Original post | 4.9k views · 119 likes · 11 reposts · 50 bookmarks · 11 replies (as of 2026-12-20) |
+| Original post | 5k views · 119 likes · 11 reposts · 50 bookmarks · 11 replies (as of 2026-12-21) |
 
 ## Output
 
