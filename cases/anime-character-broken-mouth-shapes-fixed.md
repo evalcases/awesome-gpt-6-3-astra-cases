@@ -9,7 +9,7 @@ A grid compares mouth shapes of a pink-haired anime character: on the left the m
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@Dstudio_ai](https://x.com/Dstudio_ai) |
-| Original post | 130k views · 302 likes · 15 reposts · 229 bookmarks · 5 replies (as of 2026-12-21) |
+| Original post | 130k views · 302 likes · 15 reposts · 228 bookmarks · 5 replies (as of 2026-12-22) |
 
 ## Output
 

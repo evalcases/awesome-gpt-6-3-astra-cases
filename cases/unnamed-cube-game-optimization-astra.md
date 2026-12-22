@@ -9,7 +9,7 @@ A screen recording of Unnamed Cube Game, with performance readouts and a small l
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@SergioGMN](https://x.com/SergioGMN) |
-| Original post | 3.4k views · 85 likes · 8 reposts · 5 bookmarks · 9 replies (as of 2026-12-21) |
+| Original post | 3.4k views · 86 likes · 8 reposts · 5 bookmarks · 9 replies (as of 2026-12-22) |
 
 ## Output
 

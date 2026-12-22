@@ -9,7 +9,7 @@ Side-by-side Blender modeling comparison of a road bike: DeepSeek-V4.1 Flash 121
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 25k views · 54 likes · 3 reposts · 16 bookmarks · 2 replies (as of 2026-12-21) |
+| Original post | 25k views · 54 likes · 3 reposts · 16 bookmarks · 2 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

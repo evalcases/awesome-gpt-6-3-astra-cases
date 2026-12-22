@@ -9,7 +9,7 @@ An underwater mission shot: a cloaked swimmer looks up through dark water toward
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 502k views · 4.2k likes · 177 reposts · 2.3k bookmarks · 167 replies (as of 2026-12-21) |
+| Original post | 504k views · 4.2k likes · 180 reposts · 2.3k bookmarks · 169 replies (as of 2026-12-22) |
 
 ## Output
 

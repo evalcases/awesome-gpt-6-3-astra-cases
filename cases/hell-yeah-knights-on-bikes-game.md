@@ -9,7 +9,7 @@ Gameplay of "Hell Yeah! Knights on Bikes": armored knights ride motorcycles thro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@TheDudee](https://x.com/TheDudee) |
-| Original post | 77k views · 733 likes · 95 reposts · 406 bookmarks · 82 replies (as of 2026-12-21) |
+| Original post | 78k views · 732 likes · 95 reposts · 407 bookmarks · 81 replies (as of 2026-12-22) |
 
 ## Output
 

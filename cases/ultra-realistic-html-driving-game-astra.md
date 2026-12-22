@@ -10,7 +10,7 @@ An ultra-realistic driving game in a rainy city at night, 41 MB in one HTML file
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Morax_Hub](https://x.com/Morax_Hub) |
-| Original post | 7.3k views · 109 likes · 8 reposts · 122 bookmarks · 6 replies (as of 2026-12-21) |
+| Original post | 7.4k views · 109 likes · 8 reposts · 123 bookmarks · 6 replies (as of 2026-12-22) |
 
 ## Output
 
