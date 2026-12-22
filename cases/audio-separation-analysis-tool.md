@@ -9,7 +9,7 @@ An audio separation tool built with GPT-6.3 Astra that separates instruments and
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@berryxia](https://x.com/berryxia) |
-| Original post | 5.4k views · 52 likes · 3 reposts · 48 bookmarks · 15 replies (as of 2026-12-21) |
+| Original post | 5.5k views · 52 likes · 3 reposts · 48 bookmarks · 15 replies (as of 2026-12-22) |
 
 ## Output
 

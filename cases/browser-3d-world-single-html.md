@@ -9,7 +9,7 @@ An entire 3D world runs in a single HTML file under 15 MB after about seventy-on
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Neoriders_](https://x.com/Neoriders_) |
-| Original post | 204k views · 1.5k likes · 88 reposts · 562 bookmarks · 96 replies (as of 2026-12-21) |
+| Original post | 204k views · 1.5k likes · 88 reposts · 563 bookmarks · 96 replies (as of 2026-12-22) |
 
 ## Output
 

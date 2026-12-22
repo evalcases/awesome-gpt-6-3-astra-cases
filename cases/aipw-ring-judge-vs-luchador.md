@@ -9,7 +9,7 @@ In the AIPW ring, Judge Duke Dealey faces masked luchador El Relámpago under ne
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 43k views · 250 likes · 28 reposts · 125 bookmarks · 21 replies (as of 2026-12-21) |
+| Original post | 43k views · 251 likes · 27 reposts · 126 bookmarks · 21 replies (as of 2026-12-22) |
 
 ## Output
 

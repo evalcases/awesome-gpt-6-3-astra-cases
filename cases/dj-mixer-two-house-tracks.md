@@ -9,7 +9,7 @@ A DJ mixer interface that mixes two house tracks with accurate EQ, effects, filt
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Midnightballoon](https://x.com/Midnightballoon) |
-| Original post | 11k views · 146 likes · 16 reposts · 97 bookmarks · 10 replies (as of 2026-12-21) |
+| Original post | 11k views · 146 likes · 16 reposts · 97 bookmarks · 10 replies (as of 2026-12-22) |
 
 ## Output
 
