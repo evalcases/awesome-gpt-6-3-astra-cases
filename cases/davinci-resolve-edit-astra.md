@@ -9,7 +9,7 @@ A talking-head video of a creator speaking to camera, edited in DaVinci Resolve 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MattiHaapoja](https://x.com/MattiHaapoja) |
-| Original post | 71k views · 977 likes · 47 reposts · 930 bookmarks · 64 replies (as of 2026-12-21) |
+| Original post | 72k views · 985 likes · 48 reposts · 928 bookmarks · 64 replies (as of 2026-12-22) |
 
 ## Output
 

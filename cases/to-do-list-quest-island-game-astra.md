@@ -9,7 +9,7 @@ A cozy island task-completion game, in the style of Hello Kitty Island Adventure
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@redactedrain](https://x.com/redactedrain) |
-| Original post | 717k views · 7.5k likes · 287 reposts · 3.9k bookmarks · 257 replies (as of 2026-12-21) |
+| Original post | 718k views · 7.5k likes · 285 reposts · 3.9k bookmarks · 257 replies (as of 2026-12-22) |
 
 ## Output
 

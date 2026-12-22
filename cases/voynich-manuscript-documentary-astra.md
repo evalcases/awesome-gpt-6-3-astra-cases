@@ -9,7 +9,7 @@ A 6 minute 19 second documentary about the Voynich manuscript, made by Astra 6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@paz_al3x](https://x.com/paz_al3x) |
-| Original post | 128k views · 889 likes · 70 reposts · 504 bookmarks · 69 replies (as of 2026-12-21) |
+| Original post | 129k views · 905 likes · 72 reposts · 514 bookmarks · 70 replies (as of 2026-12-22) |
 
 ## Output
 

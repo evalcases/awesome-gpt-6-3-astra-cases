@@ -9,7 +9,7 @@ A stacked comparison of the original One Punch Man fight (top) and a redraw by G
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Flinzu](https://x.com/Flinzu) |
-| Original post | 477k views · 1.2k likes · 40 reposts · 532 bookmarks · 197 replies (as of 2026-12-21) |
+| Original post | 489k views · 1.3k likes · 42 reposts · 545 bookmarks · 198 replies (as of 2026-12-22) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 3D stadium concept modelled in Blender by Astra 6.3: a 50k-capacity ground wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@JakeCOYI](https://x.com/JakeCOYI) |
-| Original post | 22k views · 78 likes · 2 reposts · 13 bookmarks · 4 replies (as of 2026-12-21) |
+| Original post | 22k views · 78 likes · 2 reposts · 13 bookmarks · 4 replies (as of 2026-12-22) |
 
 ## Output
 

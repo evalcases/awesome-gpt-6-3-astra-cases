@@ -9,7 +9,7 @@ An opening for a fully AI-generated visual novel, made with Astra 6.3 in about 1
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NeoliberalAkiho](https://x.com/NeoliberalAkiho) |
-| Original post | 59k views · 508 likes · 27 reposts · 208 bookmarks · 27 replies (as of 2026-12-21) |
+| Original post | 62k views · 518 likes · 27 reposts · 211 bookmarks · 27 replies (as of 2026-12-22) |
 
 ## Output
 
