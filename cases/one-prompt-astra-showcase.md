@@ -9,7 +9,7 @@ A showcase built from a single GPT-6.3 Astra prompt.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ethanplusai](https://x.com/ethanplusai) |
-| Original post | 5.9k views · 23 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-21) |
+| Original post | 5.9k views · 23 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-22) |
 
 ## Output
 

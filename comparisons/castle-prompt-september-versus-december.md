@@ -9,7 +9,7 @@ The same castle prompt from September on GPT-6 Astra is rerun on GPT-6.3 Astra i
 | Models | [GPT-6 Astra](https://github.com/evalcases/awesome-gpt-6-astra-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) |
-| Original post | 6k views · 119 likes · 4 reposts · 24 bookmarks · 14 replies (as of 2026-12-21) |
+| Original post | 6k views · 119 likes · 4 reposts · 24 bookmarks · 14 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

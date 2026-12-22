@@ -9,7 +9,7 @@ Trailer for a playable EasyGolf 3D hole at Palm Cove; the game took a month of v
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@teovito](https://x.com/teovito) |
-| Original post | 5.7k views · 29 likes · 2 reposts · 12 bookmarks · 14 replies (as of 2026-12-21) |
+| Original post | 5.7k views · 29 likes · 2 reposts · 12 bookmarks · 14 replies (as of 2026-12-22) |
 
 ## Output
 

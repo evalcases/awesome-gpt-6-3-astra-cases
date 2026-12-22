@@ -9,7 +9,7 @@ GPT-6.3 Astra builds an Elon Musk portrait out of 10,000 potato images.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@leaf_sanren](https://x.com/leaf_sanren) |
-| Original post | 5.4k views · 29 likes · 1 reposts · 15 bookmarks · 14 replies (as of 2026-12-21) |
+| Original post | 5.4k views · 29 likes · 1 reposts · 15 bookmarks · 14 replies (as of 2026-12-22) |
 
 ## Output
 
