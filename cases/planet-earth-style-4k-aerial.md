@@ -9,7 +9,7 @@ cfenghub rendered a Planet Earth style 4K 60fps aerial video in pure code on a l
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cfenghub](https://x.com/cfenghub) |
-| Original post | 131k views · 1.7k likes · 140 reposts · 1.5k bookmarks · 125 replies (as of 2026-12-21) |
+| Original post | 132k views · 1.8k likes · 140 reposts · 1.5k bookmarks · 126 replies (as of 2026-12-21) |
 
 ## Output
 

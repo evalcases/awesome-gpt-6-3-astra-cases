@@ -9,7 +9,7 @@ A guitar-only performance video with a synchronized scrolling tablature track un
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@iCLJU7znpJ](https://x.com/iCLJU7znpJ) |
-| Original post | 63k views · 599 likes · 48 reposts · 350 bookmarks · 5 replies (as of 2026-12-21) |
+| Original post | 63k views · 599 likes · 48 reposts · 348 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 
