@@ -9,7 +9,7 @@ A first-person scooter courier game rides through a dense Indian market alley wi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@k2sbhai](https://x.com/k2sbhai) |
-| Original post | 5.3k views · 77 likes · 1 reposts · 6 bookmarks · 23 replies (as of 2026-12-21) |
+| Original post | 5.3k views · 77 likes · 1 reposts · 6 bookmarks · 23 replies (as of 2026-12-22) |
 
 ## Output
 
