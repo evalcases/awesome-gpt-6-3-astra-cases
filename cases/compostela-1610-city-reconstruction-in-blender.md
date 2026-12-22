@@ -10,7 +10,7 @@ An aerial flyover of a 3D reconstruction of the city of Compostela in 1610, with
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@navoltadafolla](https://x.com/navoltadafolla) |
-| Original post | 9k views · 106 likes · 11 reposts · 30 bookmarks · 3 replies (as of 2026-12-21) |
+| Original post | 9k views · 106 likes · 11 reposts · 30 bookmarks · 3 replies (as of 2026-12-22) |
 
 ## Output
 

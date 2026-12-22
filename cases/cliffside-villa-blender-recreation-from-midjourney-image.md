@@ -10,7 +10,7 @@ A stacked video with the Midjourney V9 image on top, a cliffside villa with a lo
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 6.3k views · 119 likes · 8 reposts · 63 bookmarks · 15 replies (as of 2026-12-21) |
+| Original post | 6.3k views · 118 likes · 8 reposts · 63 bookmarks · 15 replies (as of 2026-12-22) |
 
 ## Output
 
