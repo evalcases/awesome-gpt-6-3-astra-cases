@@ -9,7 +9,7 @@ A drawing timelapse coded so the frames are drawn programmatically, with no AI-g
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 62k views · 309 likes · 39 reposts · 190 bookmarks · 15 replies (as of 2026-12-21) |
+| Original post | 63k views · 308 likes · 39 reposts · 189 bookmarks · 15 replies (as of 2026-12-22) |
 
 ## Prompt
 
