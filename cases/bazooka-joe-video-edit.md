@@ -9,7 +9,7 @@ A Bazooka Joe video edit made by GPT-6.3 Astra from one prompt in about 20 minut
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MaxHirsch13](https://x.com/MaxHirsch13) |
-| Original post | 17k views · 65 likes · 0 reposts · 40 bookmarks · 13 replies (as of 2026-12-21) |
+| Original post | 17k views · 65 likes · 0 reposts · 40 bookmarks · 13 replies (as of 2026-12-22) |
 
 ## Output
 

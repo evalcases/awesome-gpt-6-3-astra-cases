@@ -9,7 +9,7 @@ A five-minute cinematic video generated with C++ (no Blender) by Astra 6.3, movi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@davelee](https://x.com/davelee) |
-| Original post | 43k views · 625 likes · 41 reposts · 79 bookmarks · 46 replies (as of 2026-12-21) |
+| Original post | 43k views · 625 likes · 41 reposts · 79 bookmarks · 46 replies (as of 2026-12-22) |
 
 ## Output
 
