@@ -9,7 +9,7 @@ A walkthrough of how Astra 6.3 created a car in Blender, showing the Blender ses
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@xikhar](https://x.com/xikhar) |
-| Original post | 13k views · 247 likes · 7 reposts · 129 bookmarks · 18 replies (as of 2026-12-21) |
+| Original post | 13k views · 247 likes · 7 reposts · 129 bookmarks · 18 replies (as of 2026-12-22) |
 
 ## Output
 

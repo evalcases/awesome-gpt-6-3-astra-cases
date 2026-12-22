@@ -9,7 +9,7 @@ A screen recording of a DAW session showing music that Astra 6.3 made with the a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@hraness](https://x.com/hraness) |
-| Original post | 8k views · 152 likes · 14 reposts · 109 bookmarks · 19 replies (as of 2026-12-21) |
+| Original post | 8.1k views · 154 likes · 14 reposts · 109 bookmarks · 19 replies (as of 2026-12-22) |
 
 ## Output
 
