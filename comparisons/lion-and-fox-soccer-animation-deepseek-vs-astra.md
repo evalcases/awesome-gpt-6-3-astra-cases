@@ -9,7 +9,7 @@ Stacked comparison of a soccer animation drawn only with C++: the reference imag
 | Models | [GPT-6.3 Astra](../README.md) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AI_masaou](https://x.com/AI_masaou) |
-| Original post | 13k views · 48 likes · 2 reposts · 11 bookmarks · 2 replies (as of 2026-12-21) |
+| Original post | 13k views · 48 likes · 2 reposts · 11 bookmarks · 2 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

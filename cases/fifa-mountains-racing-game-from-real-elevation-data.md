@@ -9,7 +9,7 @@ After about 9 hours of work and iterations with GPT-6.3 Astra, the author built 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@NawafAi_](https://x.com/NawafAi_) |
-| Original post | 197k views · 1.8k likes · 138 reposts · 1.2k bookmarks · 104 replies (as of 2026-12-21) |
+| Original post | 198k views · 1.8k likes · 139 reposts · 1.2k bookmarks · 105 replies (as of 2026-12-22) |
 
 ## Output
 

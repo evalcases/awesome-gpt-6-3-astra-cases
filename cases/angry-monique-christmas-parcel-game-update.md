@@ -9,7 +9,7 @@ The author's game was updated with Monique, angry about her Christmas parcel, wh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@vinceflibustier](https://x.com/vinceflibustier) |
-| Original post | 12k views · 202 likes · 22 reposts · 33 bookmarks · 10 replies (as of 2026-12-21) |
+| Original post | 12k views · 202 likes · 22 reposts · 33 bookmarks · 10 replies (as of 2026-12-22) |
 
 ## Output
 
