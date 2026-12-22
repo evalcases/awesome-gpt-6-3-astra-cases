@@ -9,7 +9,7 @@ bomberfish77 had Astra 6.3 recreate Daft Punk Face to Face offline from sampled 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bomberfish77](https://x.com/bomberfish77) |
-| Original post | 5.2k views · 71 likes · 7 reposts · 49 bookmarks · 9 replies (as of 2026-12-21) |
+| Original post | 5.2k views · 71 likes · 7 reposts · 49 bookmarks · 9 replies (as of 2026-12-22) |
 
 ## Output
 
