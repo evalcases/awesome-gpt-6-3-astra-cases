@@ -10,7 +10,7 @@ A playable browser open-world racing game built by GPT-6.3 Astra and Claude Fabl
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Shader, Three.js |
 | Author | [@junchengyan](https://x.com/junchengyan) |
-| Original post | 7k views · 98 likes · 5 reposts · 69 bookmarks · 15 replies (as of 2026-12-21) |
+| Original post | 7.2k views · 99 likes · 5 reposts · 70 bookmarks · 15 replies (as of 2026-12-22) |
 
 ## Output
 

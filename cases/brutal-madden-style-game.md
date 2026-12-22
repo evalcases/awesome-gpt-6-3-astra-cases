@@ -9,7 +9,7 @@ gutterbt asked gpt astra 6.3 and spawn to one-shot Madden but make it brutal.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@gutterbt](https://x.com/gutterbt) |
-| Original post | 22k views · 25 likes · 3 reposts · 16 bookmarks · 7 replies (as of 2026-12-21) |
+| Original post | 22k views · 26 likes · 3 reposts · 16 bookmarks · 7 replies (as of 2026-12-22) |
 
 ## Output
 
