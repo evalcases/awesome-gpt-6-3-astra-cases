@@ -9,7 +9,7 @@ The Sagrada Familia was rebuilt in Three.js with 1.8 million exterior triangles 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xagentera](https://x.com/0xagentera) |
-| Original post | 29k views · 13 likes · 2 reposts · 3 bookmarks · 3 replies (as of 2026-12-22) |
+| Original post | 30k views · 12 likes · 2 reposts · 3 bookmarks · 3 replies (as of 2026-12-23) |
 
 ## Output
 

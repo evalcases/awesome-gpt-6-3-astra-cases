@@ -9,7 +9,7 @@ A dream Pokemon-style game was created in under 10 hours.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Ninjasurprise_](https://x.com/Ninjasurprise_) |
-| Original post | 6.6k views · 44 likes · 1 reposts · 13 bookmarks · 6 replies (as of 2026-12-22) |
+| Original post | 6.6k views · 44 likes · 1 reposts · 13 bookmarks · 6 replies (as of 2026-12-23) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A detailed visual breakdown of a favorite song was generated on the first try.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Nostroah](https://x.com/Nostroah) |
-| Original post | 650k views · 6.6k likes · 588 reposts · 4.1k bookmarks · 107 replies (as of 2026-12-22) |
+| Original post | 651k views · 6.6k likes · 586 reposts · 4.1k bookmarks · 107 replies (as of 2026-12-23) |
 
 ## Output
 

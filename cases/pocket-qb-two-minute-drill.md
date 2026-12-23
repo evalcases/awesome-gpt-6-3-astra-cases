@@ -9,7 +9,7 @@ Pocket QB was vibe-coded as a two-minute drill down three points with seventy ya
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexbbritton22](https://x.com/alexbbritton22) |
-| Original post | 263k views · 293 likes · 11 reposts · 511 bookmarks · 26 replies (as of 2026-12-22) |
+| Original post | 263k views · 292 likes · 11 reposts · 506 bookmarks · 26 replies (as of 2026-12-23) |
 
 ## Output
 
