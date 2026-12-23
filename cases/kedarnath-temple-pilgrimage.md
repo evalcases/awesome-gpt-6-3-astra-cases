@@ -9,7 +9,7 @@ Kedarnath temple in Uttarakhand is rebuilt in 3D with references, lighting, and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@HimUpreti](https://x.com/HimUpreti) |
-| Original post | 3.3k views · 55 likes · 2 reposts · 9 bookmarks · 6 replies (as of 2026-12-22) |
+| Original post | 3.3k views · 54 likes · 2 reposts · 9 bookmarks · 6 replies (as of 2026-12-23) |
 
 ## Output
 
