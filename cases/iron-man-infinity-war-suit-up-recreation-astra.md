@@ -9,7 +9,7 @@ A recreation of the Iron Man suit-up scene from Infinity War, made with GPT-6.3 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@itssotsot](https://x.com/itssotsot) |
-| Original post | 64k views · 103 likes · 2 reposts · 36 bookmarks · 40 replies (as of 2026-12-23) |
+| Original post | 2.5M views · 1.2k likes · 26 reposts · 350 bookmarks · 926 replies (as of 2026-12-23) |
 
 ## Output
 

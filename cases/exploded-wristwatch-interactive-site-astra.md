@@ -9,7 +9,7 @@ An interactive website built with Astra 6.3 showing a wristwatch and an exploded
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xmts](https://x.com/0xmts) |
-| Original post | 7.5k views · 47 likes · 4 reposts · 10 bookmarks · 4 replies (as of 2026-12-23) |
+| Original post | 15k views · 62 likes · 5 reposts · 13 bookmarks · 6 replies (as of 2026-12-23) |
 
 ## Output
 

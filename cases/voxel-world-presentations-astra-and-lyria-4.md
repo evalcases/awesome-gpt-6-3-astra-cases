@@ -10,7 +10,7 @@ Two vertical presentation videos of colorful voxel worlds (arcades, a sunset bea
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Voxel |
 | Author | [@alxdos_](https://x.com/alxdos_) |
-| Original post | 70k views · 67 likes · 2 reposts · 22 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 70k views · 67 likes · 2 reposts · 21 bookmarks · 2 replies (as of 2026-12-23) |
 
 ## Output
 

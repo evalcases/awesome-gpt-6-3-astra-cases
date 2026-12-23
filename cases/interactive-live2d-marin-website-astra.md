@@ -9,7 +9,7 @@ An interactive Live2D-style website featuring the anime character Marin Kitagawa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Sumus_Os](https://x.com/Sumus_Os) |
-| Original post | 595k views · 6k likes · 312 reposts · 4.7k bookmarks · 27 replies (as of 2026-12-23) |
+| Original post | 656k views · 6.2k likes · 325 reposts · 4.9k bookmarks · 27 replies (as of 2026-12-23) |
 
 ## Output
 
