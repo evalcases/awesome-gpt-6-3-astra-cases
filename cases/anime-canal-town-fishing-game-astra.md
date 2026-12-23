@@ -9,7 +9,7 @@ A playable anime-style 3D game made by GPT-6.3 Astra entirely through code, with
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ZeroOneCodes](https://x.com/ZeroOneCodes) |
-| Original post | 16k views · 12 likes · 4 reposts · 1 bookmarks · 1 replies (as of 2026-12-22) |
+| Original post | 16k views · 12 likes · 4 reposts · 1 bookmarks · 1 replies (as of 2026-12-23) |
 
 ## Output
 

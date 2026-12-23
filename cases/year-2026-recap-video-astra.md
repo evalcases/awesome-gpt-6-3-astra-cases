@@ -9,7 +9,7 @@ A recap video of the year 2026 made by GPT-6.3 Astra from the author's one-line 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@yihui_indie](https://x.com/yihui_indie) |
-| Original post | 12k views · 55 likes · 3 reposts · 22 bookmarks · 7 replies (as of 2026-12-22) |
+| Original post | 12k views · 55 likes · 3 reposts · 22 bookmarks · 7 replies (as of 2026-12-23) |
 
 ## Prompt
 

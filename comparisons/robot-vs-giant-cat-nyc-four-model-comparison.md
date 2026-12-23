@@ -9,7 +9,7 @@ Four models built the same brief, a giant mechatronic robot battling a giant fat
 | Models | [GPT-6.3 Astra](../README.md) vs [GPT-6.2 Sol](https://github.com/evalcases/awesome-gpt-6-2-sol-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Gemini 4 Hydrogen](https://github.com/evalcases/awesome-gemini-4-hydrogen-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@ArtificialAnlys](https://x.com/ArtificialAnlys) |
-| Original post | 5.8k views · 24 likes · 2 reposts · 3 bookmarks · 2 replies (as of 2026-12-22) |
+| Original post | 5.8k views · 24 likes · 2 reposts · 3 bookmarks · 2 replies (as of 2026-12-23) |
 
 ## Prompt
 

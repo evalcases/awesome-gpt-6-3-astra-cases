@@ -9,7 +9,7 @@ HaileyAILabs had GPT-6.3 Astra build Howl's Moving Castle in pure code.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@HaileyAILabs](https://x.com/HaileyAILabs) |
-| Original post | 11k views · 117 likes · 9 reposts · 70 bookmarks · 16 replies (as of 2026-12-22) |
+| Original post | 11k views · 117 likes · 9 reposts · 70 bookmarks · 16 replies (as of 2026-12-23) |
 
 ## Output
 

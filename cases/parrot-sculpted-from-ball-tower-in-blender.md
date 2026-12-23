@@ -10,7 +10,7 @@ A Blender screen recording of an image-to-sculpt process: a reference photo of a
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@zuvexxx](https://x.com/zuvexxx) |
-| Original post | 5k views · 70 likes · 7 reposts · 40 bookmarks · 22 replies (as of 2026-12-22) |
+| Original post | 5k views · 70 likes · 7 reposts · 40 bookmarks · 22 replies (as of 2026-12-23) |
 
 ## Output
 
