@@ -9,7 +9,7 @@ A reconstruction of Fanghu Shengjing, one of the Forty Scenes of Yuanmingyuan in
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@trentct](https://x.com/trentct) |
-| Original post | 28k views · 50 likes · 0 reposts · 16 bookmarks · 3 replies (as of 2026-12-22) |
+| Original post | 28k views · 50 likes · 0 reposts · 16 bookmarks · 3 replies (as of 2026-12-23) |
 
 ## Prompt
 

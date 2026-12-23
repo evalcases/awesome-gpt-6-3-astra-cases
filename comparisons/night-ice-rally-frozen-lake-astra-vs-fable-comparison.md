@@ -9,7 +9,7 @@ A video stacked top and bottom, labeled CHATGPT 6.3 ASTRA above and CLAUDE FABLE
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Dain0x](https://x.com/Dain0x) |
-| Original post | 10k views · 56 likes · 1 reposts · 38 bookmarks · 5 replies (as of 2026-12-22) |
+| Original post | 10k views · 54 likes · 1 reposts · 37 bookmarks · 5 replies (as of 2026-12-23) |
 
 ## Prompt
 
