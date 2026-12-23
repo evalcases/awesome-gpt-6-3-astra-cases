@@ -9,7 +9,7 @@ Translucent VR hands interact with a glowing circular harp ring floating in a ro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 22k views · 464 likes · 56 reposts · 212 bookmarks · 23 replies (as of 2026-12-22) |
+| Original post | 22k views · 464 likes · 56 reposts · 212 bookmarks · 23 replies (as of 2026-12-23) |
 
 ## Output
 

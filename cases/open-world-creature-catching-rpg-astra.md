@@ -9,7 +9,7 @@ An open world RPG in a colorful village with creatures, where players capture cr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@wilhelmsenchris](https://x.com/wilhelmsenchris) |
-| Original post | 37k views · 258 likes · 44 reposts · 135 bookmarks · 34 replies (as of 2026-12-22) |
+| Original post | 37k views · 258 likes · 44 reposts · 135 bookmarks · 34 replies (as of 2026-12-23) |
 
 ## Prompt
 

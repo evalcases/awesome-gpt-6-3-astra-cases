@@ -9,7 +9,7 @@ Open-world chase: a man in a red floral shirt runs past a shattered Mart 24 whil
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 10k views · 42 likes · 0 reposts · 32 bookmarks · 8 replies (as of 2026-12-22) |
+| Original post | 10k views · 42 likes · 0 reposts · 32 bookmarks · 8 replies (as of 2026-12-23) |
 
 ## Output
 

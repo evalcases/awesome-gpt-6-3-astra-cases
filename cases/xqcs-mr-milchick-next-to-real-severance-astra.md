@@ -9,7 +9,7 @@ xQc's Mr. Milchick, built with GPT-6.3 Astra, shown side by side with the real M
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@alexmichael](https://x.com/alexmichael) |
-| Original post | 19k views · 270 likes · 1 reposts · 23 bookmarks · 4 replies (as of 2026-12-22) |
+| Original post | 20k views · 270 likes · 1 reposts · 23 bookmarks · 4 replies (as of 2026-12-23) |
 
 ## Output
 

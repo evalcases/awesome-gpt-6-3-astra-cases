@@ -9,7 +9,7 @@ A comedy short asking whether you can outrun the shadow of a bakso meatball, wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 93k views · 27 likes · 3 reposts · 1 bookmarks · 5 replies (as of 2026-12-22) |
+| Original post | 93k views · 27 likes · 3 reposts · 1 bookmarks · 5 replies (as of 2026-12-23) |
 
 ## Output
 

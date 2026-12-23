@@ -9,7 +9,7 @@ A 3D turntable of GTA 6's Jason Duval: stubble, white tank top, silver chain and
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 16k views · 235 likes · 17 reposts · 233 bookmarks · 22 replies (as of 2026-12-22) |
+| Original post | 16k views · 236 likes · 17 reposts · 233 bookmarks · 22 replies (as of 2026-12-23) |
 
 ## Prompt
 

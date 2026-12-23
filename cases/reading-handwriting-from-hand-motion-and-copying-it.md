@@ -9,7 +9,7 @@ A split video: on the left a person writes on paper at a desk, on the right the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@ItsRealAhmad_x](https://x.com/ItsRealAhmad_x) |
-| Original post | 49k views · 720 likes · 51 reposts · 219 bookmarks · 10 replies (as of 2026-12-22) |
+| Original post | 49k views · 721 likes · 51 reposts · 218 bookmarks · 10 replies (as of 2026-12-23) |
 
 ## Output
 

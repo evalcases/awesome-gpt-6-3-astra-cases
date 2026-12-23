@@ -10,7 +10,7 @@ A short film set inside Santiago's demolished Pirque station, rebuilt in Blender
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@ben_corde](https://x.com/ben_corde) |
-| Original post | 11k views · 182 likes · 35 reposts · 70 bookmarks · 16 replies (as of 2026-12-22) |
+| Original post | 11k views · 184 likes · 35 reposts · 72 bookmarks · 16 replies (as of 2026-12-23) |
 
 ## Output
 

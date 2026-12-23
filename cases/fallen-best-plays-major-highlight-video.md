@@ -9,7 +9,7 @@ A highlight video ranking the five best plays by FalleN at the Major, made with 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CelticMatheus](https://x.com/CelticMatheus) |
-| Original post | 12k views · 219 likes · 8 reposts · 23 bookmarks · 1 replies (as of 2026-12-22) |
+| Original post | 12k views · 219 likes · 8 reposts · 23 bookmarks · 1 replies (as of 2026-12-23) |
 
 ## Output
 
