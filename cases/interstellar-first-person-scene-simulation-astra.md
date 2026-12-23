@@ -9,7 +9,7 @@ A first-person recreation of a famous Interstellar scene: views from inside a sp
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@barkmeta](https://x.com/barkmeta) |
-| Original post | 21k views · 276 likes · 38 reposts · 80 bookmarks · 45 replies (as of 2026-12-22) |
+| Original post | 21k views · 276 likes · 38 reposts · 80 bookmarks · 45 replies (as of 2026-12-23) |
 
 ## Output
 

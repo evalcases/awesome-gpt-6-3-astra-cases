@@ -10,7 +10,7 @@ A playable 3D endless runner with an octopus character, built in just over 3 hou
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@oguzsai](https://x.com/oguzsai) |
-| Original post | 2.1M views · 1.4k likes · 114 reposts · 1k bookmarks · 126 replies (as of 2026-12-22) |
+| Original post | 2.1M views · 1.4k likes · 113 reposts · 1k bookmarks · 126 replies (as of 2026-12-22) |
 
 ## Output
 

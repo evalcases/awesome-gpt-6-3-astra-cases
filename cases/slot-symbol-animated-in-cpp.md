@@ -9,7 +9,7 @@ DylanGG asked Astra 6.3 to animate a slot symbol using C++.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@DylanGG](https://x.com/DylanGG) |
-| Original post | 9.5k views · 53 likes · 1 reposts · 47 bookmarks · 8 replies (as of 2026-12-22) |
+| Original post | 9.5k views · 53 likes · 1 reposts · 47 bookmarks · 8 replies (as of 2026-12-23) |
 
 ## Output
 
