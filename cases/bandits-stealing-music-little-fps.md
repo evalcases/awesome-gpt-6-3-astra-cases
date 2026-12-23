@@ -9,7 +9,7 @@ A small first-person shooter about bandits stealing music that has to be recover
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@sytaylor](https://x.com/sytaylor) |
-| Original post | 6.8k views · 30 likes · 3 reposts · 7 bookmarks · 7 replies (as of 2026-12-22) |
+| Original post | 6.8k views · 30 likes · 3 reposts · 7 bookmarks · 7 replies (as of 2026-12-23) |
 
 ## Output
 

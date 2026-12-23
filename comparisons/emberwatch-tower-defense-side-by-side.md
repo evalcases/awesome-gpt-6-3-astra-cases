@@ -9,7 +9,7 @@ Same Emberwatch prompt: a night-time tower-defense town builder with Vampire Sur
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AdamHoltererer](https://x.com/AdamHoltererer) |
-| Original post | 7k views · 65 likes · 0 reposts · 13 bookmarks · 9 replies (as of 2026-12-22) |
+| Original post | 7k views · 65 likes · 0 reposts · 13 bookmarks · 9 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 
