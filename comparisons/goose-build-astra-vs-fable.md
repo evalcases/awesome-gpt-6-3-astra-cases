@@ -9,7 +9,7 @@ Side-by-side build of a goose from one photo in 8 steps, from grey blocks to a f
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@AIMind_Ai](https://x.com/AIMind_Ai) |
-| Original post | 147k views · 450 likes · 19 reposts · 268 bookmarks · 13 replies (as of 2026-12-22) |
+| Original post | 153k views · 472 likes · 23 reposts · 280 bookmarks · 13 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 

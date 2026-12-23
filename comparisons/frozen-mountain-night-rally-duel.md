@@ -9,7 +9,7 @@ The same night-rally frozen-mountain then frozen-lake Three.js brief is run on A
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@0chob](https://x.com/0chob) |
-| Original post | 132k views · 797 likes · 40 reposts · 557 bookmarks · 31 replies (as of 2026-12-22) |
+| Original post | 133k views · 797 likes · 40 reposts · 556 bookmarks · 31 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 

@@ -10,7 +10,7 @@ A playable San Francisco built with Astra 6.3, driving from Chinatown to the Gol
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@JayyJung](https://x.com/JayyJung) |
-| Original post | 95k views · 604 likes · 47 reposts · 331 bookmarks · 44 replies (as of 2026-12-22) |
+| Original post | 96k views · 603 likes · 46 reposts · 332 bookmarks · 44 replies (as of 2026-12-23) |
 
 ## Output
 
