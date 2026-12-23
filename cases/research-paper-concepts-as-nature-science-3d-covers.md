@@ -9,7 +9,7 @@ Astra 6.3 illustrates concepts from the author's quantum physics research papers
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@sirui_lu97](https://x.com/sirui_lu97) |
-| Original post | 104k views · 152 likes · 2 reposts · 54 bookmarks · 30 replies (as of 2026-12-22) |
+| Original post | 104k views · 152 likes · 2 reposts · 54 bookmarks · 30 replies (as of 2026-12-23) |
 
 ## Output
 

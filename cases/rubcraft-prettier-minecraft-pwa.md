@@ -9,7 +9,7 @@ A few hours with Astra produced Rubcraft, a prettier Minecraft-like world instal
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@theLazyLuigi](https://x.com/theLazyLuigi) |
-| Original post | 37k views · 487 likes · 14 reposts · 226 bookmarks · 15 replies (as of 2026-12-22) |
+| Original post | 37k views · 488 likes · 14 reposts · 224 bookmarks · 15 replies (as of 2026-12-23) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Astra remakes xQc’s own example animation perfectly for his Unreal Engine 5 ga
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@drahirt](https://x.com/drahirt) |
-| Original post | 35k views · 538 likes · 23 reposts · 113 bookmarks · 11 replies (as of 2026-12-22) |
+| Original post | 35k views · 537 likes · 23 reposts · 114 bookmarks · 11 replies (as of 2026-12-23) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Blender character and skeleton plus Three.js finger motion and string vibration;
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AIMevzulari](https://x.com/AIMevzulari) |
-| Original post | 6.2k views · 24 likes · 0 reposts · 19 bookmarks · 4 replies (as of 2026-12-22) |
+| Original post | 6.2k views · 24 likes · 0 reposts · 19 bookmarks · 4 replies (as of 2026-12-23) |
 
 ## Output
 
