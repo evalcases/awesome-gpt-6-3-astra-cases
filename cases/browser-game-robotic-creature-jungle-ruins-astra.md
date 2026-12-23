@@ -9,7 +9,7 @@ VESPER, an open-source browser game made with GPT Astra 6.3, where a robotic win
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@pradeepXkapoor](https://x.com/pradeepXkapoor) |
-| Original post | 52k views · 652 likes · 52 reposts · 528 bookmarks · 67 replies (as of 2026-12-22) |
+| Original post | 52k views · 653 likes · 52 reposts · 531 bookmarks · 67 replies (as of 2026-12-23) |
 
 ## Output
 

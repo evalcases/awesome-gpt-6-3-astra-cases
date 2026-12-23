@@ -9,7 +9,7 @@ A 3D model of the Temple of Heaven's Hall of Prayer in early-Ming style with thr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Hajimj8848](https://x.com/Hajimj8848) |
-| Original post | 5.5k views · 3 likes · 1 reposts · 2 bookmarks · 10 replies (as of 2026-12-22) |
+| Original post | 5.5k views · 3 likes · 1 reposts · 2 bookmarks · 10 replies (as of 2026-12-23) |
 
 ## Output
 
