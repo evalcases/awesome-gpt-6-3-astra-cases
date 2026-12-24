@@ -9,7 +9,7 @@ Kizil Hat, a Metal Slug-inspired run-and-gun game: GPT-6.3 Astra built the first
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@omercoskun_tech](https://x.com/omercoskun_tech) |
-| Original post | 9.8k views · 74 likes · 9 reposts · 51 bookmarks · 22 replies (as of 2026-12-24) |
+| Original post | 10k views · 76 likes · 9 reposts · 52 bookmarks · 22 replies (as of 2026-12-24) |
 
 ## Output
 

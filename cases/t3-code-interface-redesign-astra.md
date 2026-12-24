@@ -9,7 +9,7 @@ A zero-shot redesign of the T3 Code app interface, made inside T3 Code by GPT-6.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@smmd999a](https://x.com/smmd999a) |
-| Original post | 17k views · 107 likes · 2 reposts · 147 bookmarks · 14 replies (as of 2026-12-24) |
+| Original post | 18k views · 110 likes · 2 reposts · 147 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

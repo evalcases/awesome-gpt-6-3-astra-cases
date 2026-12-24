@@ -9,7 +9,7 @@ An iterative 3D anime character model built with GPT-6.3 Astra featuring an upgr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@notargs](https://x.com/notargs) |
-| Original post | 52k views · 817 likes · 58 reposts · 586 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 58k views · 887 likes · 63 reposts · 635 bookmarks · 16 replies (as of 2026-12-24) |
 
 ## Output
 

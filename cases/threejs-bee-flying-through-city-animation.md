@@ -10,7 +10,7 @@ A pure-code Three.js 3D animated short of a bee flying through a city and grass 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@PawelHuryn](https://x.com/PawelHuryn) |
-| Original post | 7.3k views · 32 likes · 0 reposts · 17 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 9k views · 41 likes · 0 reposts · 28 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Prompt
 

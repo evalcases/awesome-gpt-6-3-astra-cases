@@ -10,7 +10,7 @@ A first-person WebGL2 hospital horror game with 10 3D models, 58 textures, and 1
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | WebGL / WebGPU |
 | Author | [@TokenGremlin](https://x.com/TokenGremlin) |
-| Original post | 15k views · 220 likes · 11 reposts · 89 bookmarks · 37 replies (as of 2026-12-24) |
+| Original post | 16k views · 229 likes · 11 reposts · 95 bookmarks · 39 replies (as of 2026-12-24) |
 
 ## Output
 
