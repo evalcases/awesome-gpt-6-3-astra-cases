@@ -9,7 +9,7 @@ A video explains the Consumption Tax Cut Bill, Education Minister Seki controver
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Arin_Yumi](https://x.com/Arin_Yumi) |
-| Original post | 4.2k views · 57 likes · 4 reposts · 14 bookmarks · 3 replies (as of 2026-12-23) |
+| Original post | 4.2k views · 57 likes · 4 reposts · 14 bookmarks · 3 replies (as of 2026-12-24) |
 
 ## Output
 
