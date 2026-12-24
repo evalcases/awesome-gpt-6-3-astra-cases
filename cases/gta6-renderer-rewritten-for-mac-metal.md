@@ -9,7 +9,7 @@ A Mac desktop shows an airplane on a runway in a game window next to a terminal 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@sandy4kad](https://x.com/sandy4kad) |
-| Original post | 106k views · 743 likes · 37 reposts · 337 bookmarks · 32 replies (as of 2026-12-23) |
+| Original post | 106k views · 743 likes · 37 reposts · 336 bookmarks · 32 replies (as of 2026-12-24) |
 
 ## Output
 

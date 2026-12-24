@@ -9,7 +9,7 @@ A full multi-shot tennis rally reconstructed in 3D from a single real-match came
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 89k views · 523 likes · 63 reposts · 552 bookmarks · 31 replies (as of 2026-12-23) |
+| Original post | 89k views · 522 likes · 63 reposts · 550 bookmarks · 31 replies (as of 2026-12-24) |
 
 ## Output
 

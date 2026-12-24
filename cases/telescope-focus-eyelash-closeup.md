@@ -9,7 +9,7 @@ A thirty-second clip racks focus onto eyelashes as a figure leans into a twiligh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Inomsxbt](https://x.com/Inomsxbt) |
-| Original post | 7.7k views · 168 likes · 2 reposts · 0 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 7.7k views · 168 likes · 2 reposts · 0 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

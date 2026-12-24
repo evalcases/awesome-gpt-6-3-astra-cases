@@ -9,7 +9,7 @@ A neon racing game with a purple sports car speeding through a city at night, a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@javpixel_art](https://x.com/javpixel_art) |
-| Original post | 40k views · 356 likes · 38 reposts · 208 bookmarks · 47 replies (as of 2026-12-23) |
+| Original post | 40k views · 356 likes · 38 reposts · 208 bookmarks · 47 replies (as of 2026-12-24) |
 
 ## Output
 
