@@ -9,7 +9,7 @@ A 66-second cinematic brand film made by GPT-6.3 Astra with over 593,000 animate
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Ardsome](https://x.com/Ardsome) |
-| Original post | 4.8k views · 39 likes · 0 reposts · 37 bookmarks · 1 replies (as of 2026-12-23) |
+| Original post | 4.8k views · 39 likes · 0 reposts · 37 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 

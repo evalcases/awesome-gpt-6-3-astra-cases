@@ -9,7 +9,7 @@ A rhythm game built around the author's own song, with song select screens, albu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@super_bonochin](https://x.com/super_bonochin) |
-| Original post | 8.3k views · 114 likes · 12 reposts · 15 bookmarks · 1 replies (as of 2026-12-23) |
+| Original post | 8.3k views · 114 likes · 12 reposts · 15 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 

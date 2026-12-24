@@ -9,7 +9,7 @@ A launch video made by GPT-6.3 Astra in 23 minutes: motion graphics generated wi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@baran__robin](https://x.com/baran__robin) |
-| Original post | 9.7k views · 73 likes · 4 reposts · 80 bookmarks · 3 replies (as of 2026-12-23) |
+| Original post | 9.8k views · 74 likes · 4 reposts · 80 bookmarks · 3 replies (as of 2026-12-24) |
 
 ## Prompt
 

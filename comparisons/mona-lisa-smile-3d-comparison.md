@@ -9,7 +9,7 @@ The Mona Lisa turned into a 3D model and made to smile: the first segment, label
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xRhinoX](https://x.com/0xRhinoX) |
-| Original post | 52k views · 111 likes · 13 reposts · 57 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 52k views · 111 likes · 13 reposts · 57 bookmarks · 2 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

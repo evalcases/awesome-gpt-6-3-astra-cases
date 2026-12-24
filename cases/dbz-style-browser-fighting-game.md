@@ -9,7 +9,7 @@ A polished, playable DBZ-style fighting game that runs in the browser, made in u
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Jakeronthia_](https://x.com/Jakeronthia_) |
-| Original post | 12k views · 171 likes · 13 reposts · 61 bookmarks · 36 replies (as of 2026-12-23) |
+| Original post | 12k views · 171 likes · 13 reposts · 61 bookmarks · 36 replies (as of 2026-12-24) |
 
 ## Output
 
