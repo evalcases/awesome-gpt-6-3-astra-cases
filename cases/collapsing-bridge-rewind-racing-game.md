@@ -9,7 +9,7 @@ A racing game in one HTML file where holding rewind brings a collapsing bridge b
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@superalesha](https://x.com/superalesha) |
-| Original post | 5.5k views · 43 likes · 2 reposts · 13 bookmarks · 7 replies (as of 2026-12-23) |
+| Original post | 5.5k views · 43 likes · 2 reposts · 13 bookmarks · 7 replies (as of 2026-12-24) |
 
 ## Output
 

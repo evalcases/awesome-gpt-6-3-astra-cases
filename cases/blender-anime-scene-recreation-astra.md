@@ -9,7 +9,7 @@ A vertical anime-style animation of a white-clad character dancing and spinning 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 2.5M views · 5.8k likes · 231 reposts · 2.7k bookmarks · 99 replies (as of 2026-12-23) |
+| Original post | 2.5M views · 5.8k likes · 231 reposts · 2.7k bookmarks · 99 replies (as of 2026-12-24) |
 
 ## Output
 

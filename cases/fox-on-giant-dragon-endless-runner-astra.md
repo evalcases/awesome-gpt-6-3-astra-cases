@@ -9,7 +9,7 @@ Made with GPT-6.3 Astra in 2 hours: a tiny fox runs on the back of a giant drago
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ivanainai](https://x.com/ivanainai) |
-| Original post | 8.1k views · 121 likes · 13 reposts · 53 bookmarks · 18 replies (as of 2026-12-23) |
+| Original post | 8.1k views · 122 likes · 13 reposts · 53 bookmarks · 18 replies (as of 2026-12-24) |
 
 ## Output
 

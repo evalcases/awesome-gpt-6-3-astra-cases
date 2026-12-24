@@ -10,7 +10,7 @@ One-shot 64KiB demo written entirely in ARM assembly for an M5 Mac.
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@0x00B1](https://x.com/0x00B1) |
-| Original post | 633k views · 8.9k likes · 443 reposts · 2.9k bookmarks · 276 replies (as of 2026-12-23) |
+| Original post | 633k views · 8.9k likes · 443 reposts · 2.9k bookmarks · 276 replies (as of 2026-12-24) |
 
 ## Output
 

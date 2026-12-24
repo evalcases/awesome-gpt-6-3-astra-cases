@@ -9,7 +9,7 @@ An animated explainer of anomie, a state where shared rules and values break dow
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MPMZA_](https://x.com/MPMZA_) |
-| Original post | 31k views · 16 likes · 2 reposts · 0 bookmarks · 1 replies (as of 2026-12-23) |
+| Original post | 31k views · 16 likes · 2 reposts · 0 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -10,7 +10,7 @@ An independent developer made STRIKER 2039, a fast arcade street-soccer game in 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@KRONIKInsights](https://x.com/KRONIKInsights) |
-| Original post | 22k views · 150 likes · 26 reposts · 97 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 30k views · 234 likes · 34 reposts · 132 bookmarks · 4 replies (as of 2026-12-24) |
 
 ## Output
 

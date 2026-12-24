@@ -9,7 +9,7 @@ A browser scene runs entirely from generated code with no Blender.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@xxxxWxxxxxQ](https://x.com/xxxxWxxxxxQ) |
-| Original post | 27k views · 170 likes · 11 reposts · 179 bookmarks · 0 replies (as of 2026-12-23) |
+| Original post | 27k views · 170 likes · 11 reposts · 179 bookmarks · 0 replies (as of 2026-12-24) |
 
 ## Output
 

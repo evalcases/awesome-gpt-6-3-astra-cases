@@ -9,7 +9,7 @@ A demo video: an engine sound clip is uploaded, a 3D model highlights the outer 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Electronynet](https://x.com/Electronynet) |
-| Original post | 11k views · 76 likes · 10 reposts · 38 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 11k views · 76 likes · 10 reposts · 38 bookmarks · 2 replies (as of 2026-12-24) |
 
 ## Output
 

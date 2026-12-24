@@ -9,7 +9,7 @@ A custom visual engine for videos built with Astra 6.3 and C++, aiming for Blend
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@farzyness](https://x.com/farzyness) |
-| Original post | 21k views · 400 likes · 15 reposts · 74 bookmarks · 29 replies (as of 2026-12-23) |
+| Original post | 21k views · 400 likes · 15 reposts · 74 bookmarks · 29 replies (as of 2026-12-24) |
 
 ## Output
 

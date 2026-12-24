@@ -9,7 +9,7 @@ An armored warrior built from a cube by 45 Astra 6.3 sub-agents working at once 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@zuvexxx](https://x.com/zuvexxx) |
-| Original post | 258k views · 1k likes · 84 reposts · 607 bookmarks · 56 replies (as of 2026-12-23) |
+| Original post | 259k views · 1k likes · 84 reposts · 606 bookmarks · 56 replies (as of 2026-12-24) |
 
 ## Output
 
