@@ -9,7 +9,7 @@ A 3D recreation of a wet-weather Formula 1 race complete with spray effects, cam
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Ananth7e](https://x.com/Ananth7e) |
-| Original post | 4.2k views · 67 likes · 1 reposts · 13 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 10k views · 123 likes · 1 reposts · 32 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 
