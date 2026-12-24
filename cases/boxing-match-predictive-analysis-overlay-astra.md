@@ -9,7 +9,7 @@ A boxing match video in which green text at each pause shows tactical recommenda
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@4_Ben_Media](https://x.com/4_Ben_Media) |
-| Original post | 28k views · 359 likes · 39 reposts · 201 bookmarks · 17 replies (as of 2026-12-23) |
+| Original post | 28k views · 359 likes · 39 reposts · 201 bookmarks · 17 replies (as of 2026-12-24) |
 
 ## Output
 

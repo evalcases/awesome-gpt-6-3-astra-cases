@@ -9,7 +9,7 @@ Gameplay of a sci-fi third-person shooter: an armored character moves through da
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@iiamjeph](https://x.com/iiamjeph) |
-| Original post | 3.8k views · 87 likes · 4 reposts · 8 bookmarks · 51 replies (as of 2026-12-23) |
+| Original post | 3.8k views · 88 likes · 4 reposts · 8 bookmarks · 51 replies (as of 2026-12-24) |
 
 ## Output
 
