@@ -9,7 +9,7 @@ A trailer for GTA Guanatos, a fully playable open-world game: a character stands
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@elcerebrohabla](https://x.com/elcerebrohabla) |
-| Original post | 112k views · 2.6k likes · 234 reposts · 628 bookmarks · 115 replies (as of 2026-12-23) |
+| Original post | 181k views · 2.9k likes · 267 reposts · 692 bookmarks · 154 replies (as of 2026-12-24) |
 
 ## Output
 
