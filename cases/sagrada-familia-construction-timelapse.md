@@ -9,7 +9,7 @@ krishnerkar gave gpt 6.3 astra one prompt to recreate a historically accurate ci
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@krishnerkar](https://x.com/krishnerkar) |
-| Original post | 1.1M views · 7.4k likes · 765 reposts · 3.8k bookmarks · 291 replies (as of 2026-12-23) |
+| Original post | 1.1M views · 7.4k likes · 767 reposts · 3.8k bookmarks · 291 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Split-screen physics comparison of GPT-Ada vs GPT-6.3 Astra on the same prompt t
 | Models | [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@AIMind_Ai](https://x.com/AIMind_Ai) |
-| Original post | 5.4k views · 56 likes · 6 reposts · 22 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 5.4k views · 56 likes · 6 reposts · 22 bookmarks · 8 replies (as of 2026-12-24) |
 
 ## Prompt
 
