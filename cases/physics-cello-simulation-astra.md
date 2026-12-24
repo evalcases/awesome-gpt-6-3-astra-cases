@@ -9,7 +9,7 @@ An interactive cello simulation built from generic physics building blocks, powe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@doodlestein](https://x.com/doodlestein) |
-| Original post | 60k views · 608 likes · 59 reposts · 416 bookmarks · 76 replies (as of 2026-12-23) |
+| Original post | 60k views · 608 likes · 59 reposts · 414 bookmarks · 76 replies (as of 2026-12-24) |
 
 ## Output
 

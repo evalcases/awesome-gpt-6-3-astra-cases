@@ -9,7 +9,7 @@ Two flight-simulator scenes of a fighter jet, made from the same prompt. The fir
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mert](https://x.com/mert) |
-| Original post | 68k views · 564 likes · 14 reposts · 63 bookmarks · 93 replies (as of 2026-12-23) |
+| Original post | 68k views · 565 likes · 14 reposts · 64 bookmarks · 93 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ mindblown_ai one-shotted a formula racing game in three.js that runs in the brow
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mindblown_ai](https://x.com/mindblown_ai) |
-| Original post | 596k views · 2.4k likes · 183 reposts · 1.6k bookmarks · 74 replies (as of 2026-12-23) |
+| Original post | 596k views · 2.4k likes · 184 reposts · 1.6k bookmarks · 75 replies (as of 2026-12-24) |
 
 ## Output
 

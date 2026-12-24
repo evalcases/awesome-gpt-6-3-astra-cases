@@ -13,7 +13,7 @@ Four rooms stacked in one video, each with saws closing in from the left and one
 
 ## Side-by-side output
 
-[![Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7 — watch on EvalCases](https://files.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison/x-poster-9591e539ff53.jpg)](https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison)
+[![Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7 — watch on EvalCases](https://files.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison/poster-7e022933c359.jpg)](https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison)
 

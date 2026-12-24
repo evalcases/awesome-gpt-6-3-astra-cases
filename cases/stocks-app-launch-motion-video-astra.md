@@ -9,7 +9,7 @@ A launch video for the stocks app @itstuyo, made in a few hours with Astra 6.3, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@owisixseven](https://x.com/owisixseven) |
-| Original post | 47k views · 945 likes · 31 reposts · 1.4k bookmarks · 44 replies (as of 2026-12-23) |
+| Original post | 48k views · 956 likes · 32 reposts · 1.4k bookmarks · 44 replies (as of 2026-12-24) |
 
 ## Output
 
