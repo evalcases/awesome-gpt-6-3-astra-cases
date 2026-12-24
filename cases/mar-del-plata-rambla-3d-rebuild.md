@@ -10,7 +10,7 @@ A Blender and Astra rebuild of Mar del Plata's demolished 1920s seaside rambla f
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@nacho_gorriti_](https://x.com/nacho_gorriti_) |
-| Original post | 186k views · 4.2k likes · 572 reposts · 811 bookmarks · 155 replies (as of 2026-12-23) |
+| Original post | 186k views · 4.2k likes · 572 reposts · 812 bookmarks · 155 replies (as of 2026-12-24) |
 
 ## Output
 

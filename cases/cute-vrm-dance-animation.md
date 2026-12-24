@@ -9,7 +9,7 @@ A cute dancing VRMA file is produced for a Codex-made VRM with Blender and the S
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@hajimetwi3](https://x.com/hajimetwi3) |
-| Original post | 33k views · 63 likes · 7 reposts · 73 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 33k views · 64 likes · 7 reposts · 74 bookmarks · 2 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A polished Elsa figure with floating snowflake and ice gown was one-shotted in p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@mirochill](https://x.com/mirochill) |
-| Original post | 3.7k views · 75 likes · 3 reposts · 13 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 3.7k views · 75 likes · 3 reposts · 13 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 

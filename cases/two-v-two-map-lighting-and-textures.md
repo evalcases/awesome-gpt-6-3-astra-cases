@@ -9,7 +9,7 @@ A 2v2 map was reworked for lighting, relief, and textures to give the arena more
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Capetlevrai](https://x.com/Capetlevrai) |
-| Original post | 12k views · 51 likes · 2 reposts · 10 bookmarks · 6 replies (as of 2026-12-23) |
+| Original post | 12k views · 51 likes · 2 reposts · 10 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Output
 

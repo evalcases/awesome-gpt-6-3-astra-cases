@@ -9,7 +9,7 @@ A slice of a multiplayer strategy game revisited with GPT 6.3 Astra, showing a 3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Alex_Vainshtein](https://x.com/Alex_Vainshtein) |
-| Original post | 78k views · 1.1k likes · 77 reposts · 515 bookmarks · 88 replies (as of 2026-12-23) |
+| Original post | 79k views · 1.1k likes · 77 reposts · 518 bookmarks · 88 replies (as of 2026-12-24) |
 
 ## Output
 

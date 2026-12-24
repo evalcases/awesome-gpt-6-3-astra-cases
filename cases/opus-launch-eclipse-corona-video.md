@@ -9,7 +9,7 @@ A dark eclipse-corona launch clip GPT-6.3 Astra made as a promotional-style vide
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@just_nikhil01](https://x.com/just_nikhil01) |
-| Original post | 175k views · 3.2k likes · 76 reposts · 817 bookmarks · 107 replies (as of 2026-12-23) |
+| Original post | 175k views · 3.2k likes · 76 reposts · 814 bookmarks · 107 replies (as of 2026-12-24) |
 
 ## Prompt
 

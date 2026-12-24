@@ -9,7 +9,7 @@ Astra 6.3 mixes two electronic instrumentals and two vocal tracks into DJ-style 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 39k views · 257 likes · 12 reposts · 190 bookmarks · 14 replies (as of 2026-12-23) |
+| Original post | 39k views · 257 likes · 12 reposts · 189 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

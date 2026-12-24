@@ -10,7 +10,7 @@ An 18-hour Unreal, Blender and fal pipeline piece: a rainy cobblestone street wh
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 4.4M views · 10k likes · 623 reposts · 4.6k bookmarks · 751 replies (as of 2026-12-23) |
+| Original post | 4.4M views · 10k likes · 623 reposts · 4.6k bookmarks · 751 replies (as of 2026-12-24) |
 
 ## Output
 
