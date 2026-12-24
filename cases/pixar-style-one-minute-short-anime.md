@@ -9,7 +9,7 @@ A one-minute Pixar/Illumination-style short anime arrives from a single free-env
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gota_bara](https://x.com/gota_bara) |
-| Original post | 16k views · 179 likes · 15 reposts · 131 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 16k views · 179 likes · 15 reposts · 131 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 

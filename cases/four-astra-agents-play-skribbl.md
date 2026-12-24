@@ -9,7 +9,7 @@ Four GPT-6.3 Astra agents play Skribbl.io together with questionable guesses and
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
-| Original post | 3.2k views · 51 likes · 2 reposts · 6 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 3.2k views · 51 likes · 2 reposts · 6 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

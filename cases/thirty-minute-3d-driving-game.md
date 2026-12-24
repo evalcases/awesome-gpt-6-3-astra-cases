@@ -9,7 +9,7 @@ A from-scratch 3D driving game made in 30 minutes with no subagents on GPT-6.3 A
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Mr_Salio](https://x.com/Mr_Salio) |
-| Original post | 3k views · 64 likes · 7 reposts · 2 bookmarks · 14 replies (as of 2026-12-23) |
+| Original post | 3k views · 63 likes · 7 reposts · 2 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

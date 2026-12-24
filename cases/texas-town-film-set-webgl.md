@@ -9,7 +9,7 @@ An entire Texas town set for a short film in Blender+WebGL with 360° lenses, ti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@eliott__mogenet](https://x.com/eliott__mogenet) |
-| Original post | 6.7k views · 123 likes · 6 reposts · 134 bookmarks · 48 replies (as of 2026-12-23) |
+| Original post | 6.7k views · 124 likes · 6 reposts · 134 bookmarks · 48 replies (as of 2026-12-24) |
 
 ## Output
 
