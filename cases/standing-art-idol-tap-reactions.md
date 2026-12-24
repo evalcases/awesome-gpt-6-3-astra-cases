@@ -9,7 +9,7 @@ Idol motions and position-based tap reactions were generated from a single stand
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@zaramentic](https://x.com/zaramentic) |
-| Original post | 3.3k views · 56 likes · 2 reposts · 38 bookmarks · 1 replies (as of 2026-12-23) |
+| Original post | 3.3k views · 57 likes · 2 reposts · 38 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 
