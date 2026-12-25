@@ -9,7 +9,7 @@ Angaisb_ asked GPT-6.3 Astra to make a Minecraft-style game inside Turing Comple
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Angaisb_](https://x.com/Angaisb_) |
-| Original post | 3k views · 92 likes · 7 reposts · 15 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 3k views · 92 likes · 7 reposts · 15 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Output
 

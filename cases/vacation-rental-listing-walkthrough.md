@@ -9,7 +9,7 @@ jjking321 gave a vacation rental listing link and got a video walkthrough.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jjking321](https://x.com/jjking321) |
-| Original post | 5.7k views · 59 likes · 2 reposts · 40 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 5.9k views · 62 likes · 2 reposts · 41 bookmarks · 17 replies (as of 2026-12-25) |
 
 ## Output
 

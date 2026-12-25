@@ -9,7 +9,7 @@ A free teaching simulator made with Astra 6.3. It shows a 3D head with the skull
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@olachancemd](https://x.com/olachancemd) |
-| Original post | 24k views · 349 likes · 53 reposts · 282 bookmarks · 12 replies (as of 2026-12-24) |
+| Original post | 24k views · 348 likes · 53 reposts · 281 bookmarks · 12 replies (as of 2026-12-25) |
 
 ## Output
 

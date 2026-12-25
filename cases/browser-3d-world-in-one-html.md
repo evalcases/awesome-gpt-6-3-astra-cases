@@ -9,7 +9,7 @@ An entire 3D world was built in about 71 minutes to run in one HTML file.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@kekei3_](https://x.com/kekei3_) |
-| Original post | 45k views · 224 likes · 22 reposts · 95 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 45k views · 224 likes · 22 reposts · 95 bookmarks · 16 replies (as of 2026-12-25) |
 
 ## Output
 
