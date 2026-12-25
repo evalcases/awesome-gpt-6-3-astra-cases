@@ -9,7 +9,7 @@ A 4K cinematic of a vintage-inspired Formula 1 car shown from several angles in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@dvkexbt](https://x.com/dvkexbt) |
-| Original post | 6k views · 138 likes · 34 reposts · 24 bookmarks · 60 replies (as of 2026-12-24) |
+| Original post | 6.3k views · 138 likes · 32 reposts · 24 bookmarks · 60 replies (as of 2026-12-25) |
 
 ## Output
 
