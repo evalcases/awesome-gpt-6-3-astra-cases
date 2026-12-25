@@ -9,7 +9,7 @@ A 3D rebuild of the Schwarzspanierhaus, Beethoven's last residence: the facade a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@second_bassoon](https://x.com/second_bassoon) |
-| Original post | 7.3k views · 214 likes · 13 reposts · 134 bookmarks · 36 replies (as of 2026-12-24) |
+| Original post | 7.4k views · 214 likes · 12 reposts · 134 bookmarks · 36 replies (as of 2026-12-25) |
 
 ## Output
 

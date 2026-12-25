@@ -9,7 +9,7 @@ A screenshot of a ski simulator game on a snowy slope with a character resemblin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@djcows](https://x.com/djcows) |
-| Original post | 18k views · 88 likes · 2 reposts · 1 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 18k views · 88 likes · 2 reposts · 1 bookmarks · 5 replies (as of 2026-12-25) |
 
 ## Output
 

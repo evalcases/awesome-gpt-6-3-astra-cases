@@ -9,7 +9,7 @@ A Black Ops 6-inspired shooter named Black Vector 2.0, made with ChatGPT Astra 6
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AndreaR27141305](https://x.com/AndreaR27141305) |
-| Original post | 19k views · 4 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 19k views · 4 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 

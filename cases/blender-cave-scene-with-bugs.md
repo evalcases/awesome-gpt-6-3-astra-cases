@@ -9,7 +9,7 @@ A dark cave scene built in Blender with ChatGPT Astra 6.3 from style references 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@VFXCentral](https://x.com/VFXCentral) |
-| Original post | 11k views · 110 likes · 7 reposts · 70 bookmarks · 22 replies (as of 2026-12-24) |
+| Original post | 11k views · 110 likes · 7 reposts · 70 bookmarks · 22 replies (as of 2026-12-25) |
 
 ## Output
 
