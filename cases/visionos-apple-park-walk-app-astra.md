@@ -9,7 +9,7 @@ A visionOS app for experiencing a walk around Apple Park, built with Astra 6.3 o
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@www_val_fr](https://x.com/www_val_fr) |
-| Original post | 2.1k views · 72 likes · 3 reposts · 3 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 2.3k views · 73 likes · 3 reposts · 3 bookmarks · 0 replies (as of 2026-12-25) |
 
 ## Output
 

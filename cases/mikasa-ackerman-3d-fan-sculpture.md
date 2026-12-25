@@ -9,7 +9,7 @@ A one-meter-tall 3D fan sculpture of Mikasa Ackerman with 92M vertices and 184M 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@ZL3366_](https://x.com/ZL3366_) |
-| Original post | 54k views · 205 likes · 9 reposts · 23 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 54k views · 205 likes · 9 reposts · 23 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 

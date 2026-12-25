@@ -9,7 +9,7 @@ Three phone mockups side by side showing the same app designed by three models: 
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.3 Astra](../README.md) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@qatnology](https://x.com/qatnology) |
-| Original post | 23k views · 149 likes · 6 reposts · 102 bookmarks · 15 replies (as of 2026-12-24) |
+| Original post | 23k views · 151 likes · 6 reposts · 103 bookmarks · 15 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

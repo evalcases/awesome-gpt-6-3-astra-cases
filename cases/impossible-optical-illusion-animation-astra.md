@@ -9,7 +9,7 @@ An optical illusion animation made by GPT-6.3 Astra that disappears when the vid
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@IA_Quijote](https://x.com/IA_Quijote) |
-| Original post | 9.2k views · 46 likes · 10 reposts · 17 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 9.3k views · 46 likes · 10 reposts · 17 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 
