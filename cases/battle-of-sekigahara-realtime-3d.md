@@ -9,7 +9,7 @@ tomiyasu16 asked GPT-6.3 Astra to recreate the Battle of Sekigahara realisticall
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@tomiyasu16](https://x.com/tomiyasu16) |
-| Original post | 12k views · 143 likes · 20 reposts · 33 bookmarks · 4 replies (as of 2026-12-24) |
+| Original post | 12k views · 143 likes · 20 reposts · 33 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Output
 

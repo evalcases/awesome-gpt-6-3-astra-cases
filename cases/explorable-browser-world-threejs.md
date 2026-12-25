@@ -8,6 +8,7 @@ A 3D world that runs in the browser: industrial corridors and platforms with a l
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Tags | Three.js |
 | Author | [@dhruvalgolakiya](https://x.com/dhruvalgolakiya) |
 | Original post | 30k views · 578 likes · 37 reposts · 411 bookmarks · 44 replies (as of 2026-12-25) |
 

@@ -8,7 +8,7 @@ A purple, cloud-filled 3D scene with chrome humanoid figures and wings, shown wi
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
-| Tags | Three.js |
+| Tags | Blender, Three.js |
 | Author | [@artficialisabel](https://x.com/artficialisabel) |
 | Original post | 11k views · 160 likes · 11 reposts · 78 bookmarks · 11 replies (as of 2026-12-25) |
 

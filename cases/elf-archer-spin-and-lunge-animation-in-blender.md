@@ -8,6 +8,7 @@ An untextured gray elf archer model in Blender spins and drops into a deep lunge
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
+| Tags | Blender |
 | Author | [@defimeron](https://x.com/defimeron) |
 | Original post | 166k views · 501 likes · 35 reposts · 422 bookmarks · 51 replies (as of 2026-12-25) |
 

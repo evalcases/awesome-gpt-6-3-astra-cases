@@ -8,6 +8,7 @@ Over 60 hours, GPT-6.3 Astra wrote the code in Blender to digitally reconstruct 
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Tags | Blender |
 | Author | [@heydengai](https://x.com/heydengai) |
 | Original post | 26k views · 216 likes · 26 reposts · 99 bookmarks · 51 replies (as of 2026-12-25) |
 

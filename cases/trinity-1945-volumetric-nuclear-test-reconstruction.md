@@ -10,7 +10,7 @@ A rendered sequence of the Trinity 1945 nuclear test: a bright dome of light on 
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Shader, Three.js |
 | Author | [@azakhary](https://x.com/azakhary) |
-| Original post | 6.1k views · 36 likes · 6 reposts · 17 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 6.1k views · 37 likes · 6 reposts · 17 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 

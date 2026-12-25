@@ -8,6 +8,7 @@ A three-view capture for WorldString+ was translated into Blender with arbitrary
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
+| Tags | Blender |
 | Author | [@xyz2maureen](https://x.com/xyz2maureen) |
 | Original post | 12k views · 154 likes · 19 reposts · 111 bookmarks · 5 replies (as of 2026-12-25) |
 

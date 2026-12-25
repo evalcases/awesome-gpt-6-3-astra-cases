@@ -8,6 +8,7 @@ Kingdom Castle is modeled and rendered in Blender with zero external assets in a
 |---|---|
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Tags | Blender |
 | Author | [@notjazii](https://x.com/notjazii) |
 | Original post | 6.5k views · 118 likes · 3 reposts · 26 bookmarks · 12 replies (as of 2026-12-25) |
 
