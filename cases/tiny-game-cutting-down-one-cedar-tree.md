@@ -9,7 +9,7 @@ A small top-down game in a forest: a man cuts down a cedar tree in steps until l
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0X_Vetra](https://x.com/0X_Vetra) |
-| Original post | 7.2k views · 61 likes · 3 reposts · 6 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 7.2k views · 63 likes · 3 reposts · 6 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A portrait of Leonardo DiCaprio builds up from code: a wireframe-like outline be
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@gokayfem](https://x.com/gokayfem) |
-| Original post | 210k views · 646 likes · 27 reposts · 234 bookmarks · 33 replies (as of 2026-12-24) |
+| Original post | 210k views · 647 likes · 27 reposts · 234 bookmarks · 33 replies (as of 2026-12-25) |
 
 ## Output
 

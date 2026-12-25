@@ -9,7 +9,7 @@ A dark teal night scene in Blender: a glowing ring-shaped structure floats above
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ambertanuki](https://x.com/ambertanuki) |
-| Original post | 88k views · 2.3k likes · 96 reposts · 835 bookmarks · 49 replies (as of 2026-12-24) |
+| Original post | 89k views · 2.3k likes · 96 reposts · 835 bookmarks · 49 replies (as of 2026-12-25) |
 
 ## Output
 

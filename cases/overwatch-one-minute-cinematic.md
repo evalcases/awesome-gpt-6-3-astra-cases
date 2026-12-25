@@ -9,7 +9,7 @@ A roughly one-minute Overwatch-style cinematic Astra 6.3 scripted and animated i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chazm_ball](https://x.com/chazm_ball) |
-| Original post | 346k views · 188 likes · 5 reposts · 105 bookmarks · 181 replies (as of 2026-12-24) |
+| Original post | 347k views · 188 likes · 5 reposts · 105 bookmarks · 181 replies (as of 2026-12-25) |
 
 ## Output
 

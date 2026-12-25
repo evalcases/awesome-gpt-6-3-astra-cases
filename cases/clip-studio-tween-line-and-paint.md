@@ -9,7 +9,7 @@ Harder animation tests where the model tweens, lines and paints inside Clip Stud
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 127k views · 1.2k likes · 143 reposts · 1.3k bookmarks · 21 replies (as of 2026-12-24) |
+| Original post | 128k views · 1.2k likes · 143 reposts · 1.3k bookmarks · 21 replies (as of 2026-12-25) |
 
 ## Output
 

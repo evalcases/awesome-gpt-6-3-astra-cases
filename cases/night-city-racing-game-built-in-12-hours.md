@@ -9,7 +9,7 @@ Gameplay of a racing game: a sports car drives along a multi-lane highway throug
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@dhaiwat](https://x.com/dhaiwat) |
-| Original post | 827k views · 4.4k likes · 190 reposts · 1.3k bookmarks · 330 replies (as of 2026-12-24) |
+| Original post | 827k views · 4.4k likes · 191 reposts · 1.3k bookmarks · 330 replies (as of 2026-12-25) |
 
 ## Output
 

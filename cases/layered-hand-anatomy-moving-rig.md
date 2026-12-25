@@ -9,7 +9,7 @@ A synchronized hand rig with skin, skeleton, muscles and tendons following a ref
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 30k views · 384 likes · 40 reposts · 401 bookmarks · 29 replies (as of 2026-12-24) |
+| Original post | 30k views · 383 likes · 38 reposts · 400 bookmarks · 29 replies (as of 2026-12-25) |
 
 ## Output
 

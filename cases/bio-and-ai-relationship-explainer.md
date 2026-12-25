@@ -9,7 +9,7 @@ A coded explainer video GPT-6.3 Astra generated about the development and relati
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CharlieZhongQi](https://x.com/CharlieZhongQi) |
-| Original post | 147k views · 373 likes · 13 reposts · 44 bookmarks · 34 replies (as of 2026-12-24) |
+| Original post | 147k views · 373 likes · 13 reposts · 44 bookmarks · 34 replies (as of 2026-12-25) |
 
 ## Output
 

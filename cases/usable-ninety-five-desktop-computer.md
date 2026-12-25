@@ -9,7 +9,7 @@ A 3D 1995-era desktop you can actually operate inside the scene, beyond a static
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 32k views · 560 likes · 52 reposts · 202 bookmarks · 31 replies (as of 2026-12-24) |
+| Original post | 32k views · 560 likes · 52 reposts · 201 bookmarks · 31 replies (as of 2026-12-25) |
 
 ## Output
 

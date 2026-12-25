@@ -10,7 +10,7 @@ GPT-6.3 Astra makes an entire short film in Blender, moving from a bright garden
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 20k views · 304 likes · 8 reposts · 83 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 20k views · 305 likes · 8 reposts · 84 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A motion-video montage the author highlights for its taste and pacing from a lan
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@i](https://x.com/i) |
-| Original post | 39k views · 565 likes · 13 reposts · 250 bookmarks · 33 replies (as of 2026-12-24) |
+| Original post | 39k views · 565 likes · 13 reposts · 250 bookmarks · 33 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A playable supermarket simulator that rebuilds a Safeway so shoppers practice pr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@venturetwins](https://x.com/venturetwins) |
-| Original post | 86k views · 850 likes · 46 reposts · 346 bookmarks · 109 replies (as of 2026-12-24) |
+| Original post | 86k views · 850 likes · 46 reposts · 346 bookmarks · 109 replies (as of 2026-12-25) |
 
 ## Output
 

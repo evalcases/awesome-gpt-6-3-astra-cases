@@ -9,7 +9,7 @@ A fully coded film gathers the most beautiful space visuals it can find in under
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@blueemi99](https://x.com/blueemi99) |
-| Original post | 5.7k views · 154 likes · 13 reposts · 43 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 5.7k views · 154 likes · 13 reposts · 43 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Output
 

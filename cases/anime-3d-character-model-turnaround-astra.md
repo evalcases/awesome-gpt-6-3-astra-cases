@@ -9,7 +9,7 @@ A turnaround of a 3D model of an anime girl with a black bob haircut, shown next
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@capitolinogames](https://x.com/capitolinogames) |
-| Original post | 40k views · 450 likes · 26 reposts · 362 bookmarks · 24 replies (as of 2026-12-24) |
+| Original post | 40k views · 450 likes · 26 reposts · 361 bookmarks · 24 replies (as of 2026-12-25) |
 
 ## Output
 

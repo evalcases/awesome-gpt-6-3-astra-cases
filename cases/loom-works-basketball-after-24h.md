@@ -9,7 +9,7 @@ Uncut full-court basketball gameplay from a game Astra built during a 24-hour pe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Burgess_33](https://x.com/Burgess_33) |
-| Original post | 76k views · 158 likes · 7 reposts · 51 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 76k views · 158 likes · 7 reposts · 51 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 

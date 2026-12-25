@@ -9,7 +9,7 @@ A live open-world city set in the year 10,000鈥攄istricts, maglev, flying cars鈥
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 20k views 路 368 likes 路 31 reposts 路 199 bookmarks 路 44 replies (as of 2026-12-24) |
+| Original post | 20k views 路 368 likes 路 31 reposts 路 199 bookmarks 路 44 replies (as of 2026-12-25) |
 
 ## Output
 
