@@ -9,7 +9,7 @@ justalexoki asked gpt 6.3 astra to summarize the xQc AI story, and it found clip
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@justalexoki](https://x.com/justalexoki) |
-| Original post | 331k views · 7k likes · 362 reposts · 2.3k bookmarks · 112 replies (as of 2026-12-24) |
+| Original post | 332k views · 7k likes · 363 reposts · 2.3k bookmarks · 111 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ earthtojake made a 2.5D painterly Spider-Man style city swing with GPT-6.3 Astra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@earthtojake](https://x.com/earthtojake) |
-| Original post | 4.4M views · 5.7k likes · 317 reposts · 3k bookmarks · 411 replies (as of 2026-12-24) |
+| Original post | 4.4M views · 5.7k likes · 318 reposts · 3k bookmarks · 411 replies (as of 2026-12-25) |
 
 ## Output
 
