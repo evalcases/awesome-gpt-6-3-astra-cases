@@ -9,7 +9,7 @@ A Total War-style game prototype was made in a few hours with Unreal Engine.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@DannyLimanseta](https://x.com/DannyLimanseta) |
-| Original post | 19k views · 311 likes · 18 reposts · 111 bookmarks · 27 replies (as of 2026-12-24) |
+| Original post | 19k views · 312 likes · 18 reposts · 112 bookmarks · 27 replies (as of 2026-12-25) |
 
 ## Output
 
