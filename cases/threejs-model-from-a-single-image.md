@@ -10,7 +10,7 @@ alexgilev built a three.js model from an image.
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@alexgilev](https://x.com/alexgilev) |
-| Original post | 19k views · 454 likes · 13 reposts · 448 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 19k views · 454 likes · 13 reposts · 447 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Output
 
