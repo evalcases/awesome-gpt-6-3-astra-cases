@@ -9,7 +9,7 @@ A browser game recreating Moscow's Syromyatnichesky tunnel as it looked in 2020,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@derivanov](https://x.com/derivanov) |
-| Original post | 25k views · 295 likes · 23 reposts · 168 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 27k views · 306 likes · 24 reposts · 180 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 
