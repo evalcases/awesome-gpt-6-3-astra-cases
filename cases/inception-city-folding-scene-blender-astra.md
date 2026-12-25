@@ -9,7 +9,7 @@ A recreation of a street scene from Inception, with a man walking down a city st
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@BenjJonas](https://x.com/BenjJonas) |
-| Original post | 4.8k views · 52 likes · 7 reposts · 2 bookmarks · 4 replies (as of 2026-12-24) |
+| Original post | 4.8k views · 52 likes · 7 reposts · 2 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Output
 

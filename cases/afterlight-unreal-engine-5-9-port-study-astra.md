@@ -9,7 +9,7 @@ A side-by-side rendering study of Afterlight after GPT-6.3 Astra ported it to Un
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 28k views · 449 likes · 16 reposts · 216 bookmarks · 35 replies (as of 2026-12-24) |
+| Original post | 28k views · 449 likes · 16 reposts · 216 bookmarks · 35 replies (as of 2026-12-25) |
 
 ## Output
 
