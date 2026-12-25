@@ -9,7 +9,7 @@ A Spider-Man swing game in New York streets painted in Into the Spider-Verse 2.5
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@David_eficaz](https://x.com/David_eficaz) |
-| Original post | 5.9k views · 29 likes · 18 reposts · 10 bookmarks · 17 replies (as of 2026-12-24) |
+| Original post | 5.9k views · 30 likes · 18 reposts · 10 bookmarks · 17 replies (as of 2026-12-25) |
 
 ## Output
 

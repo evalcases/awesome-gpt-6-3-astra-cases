@@ -9,7 +9,7 @@ Wet narrow alley of wooden houses reflecting streetlights under a purple-orange 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@i](https://x.com/i) |
-| Original post | 38k views · 538 likes · 38 reposts · 289 bookmarks · 9 replies (as of 2026-12-24) |
+| Original post | 38k views · 538 likes · 38 reposts · 289 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A game menu still: red-and-gold Iron Man beside START MISSION / FREE FLIGHT opti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 31k views · 341 likes · 28 reposts · 169 bookmarks · 29 replies (as of 2026-12-24) |
+| Original post | 31k views · 341 likes · 28 reposts · 169 bookmarks · 29 replies (as of 2026-12-25) |
 
 ## Output
 

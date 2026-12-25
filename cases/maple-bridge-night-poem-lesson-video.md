@@ -9,7 +9,7 @@ A three-and-a-half-minute courseware video for the primary-school poem 'Maple Br
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@laoxiongAI](https://x.com/laoxiongAI) |
-| Original post | 106k views · 486 likes · 55 reposts · 411 bookmarks · 112 replies (as of 2026-12-24) |
+| Original post | 107k views · 486 likes · 55 reposts · 410 bookmarks · 112 replies (as of 2026-12-25) |
 
 ## Prompt
 

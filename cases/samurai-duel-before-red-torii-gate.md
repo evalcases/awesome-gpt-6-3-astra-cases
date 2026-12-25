@@ -9,7 +9,7 @@ Two katana fighters face off on a wooden deck before a red torii and shrine stai
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 16k views · 50 likes · 4 reposts · 31 bookmarks · 11 replies (as of 2026-12-24) |
+| Original post | 16k views · 50 likes · 4 reposts · 31 bookmarks · 11 replies (as of 2026-12-25) |
 
 ## Output
 

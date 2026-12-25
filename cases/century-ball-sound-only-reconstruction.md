@@ -9,7 +9,7 @@ From audio alone, a one-shot reconstruction of the 2015 Ma Long vs Fang Bo centu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@YijiaHE1019](https://x.com/YijiaHE1019) |
-| Original post | 54k views · 150 likes · 12 reposts · 87 bookmarks · 10 replies (as of 2026-12-24) |
+| Original post | 54k views · 150 likes · 12 reposts · 87 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Output
 

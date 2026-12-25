@@ -9,7 +9,7 @@ Massive desert siege: red-banner archers and siege towers assault a white-walled
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i](https://x.com/i) |
-| Original post | 11k views · 158 likes · 10 reposts · 126 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 11k views · 158 likes · 10 reposts · 125 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 

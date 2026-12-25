@@ -9,7 +9,7 @@ GPT-6.3 Astra and Claude Opus 5.6 recreated first-person POV angles for John, Pa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gpoli](https://x.com/gpoli) |
-| Original post | 36k views · 665 likes · 70 reposts · 217 bookmarks · 19 replies (as of 2026-12-24) |
+| Original post | 36k views · 678 likes · 70 reposts · 219 bookmarks · 18 replies (as of 2026-12-25) |
 
 ## Output
 

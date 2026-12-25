@@ -9,7 +9,7 @@ A 20-layer AMD accelerator PCB designed in 8 minutes, shown in a walkthrough of 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@defileo](https://x.com/defileo) |
-| Original post | 19k views · 204 likes · 30 reposts · 203 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 19k views · 204 likes · 29 reposts · 204 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Output
 
