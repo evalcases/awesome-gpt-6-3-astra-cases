@@ -9,7 +9,7 @@ A video about simulation theory and how it relates to the Singularity, made with
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@EdKrassen](https://x.com/EdKrassen) |
-| Original post | 30k views · 172 likes · 29 reposts · 69 bookmarks · 45 replies (as of 2026-12-24) |
+| Original post | 31k views · 172 likes · 29 reposts · 68 bookmarks · 45 replies (as of 2026-12-25) |
 
 ## Output
 

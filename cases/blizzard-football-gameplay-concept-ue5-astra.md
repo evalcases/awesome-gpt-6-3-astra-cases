@@ -10,7 +10,7 @@ An Unreal Engine 5 gameplay concept credited to GPT-6.3 Astra and OpenAI Skydive
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@jl19831113](https://x.com/jl19831113) |
-| Original post | 759k views · 98 likes · 6 reposts · 74 bookmarks · 90 replies (as of 2026-12-24) |
+| Original post | 760k views · 99 likes · 6 reposts · 76 bookmarks · 90 replies (as of 2026-12-25) |
 
 ## Output
 
