@@ -9,7 +9,7 @@ A GTA-style swamp recreation with airboats and alligators, built with GPT-6.3 As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@N1njaCodex](https://x.com/N1njaCodex) |
-| Original post | 3.9M views · 1.4k likes · 47 reposts · 548 bookmarks · 1.4k replies (as of 2026-12-24) |
+| Original post | 3.9M views · 1.4k likes · 47 reposts · 547 bookmarks · 1.4k replies (as of 2026-12-25) |
 
 ## Output
 
