@@ -9,7 +9,7 @@ A music video edited from the author's Counter-Strike clips, made by giving the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ChambelLourenco](https://x.com/ChambelLourenco) |
-| Original post | 18k views · 102 likes · 2 reposts · 27 bookmarks · 11 replies (as of 2026-12-24) |
+| Original post | 29k views · 157 likes · 3 reposts · 53 bookmarks · 13 replies (as of 2026-12-25) |
 
 ## Output
 
