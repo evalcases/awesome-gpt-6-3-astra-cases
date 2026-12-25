@@ -10,7 +10,7 @@ A photo-realistic race car 3D model made in Blender by Astra 6.3 in persistent m
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@Christiano92](https://x.com/Christiano92) |
-| Original post | 3.6k views · 45 likes · 2 reposts · 29 bookmarks · 11 replies (as of 2026-12-25) |
+| Original post | 3.7k views · 45 likes · 2 reposts · 30 bookmarks · 11 replies (as of 2026-12-25) |
 
 ## Output
 

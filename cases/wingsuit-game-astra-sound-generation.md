@@ -9,7 +9,7 @@ A wingsuit flying game made with GPT-6.3 Astra using the new sound generation ca
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@jankrom123](https://x.com/jankrom123) |
-| Original post | 111k views · 1.5k likes · 74 reposts · 482 bookmarks · 55 replies (as of 2026-12-25) |
+| Original post | 136k views · 1.6k likes · 81 reposts · 521 bookmarks · 63 replies (as of 2026-12-25) |
 
 ## Output
 

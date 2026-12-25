@@ -9,7 +9,7 @@ A first-person tennis view puts the player in Carlos Alcaraz's place against Jan
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ZIKO_TALKS](https://x.com/ZIKO_TALKS) |
-| Original post | 32k views · 186 likes · 9 reposts · 76 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 34k views · 197 likes · 9 reposts · 81 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Output
 

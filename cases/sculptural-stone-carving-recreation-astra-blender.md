@@ -10,7 +10,7 @@ A sculptural recreation and stone carving made in Blender with GPT-6.3 Astra.
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@julianleiss](https://x.com/julianleiss) |
-| Original post | 9.8k views · 223 likes · 13 reposts · 137 bookmarks · 11 replies (as of 2026-12-25) |
+| Original post | 11k views · 228 likes · 13 reposts · 143 bookmarks · 11 replies (as of 2026-12-25) |
 
 ## Output
 

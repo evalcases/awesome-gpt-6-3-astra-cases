@@ -9,7 +9,7 @@ A street-level visualization of what Lombard Street in San Francisco would look 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@strimblez](https://x.com/strimblez) |
-| Original post | 20k views · 241 likes · 6 reposts · 59 bookmarks · 14 replies (as of 2026-12-25) |
+| Original post | 21k views · 243 likes · 6 reposts · 61 bookmarks · 14 replies (as of 2026-12-25) |
 
 ## Output
 
