@@ -9,7 +9,7 @@ GPT-6.3 Astra and Claude Opus 5.6 collaborated to design a mass-production human
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@grantg07](https://x.com/grantg07) |
-| Original post | 209k views · 2k likes · 177 reposts · 1.3k bookmarks · 114 replies (as of 2026-12-26) |
+| Original post | 221k views · 2k likes · 178 reposts · 1.4k bookmarks · 115 replies (as of 2026-12-26) |
 
 ## Output
 
