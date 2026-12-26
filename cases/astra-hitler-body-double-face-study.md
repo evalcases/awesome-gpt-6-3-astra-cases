@@ -9,7 +9,7 @@ A visual face-mesh study comparing 1941 and 1944 footage, presented as Astra 6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MerciType](https://x.com/MerciType) |
-| Original post | 92k views · 641 likes · 93 reposts · 320 bookmarks · 50 replies (as of 2026-12-25) |
+| Original post | 99k views · 705 likes · 99 reposts · 340 bookmarks · 50 replies (as of 2026-12-26) |
 
 ## Output
 

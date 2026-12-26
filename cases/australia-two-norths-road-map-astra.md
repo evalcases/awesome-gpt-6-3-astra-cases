@@ -9,7 +9,7 @@ Two map graphics showing how Australian roads still follow older survey lines al
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@DrewPavlou](https://x.com/DrewPavlou) |
-| Original post | 45k views · 389 likes · 14 reposts · 141 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 49k views · 423 likes · 14 reposts · 146 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Prompt
 

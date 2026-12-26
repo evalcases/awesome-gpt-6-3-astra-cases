@@ -9,7 +9,7 @@ A 3D stadium tour of Santiago Bernabéu that can be walked with the keyboard, re
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@naldzyul](https://x.com/naldzyul) |
-| Original post | 51k views · 301 likes · 25 reposts · 161 bookmarks · 12 replies (as of 2026-12-25) |
+| Original post | 53k views · 306 likes · 24 reposts · 165 bookmarks · 12 replies (as of 2026-12-26) |
 
 ## Output
 

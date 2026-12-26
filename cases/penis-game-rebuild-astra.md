@@ -9,7 +9,7 @@ A playable multiplayer rebuild of the high-school penis game, set in places such
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xDith](https://x.com/0xDith) |
-| Original post | 47k views · 509 likes · 29 reposts · 189 bookmarks · 29 replies (as of 2026-12-25) |
+| Original post | 50k views · 559 likes · 33 reposts · 211 bookmarks · 30 replies (as of 2026-12-26) |
 
 ## Output
 

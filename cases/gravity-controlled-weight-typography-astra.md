@@ -9,7 +9,7 @@ A tool made with Astra 6.3 that turns the weight of objects on a kitchen scale i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@AmirMushich](https://x.com/AmirMushich) |
-| Original post | 19k views · 370 likes · 15 reposts · 154 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 20k views · 372 likes · 16 reposts · 156 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Output
 

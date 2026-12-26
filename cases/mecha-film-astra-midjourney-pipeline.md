@@ -9,7 +9,7 @@ A 48-second mecha film made through a pipeline where GPT-6.3 Astra wrote prompts
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [image-other](https://www.evalcases.com/categories/image-other) |
 | Author | [@cfenghub](https://x.com/cfenghub) |
-| Original post | 64k views · 1k likes · 101 reposts · 900 bookmarks · 52 replies (as of 2026-12-25) |
+| Original post | 99k views · 1.4k likes · 147 reposts · 1.2k bookmarks · 79 replies (as of 2026-12-26) |
 
 ## Output
 
