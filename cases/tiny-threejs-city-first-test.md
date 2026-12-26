@@ -10,7 +10,7 @@ zavrenn built a tiny city using pure three.js on a first Astra test.
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@zavrenn](https://x.com/zavrenn) |
-| Original post | 3.9k views · 55 likes · 5 reposts · 41 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 3.9k views · 55 likes · 5 reposts · 41 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 
