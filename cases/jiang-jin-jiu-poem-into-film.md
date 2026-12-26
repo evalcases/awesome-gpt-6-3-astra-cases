@@ -9,7 +9,7 @@ Li Bai's Bring-in-the-Wine was shot as a film, including a Yellow River falling 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@n1stal](https://x.com/n1stal) |
-| Original post | 300k views · 3.3k likes · 106 reposts · 2.8k bookmarks · 125 replies (as of 2026-12-25) |
+| Original post | 301k views · 3.3k likes · 106 reposts · 2.8k bookmarks · 125 replies (as of 2026-12-26) |
 
 ## Output
 
