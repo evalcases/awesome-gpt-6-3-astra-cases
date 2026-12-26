@@ -10,7 +10,7 @@ A dark gothic city scene with a towering cathedral, made with Blender and Unreal
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@hectorVFX](https://x.com/hectorVFX) |
-| Original post | 7.7k views · 165 likes · 4 reposts · 46 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 7.8k views · 165 likes · 4 reposts · 46 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Output
 

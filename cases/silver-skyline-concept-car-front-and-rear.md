@@ -9,7 +9,7 @@ A silver Skyline concept sedan shown from the front three-quarter and rear three
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@popipappapar](https://x.com/popipappapar) |
-| Original post | 11k views · 14 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 11k views · 14 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-26) |
 
 ## Output
 

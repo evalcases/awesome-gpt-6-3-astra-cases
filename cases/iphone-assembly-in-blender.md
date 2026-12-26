@@ -10,7 +10,7 @@ A whole iPhone assembly built in Blender by GPT-6.3 Astra, shown as a robotics s
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Blender |
 | Author | [@rahim_mirani](https://x.com/rahim_mirani) |
-| Original post | 9.9k views · 118 likes · 8 reposts · 60 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 9.9k views · 117 likes · 8 reposts · 59 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

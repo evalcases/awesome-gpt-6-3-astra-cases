@@ -9,7 +9,7 @@ The Snake game from the Nokia 1100 recreated together with the phone itself, pla
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@eudtoxic](https://x.com/eudtoxic) |
-| Original post | 5.4k views · 49 likes · 5 reposts · 10 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 5.5k views · 49 likes · 5 reposts · 10 bookmarks · 7 replies (as of 2026-12-26) |
 
 ## Output
 

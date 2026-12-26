@@ -9,7 +9,7 @@ A short film edited by GPT 6.3 Astra, which also delivered a project file so the
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nanyuan0412](https://x.com/nanyuan0412) |
-| Original post | 20k views · 152 likes · 10 reposts · 105 bookmarks · 16 replies (as of 2026-12-25) |
+| Original post | 20k views · 152 likes · 10 reposts · 105 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An interactive 3D retelling of The Little Prince in Persian and English, where y
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@amirhossein693](https://x.com/amirhossein693) |
-| Original post | 7.4k views · 104 likes · 9 reposts · 78 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 7.4k views · 104 likes · 9 reposts · 78 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

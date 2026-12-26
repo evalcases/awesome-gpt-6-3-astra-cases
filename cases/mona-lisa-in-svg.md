@@ -9,7 +9,7 @@ The Mona Lisa recreated as an SVG with GPT-6.3 Astra high, posted as a reply-sty
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@diegocabezas01](https://x.com/diegocabezas01) |
-| Original post | 7.3k views · 162 likes · 5 reposts · 21 bookmarks · 19 replies (as of 2026-12-25) |
+| Original post | 7.3k views · 162 likes · 5 reposts · 21 bookmarks · 19 replies (as of 2026-12-26) |
 
 ## Output
 

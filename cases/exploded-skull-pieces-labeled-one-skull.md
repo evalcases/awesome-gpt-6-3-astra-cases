@@ -9,7 +9,7 @@ Colored skull fragments float apart on a dark grid, between the words One and sk
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@RobinRigaudeau](https://x.com/RobinRigaudeau) |
-| Original post | 19k views · 325 likes · 48 reposts · 349 bookmarks · 6 replies (as of 2026-12-25) |
+| Original post | 19k views · 324 likes · 48 reposts · 347 bookmarks · 6 replies (as of 2026-12-26) |
 
 ## Output
 

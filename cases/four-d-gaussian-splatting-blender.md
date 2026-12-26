@@ -10,7 +10,7 @@ A 4D Gaussian Splatting capture from GoPro cameras, processed by GPT 6.3 Astra i
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@Arata_Fukoe](https://x.com/Arata_Fukoe) |
-| Original post | 7.4k views · 139 likes · 14 reposts · 101 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 7.4k views · 139 likes · 14 reposts · 101 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 

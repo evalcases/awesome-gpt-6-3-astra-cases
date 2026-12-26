@@ -10,7 +10,7 @@ San Juan reimagined in 2057, built entirely in Blender with GPT-6.3 Astra in Per
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@francobit](https://x.com/francobit) |
-| Original post | 11k views · 252 likes · 18 reposts · 19 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 11k views · 251 likes · 18 reposts · 19 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 
