@@ -10,7 +10,7 @@ A stylized owl character in T-pose with a red-gold scarf, shown with its UV atla
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@i](https://x.com/i) |
-| Original post | 21k views · 271 likes · 22 reposts · 144 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 21k views · 271 likes · 22 reposts · 144 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 
