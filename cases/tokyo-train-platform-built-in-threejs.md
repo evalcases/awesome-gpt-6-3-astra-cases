@@ -10,7 +10,7 @@ A Tokyo train platform in golden-hour light: vending machines, benches, departur
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@rewind02](https://x.com/rewind02) |
-| Original post | 15k views · 276 likes · 24 reposts · 223 bookmarks · 13 replies (as of 2026-12-25) |
+| Original post | 15k views · 276 likes · 24 reposts · 223 bookmarks · 13 replies (as of 2026-12-26) |
 
 ## Output
 

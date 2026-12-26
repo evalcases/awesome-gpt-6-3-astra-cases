@@ -10,7 +10,7 @@ A game code-named SKY built with GPT 6.3 Astra and Tripo MCP in Three.js, to be 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Tee9ee](https://x.com/Tee9ee) |
-| Original post | 9.1k views · 235 likes · 8 reposts · 30 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 9.1k views · 235 likes · 8 reposts · 30 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 

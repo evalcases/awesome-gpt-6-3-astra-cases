@@ -10,7 +10,7 @@ A GTA-style Three.js game from one prompt plus a follow-up uses 35 scratch Blend
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@shub0414](https://x.com/shub0414) |
-| Original post | 3.4k views · 94 likes · 4 reposts · 11 bookmarks · 52 replies (as of 2026-12-25) |
+| Original post | 3.4k views · 93 likes · 4 reposts · 11 bookmarks · 52 replies (as of 2026-12-26) |
 
 ## Output
 

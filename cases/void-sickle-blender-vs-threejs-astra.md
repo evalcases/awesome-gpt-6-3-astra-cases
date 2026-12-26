@@ -10,7 +10,7 @@ A twin-crescent void sickle with a glowing crystal blade, hooked steel head and 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Three.js |
 | Author | [@shmopixbzn](https://x.com/shmopixbzn) |
-| Original post | 102k views · 659 likes · 27 reposts · 736 bookmarks · 57 replies (as of 2026-12-25) |
+| Original post | 102k views · 663 likes · 27 reposts · 739 bookmarks · 57 replies (as of 2026-12-26) |
 
 ## Prompt
 

@@ -10,7 +10,7 @@ A side-by-side guessing game with two gun models of about 60k triangles each in 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 18k views · 114 likes · 7 reposts · 87 bookmarks · 36 replies (as of 2026-12-25) |
+| Original post | 18k views · 113 likes · 7 reposts · 86 bookmarks · 36 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A side-scrolling platformer where a small robot explorer walks and jumps across 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@agrande](https://x.com/agrande) |
-| Original post | 42k views · 904 likes · 58 reposts · 777 bookmarks · 70 replies (as of 2026-12-25) |
+| Original post | 42k views · 905 likes · 58 reposts · 778 bookmarks · 70 replies (as of 2026-12-26) |
 
 ## Output
 

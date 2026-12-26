@@ -10,7 +10,7 @@ Three 3D worlds, including a cherry-blossom valley, a seaside village and a blue
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@Bhavani_00007](https://x.com/Bhavani_00007) |
-| Original post | 16k views · 347 likes · 39 reposts · 184 bookmarks · 45 replies (as of 2026-12-25) |
+| Original post | 16k views · 348 likes · 40 reposts · 184 bookmarks · 45 replies (as of 2026-12-26) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A video titled BARBARIAN REMATCH: the 1987 Commodore 64 game screen, two players
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ardakutsal](https://x.com/ardakutsal) |
-| Original post | 11k views · 307 likes · 7 reposts · 15 bookmarks · 62 replies (as of 2026-12-25) |
+| Original post | 11k views · 307 likes · 7 reposts · 15 bookmarks · 62 replies (as of 2026-12-26) |
 
 ## Output
 

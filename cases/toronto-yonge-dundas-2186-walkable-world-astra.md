@@ -9,7 +9,7 @@ GPT-6.3 Astra built a walkable 3D world of Yonge and Dundas in Toronto in the ye
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@djirdehh](https://x.com/djirdehh) |
-| Original post | 8.2k views · 89 likes · 13 reposts · 51 bookmarks · 17 replies (as of 2026-12-25) |
+| Original post | 8.2k views · 89 likes · 13 reposts · 51 bookmarks · 17 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A third-person combat game built by Astra 6.3 from one prompt: a warrior in a ho
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Kuzoxbt](https://x.com/Kuzoxbt) |
-| Original post | 139k views · 270 likes · 23 reposts · 170 bookmarks · 113 replies (as of 2026-12-25) |
+| Original post | 139k views · 269 likes · 23 reposts · 168 bookmarks · 112 replies (as of 2026-12-26) |
 
 ## Output
 

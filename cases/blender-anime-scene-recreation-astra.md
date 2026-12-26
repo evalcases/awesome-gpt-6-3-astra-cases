@@ -10,7 +10,7 @@ A vertical anime-style animation of a white-clad character dancing and spinning 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 2.5M views · 5.8k likes · 231 reposts · 2.7k bookmarks · 99 replies (as of 2026-12-25) |
+| Original post | 2.5M views · 5.8k likes · 232 reposts · 2.7k bookmarks · 99 replies (as of 2026-12-26) |
 
 ## Output
 
