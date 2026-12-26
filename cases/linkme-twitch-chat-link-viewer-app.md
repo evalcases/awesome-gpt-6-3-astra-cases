@@ -9,7 +9,7 @@ A desktop app for streamers that automatically captures and displays viewer-post
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@StableRonaldoHQ](https://x.com/StableRonaldoHQ) |
-| Original post | 279k views · 2.2k likes · 28 reposts · 445 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 280k views · 2.2k likes · 28 reposts · 442 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Output
 
