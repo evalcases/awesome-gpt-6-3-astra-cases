@@ -9,7 +9,7 @@ Nachhall, a first-person game set in Berlin in July where it begins to snow, bui
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@matiflops](https://x.com/matiflops) |
-| Original post | 37k views · 62 likes · 2 reposts · 12 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 47k views · 81 likes · 2 reposts · 13 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 
