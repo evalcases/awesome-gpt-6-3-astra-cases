@@ -9,7 +9,7 @@ GPT-6.3 Astra turned a 30-second room video into a 3D office that can be walked 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xGoldTooth](https://x.com/0xGoldTooth) |
-| Original post | 2.4k views · 73 likes · 2 reposts · 39 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 2.4k views · 73 likes · 2 reposts · 40 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

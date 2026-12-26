@@ -9,7 +9,7 @@ Four rooms stacked in one video, each with saws closing in from the left and one
 | Models | [GPT-6.3 Astra](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kaijucode](https://x.com/kaijucode) |
-| Original post | 8.2k views · 18 likes · 1 reposts · 10 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 8.2k views · 18 likes · 1 reposts · 10 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ The textbook painting Along the River During the Qingming Festival turned into a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@linyiLYi](https://x.com/linyiLYi) |
-| Original post | 6.1k views · 43 likes · 0 reposts · 13 bookmarks · 11 replies (as of 2026-12-25) |
+| Original post | 6.2k views · 43 likes · 0 reposts · 13 bookmarks · 11 replies (as of 2026-12-26) |
 
 ## Output
 

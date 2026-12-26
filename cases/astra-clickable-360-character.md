@@ -9,7 +9,7 @@ An interactive 3D character built with GPT-6.3 Astra that reacts with physics wh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0x_Taylor](https://x.com/0x_Taylor) |
-| Original post | 177k views · 2.2k likes · 73 reposts · 1.8k bookmarks · 18 replies (as of 2026-12-25) |
+| Original post | 239k views · 3.4k likes · 107 reposts · 2.5k bookmarks · 20 replies (as of 2026-12-26) |
 
 ## Output
 
