@@ -10,7 +10,7 @@ Progress on a Pokemon Black remake running in Unity at 60fps, made with GPT 6.3 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@JasonTurco](https://x.com/JasonTurco) |
-| Original post | 522k views · 2.3k likes · 165 reposts · 671 bookmarks · 135 replies (as of 2026-12-25) |
+| Original post | 532k views · 2.4k likes · 171 reposts · 692 bookmarks · 135 replies (as of 2026-12-26) |
 
 ## Output
 
