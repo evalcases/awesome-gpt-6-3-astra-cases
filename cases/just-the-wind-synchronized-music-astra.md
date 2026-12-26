@@ -9,7 +9,7 @@
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@aimikoda](https://x.com/aimikoda) |
-| Original post | 5k views · 75 likes · 3 reposts · 25 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 5.1k views · 75 likes · 3 reposts · 25 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A promo video for Xi'an with golden-hour temple bells, the Giant Wild Goose Pago
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@awefar_ai](https://x.com/awefar_ai) |
-| Original post | 5.8k views · 34 likes · 1 reposts · 27 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 5.8k views · 34 likes · 1 reposts · 25 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A visual tactical analysis of boxer Liam Paro made with Astra 6.3. The author fe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@4_Ben_Media](https://x.com/4_Ben_Media) |
-| Original post | 9.7k views · 144 likes · 21 reposts · 74 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 9.8k views · 144 likes · 21 reposts · 74 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Output
 
