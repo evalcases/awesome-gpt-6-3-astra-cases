@@ -9,7 +9,7 @@ An Astra 6.3 animation continues the Ice Poseidon trip, showing three men eating
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@sampepper](https://x.com/sampepper) |
-| Original post | 18k views · 70 likes · 5 reposts · 17 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 19k views · 76 likes · 6 reposts · 16 bookmarks · 7 replies (as of 2026-12-26) |
 
 ## Output
 

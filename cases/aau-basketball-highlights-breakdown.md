@@ -9,7 +9,7 @@ nathannam gave GPT-6.3 Astra film of his son’s AAU basketball to break down hi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nathannam](https://x.com/nathannam) |
-| Original post | 18k views · 21 likes · 0 reposts · 16 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 18k views · 21 likes · 0 reposts · 16 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 

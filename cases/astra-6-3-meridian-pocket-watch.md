@@ -10,7 +10,7 @@ GPT-6.3 Astra built an interactive gold pocket watch in Blender that can be turn
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 9.1k views · 166 likes · 4 reposts · 41 bookmarks · 33 replies (as of 2026-12-25) |
+| Original post | 10k views · 173 likes · 4 reposts · 42 bookmarks · 33 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -10,7 +10,7 @@ chrisfirst gave ChatGPT Astra 6.3 one hour to build a realistic 30-second 3D hor
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chrisfirst](https://x.com/chrisfirst) |
-| Original post | 11k views · 181 likes · 11 reposts · 75 bookmarks · 22 replies (as of 2026-12-25) |
+| Original post | 11k views · 181 likes · 11 reposts · 75 bookmarks · 22 replies (as of 2026-12-26) |
 
 ## Output
 
