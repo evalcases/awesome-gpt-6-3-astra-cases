@@ -10,7 +10,7 @@ A photoreal product mock scene in ultramock, built entirely with Three.js.
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@i](https://x.com/i) |
-| Original post | 54k views · 1.1k likes · 35 reposts · 620 bookmarks · 39 replies (as of 2026-12-25) |
+| Original post | 54k views · 1.1k likes · 35 reposts · 622 bookmarks · 39 replies (as of 2026-12-26) |
 
 ## Output
 

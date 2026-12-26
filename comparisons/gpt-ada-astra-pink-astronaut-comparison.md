@@ -9,7 +9,7 @@ A side-by-side video compares GPT-Ada and GPT-6.3 Astra rendering the same pink-
 | Models | [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Angaisb_](https://x.com/Angaisb_) |
-| Original post | 18k views · 252 likes · 1 reposts · 34 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 18k views · 253 likes · 1 reposts · 35 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 

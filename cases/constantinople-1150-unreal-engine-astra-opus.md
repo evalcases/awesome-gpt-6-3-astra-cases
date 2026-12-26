@@ -10,7 +10,7 @@ GPT-6.3 Astra (orchestrator) and Claude Opus 5.6 (3D artist) collaborated with B
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Game Engine |
 | Author | [@hsantanna](https://x.com/hsantanna) |
-| Original post | 77k views · 1.9k likes · 228 reposts · 689 bookmarks · 79 replies (as of 2026-12-25) |
+| Original post | 78k views · 1.9k likes · 233 reposts · 696 bookmarks · 80 replies (as of 2026-12-26) |
 
 ## Output
 

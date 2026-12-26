@@ -9,7 +9,7 @@ An intentionally sloppy slop promo video about Retreaver was requested and deliv
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jasonemkay](https://x.com/jasonemkay) |
-| Original post | 4.5k views · 69 likes · 3 reposts · 14 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 4.5k views · 69 likes · 3 reposts · 14 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 

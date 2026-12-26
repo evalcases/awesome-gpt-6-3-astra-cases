@@ -10,7 +10,7 @@ Peach Blossom Spring was built as a 3D extreme comparison: Three.js in 20 minute
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Three.js |
 | Author | [@linlin454136](https://x.com/linlin454136) |
-| Original post | 7.6k views · 31 likes · 6 reposts · 22 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 7.6k views · 31 likes · 6 reposts · 22 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 

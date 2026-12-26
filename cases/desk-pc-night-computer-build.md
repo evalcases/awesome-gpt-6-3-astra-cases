@@ -9,7 +9,7 @@ A small-form-factor PC sits on a night desk with keyboard, lamp, books, and a co
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@MiaAI_lab](https://x.com/MiaAI_lab) |
-| Original post | 13k views · 104 likes · 3 reposts · 20 bookmarks · 17 replies (as of 2026-12-25) |
+| Original post | 13k views · 104 likes · 3 reposts · 20 bookmarks · 17 replies (as of 2026-12-26) |
 
 ## Output
 

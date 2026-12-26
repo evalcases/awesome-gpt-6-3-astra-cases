@@ -10,7 +10,7 @@ A dark teal night scene in Blender: a glowing ring-shaped structure floats above
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@ambertanuki](https://x.com/ambertanuki) |
-| Original post | 89k views · 2.3k likes · 96 reposts · 835 bookmarks · 49 replies (as of 2026-12-25) |
+| Original post | 89k views · 2.3k likes · 96 reposts · 835 bookmarks · 49 replies (as of 2026-12-26) |
 
 ## Output
 

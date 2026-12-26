@@ -9,7 +9,7 @@ Shots of a 3D Texas town at golden hour: a man at a gas station, a vintage car, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@eliott__mogenet](https://x.com/eliott__mogenet) |
-| Original post | 69k views · 1.2k likes · 90 reposts · 1.2k bookmarks · 107 replies (as of 2026-12-25) |
+| Original post | 69k views · 1.2k likes · 90 reposts · 1.2k bookmarks · 106 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ HumanOS is an interactive 3D human anatomy explorer built as a living anatomy te
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Buildwahab](https://x.com/Buildwahab) |
-| Original post | 1.9k views · 50 likes · 2 reposts · 12 bookmarks · 40 replies (as of 2026-12-25) |
+| Original post | 1.9k views · 50 likes · 2 reposts · 12 bookmarks · 41 replies (as of 2026-12-26) |
 
 ## Output
 

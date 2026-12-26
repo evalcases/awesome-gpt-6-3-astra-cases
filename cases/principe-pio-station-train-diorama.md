@@ -10,7 +10,7 @@ A miniature diorama of Madrid's Principe Pio station with several trains, modele
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@Nabilbg_](https://x.com/Nabilbg_) |
-| Original post | 6.6k views · 105 likes · 5 reposts · 37 bookmarks · 9 replies (as of 2026-12-25) |
+| Original post | 6.6k views · 105 likes · 5 reposts · 37 bookmarks · 9 replies (as of 2026-12-26) |
 
 ## Output
 

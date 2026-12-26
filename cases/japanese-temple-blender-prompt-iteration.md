@@ -10,7 +10,7 @@ A Japanese temple recreated in Blender, showing first-prompt versus final-prompt
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@i](https://x.com/i) |
-| Original post | 51k views · 283 likes · 16 reposts · 492 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 51k views · 281 likes · 16 reposts · 490 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Output
 

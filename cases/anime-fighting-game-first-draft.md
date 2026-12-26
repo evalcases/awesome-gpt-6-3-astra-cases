@@ -9,7 +9,7 @@ Gameplay of an anime-style fighting game in a street arena, with health bars, a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexmmmmichael](https://x.com/alexmmmmichael) |
-| Original post | 130k views · 1.4k likes · 137 reposts · 693 bookmarks · 102 replies (as of 2026-12-25) |
+| Original post | 130k views · 1.4k likes · 137 reposts · 692 bookmarks · 102 replies (as of 2026-12-26) |
 
 ## Output
 

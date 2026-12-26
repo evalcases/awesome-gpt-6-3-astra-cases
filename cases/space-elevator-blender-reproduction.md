@@ -10,7 +10,7 @@ A claimed Blender space-elevator recreate was reproduced locally as a short CG c
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@thomasahle](https://x.com/thomasahle) |
-| Original post | 23k views · 17 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 23k views · 17 likes · 0 reposts · 7 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A parody interface that claims to reconstruct machined parts from a photo of scr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@MFG_SMB](https://x.com/MFG_SMB) |
-| Original post | 6.6k views · 168 likes · 12 reposts · 48 bookmarks · 29 replies (as of 2026-12-25) |
+| Original post | 6.6k views · 168 likes · 12 reposts · 48 bookmarks · 29 replies (as of 2026-12-26) |
 
 ## Output
 

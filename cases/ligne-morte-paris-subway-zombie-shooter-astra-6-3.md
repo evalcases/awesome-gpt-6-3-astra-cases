@@ -10,7 +10,7 @@ A photorealistic first-person arcade zombie shooter set in an abandoned Paris su
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | WebGL / WebGPU |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 38k views · 585 likes · 43 reposts · 305 bookmarks · 54 replies (as of 2026-12-25) |
+| Original post | 38k views · 587 likes · 42 reposts · 304 bookmarks · 54 replies (as of 2026-12-26) |
 
 ## Prompt
 

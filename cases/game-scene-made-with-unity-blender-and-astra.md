@@ -10,7 +10,7 @@ A third-person game scene: a character in a green outfit and cap stands in a roo
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Blender |
 | Author | [@mertcobanov](https://x.com/mertcobanov) |
-| Original post | 18k views · 149 likes · 1 reposts · 40 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 18k views · 150 likes · 1 reposts · 40 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

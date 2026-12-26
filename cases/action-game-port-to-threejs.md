@@ -10,7 +10,7 @@ Scenes the author had been building in Unreal since September, remade in Three.j
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@i](https://x.com/i) |
-| Original post | 23k views · 79 likes · 3 reposts · 56 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 23k views · 79 likes · 3 reposts · 56 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Output
 

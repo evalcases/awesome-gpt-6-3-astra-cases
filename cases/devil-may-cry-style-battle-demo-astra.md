@@ -9,7 +9,7 @@ A combat demo in the style of Devil May Cry, with a swordsman fighting in a dark
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@cholf5](https://x.com/cholf5) |
-| Original post | 10k views · 49 likes · 1 reposts · 16 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 10k views · 49 likes · 1 reposts · 16 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

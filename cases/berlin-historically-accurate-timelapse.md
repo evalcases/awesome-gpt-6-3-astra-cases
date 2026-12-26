@@ -9,7 +9,7 @@ A coded timelapse of Berlin's historical growth that Astra iterated into a night
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@moritzkremb](https://x.com/moritzkremb) |
-| Original post | 56k views · 298 likes · 15 reposts · 204 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 56k views · 298 likes · 15 reposts · 204 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Output
 
