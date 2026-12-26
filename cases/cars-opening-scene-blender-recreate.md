@@ -10,7 +10,7 @@ A 28-second sneak peek recreating the Cars opening race zoom-out as a real Blend
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@krishnerkar](https://x.com/krishnerkar) |
-| Original post | 4.6k views · 68 likes · 6 reposts · 20 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 4.7k views · 68 likes · 6 reposts · 20 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 

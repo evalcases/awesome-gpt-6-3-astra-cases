@@ -9,7 +9,7 @@ A spectator guide breaks down six figure-skating jumps with Chaeyeon Kim at 2025
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ishtarist](https://x.com/ishtarist) |
-| Original post | 86k views · 1k likes · 111 reposts · 764 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 87k views · 1k likes · 111 reposts · 764 bookmarks · 1 replies (as of 2026-12-26) |
 
 ## Output
 

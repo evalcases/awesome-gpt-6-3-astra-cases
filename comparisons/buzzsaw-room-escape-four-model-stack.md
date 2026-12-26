@@ -9,7 +9,7 @@ Same buzzsaw-room escape challenge shown in four stacked panels: Claude Fable 5.
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [GPT-6.3 Astra](../README.md) vs [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kaijucode](https://x.com/kaijucode) |
-| Original post | 15k views · 37 likes · 1 reposts · 30 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 15k views · 37 likes · 1 reposts · 30 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 

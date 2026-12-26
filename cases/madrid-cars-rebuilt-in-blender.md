@@ -10,7 +10,7 @@ Astra reworked Madrid project cars in Blender: orange SUV exteriors, orange seat
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@PhotoGarrido](https://x.com/PhotoGarrido) |
-| Original post | 4k views · 61 likes · 3 reposts · 13 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 4k views · 61 likes · 3 reposts · 13 bookmarks · 7 replies (as of 2026-12-26) |
 
 ## Output
 
