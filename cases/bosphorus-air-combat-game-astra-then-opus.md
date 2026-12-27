@@ -9,7 +9,7 @@ An air combat game over the Bosphorus, first built with Astra 6.3 and then impro
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MelihKarakelle](https://x.com/MelihKarakelle) |
-| Original post | 18k views · 192 likes · 17 reposts · 120 bookmarks · 21 replies (as of 2026-12-26) |
+| Original post | 18k views · 193 likes · 17 reposts · 123 bookmarks · 21 replies (as of 2026-12-27) |
 
 ## Output
 
