@@ -9,7 +9,7 @@ The Steve Jobs Theater at Apple Park, built as a visionOS project with Astra 6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@www_val_fr](https://x.com/www_val_fr) |
-| Original post | 20k views · 205 likes · 6 reposts · 54 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 20k views · 209 likes · 6 reposts · 54 bookmarks · 11 replies (as of 2026-12-27) |
 
 ## Output
 

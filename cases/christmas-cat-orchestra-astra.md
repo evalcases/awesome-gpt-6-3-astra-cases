@@ -10,7 +10,7 @@ A Christmas orchestra of cats, each given a part and a score, rendered in Blende
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@CuiMao](https://x.com/CuiMao) |
-| Original post | 24k views · 227 likes · 7 reposts · 49 bookmarks · 46 replies (as of 2026-12-26) |
+| Original post | 27k views · 235 likes · 8 reposts · 55 bookmarks · 46 replies (as of 2026-12-27) |
 
 ## Output
 

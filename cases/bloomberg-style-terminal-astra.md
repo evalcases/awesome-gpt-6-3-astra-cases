@@ -9,7 +9,7 @@ A trading terminal modeled on Bloomberg, built with GPT-6.3 Astra.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@DeFiTracer](https://x.com/DeFiTracer) |
-| Original post | 24k views · 139 likes · 12 reposts · 99 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 26k views · 144 likes · 12 reposts · 102 bookmarks · 6 replies (as of 2026-12-27) |
 
 ## Output
 
