@@ -9,7 +9,7 @@ A solo-dev Godot game shows charged melee slashes and spell impacts, including R
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@NymkinGame](https://x.com/NymkinGame) |
-| Original post | 7.1k views · 132 likes · 4 reposts · 96 bookmarks · 8 replies (as of 2026-12-27) |
+| Original post | 7.2k views · 132 likes · 4 reposts · 95 bookmarks · 8 replies (as of 2026-12-27) |
 
 ## Output
 

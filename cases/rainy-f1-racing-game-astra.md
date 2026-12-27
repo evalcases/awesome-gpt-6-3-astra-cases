@@ -9,7 +9,7 @@ A browser Formula 1 game shows a wet track, spray, lap position, and speed, with
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 5.1k views · 112 likes · 31 reposts · 49 bookmarks · 33 replies (as of 2026-12-27) |
+| Original post | 5.4k views · 112 likes · 31 reposts · 51 bookmarks · 33 replies (as of 2026-12-27) |
 
 ## Output
 
