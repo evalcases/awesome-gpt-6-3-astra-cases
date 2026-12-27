@@ -9,7 +9,7 @@ A demo says Codex generated all of the sound effects, after OpenAI added sound g
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@masahirochaen](https://x.com/masahirochaen) |
-| Original post | 16k views · 89 likes · 6 reposts · 57 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 16k views · 89 likes · 6 reposts · 57 bookmarks · 6 replies (as of 2026-12-27) |
 
 ## Output
 

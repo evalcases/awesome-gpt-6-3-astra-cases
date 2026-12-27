@@ -9,7 +9,7 @@ A trading-desk interface labeled ASTRA 6.3 shows a token scanner, order book, ch
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Virginia01x](https://x.com/Virginia01x) |
-| Original post | 37k views · 60 likes · 6 reposts · 61 bookmarks · 3 replies (as of 2026-12-26) |
+| Original post | 41k views · 60 likes · 6 reposts · 61 bookmarks · 3 replies (as of 2026-12-27) |
 
 ## Output
 

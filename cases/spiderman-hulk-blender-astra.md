@@ -10,7 +10,7 @@ A Blender scene built in code shows Spider-Man facing the Hulk inside a damaged 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 29k views · 275 likes · 13 reposts · 76 bookmarks · 37 replies (as of 2026-12-26) |
+| Original post | 47k views · 281 likes · 14 reposts · 79 bookmarks · 37 replies (as of 2026-12-27) |
 
 ## Output
 

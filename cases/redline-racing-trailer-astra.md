@@ -9,7 +9,7 @@ A 66-second trailer for the nonexistent racing game REDLINE, opening on rain on 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0X_Vetra](https://x.com/0X_Vetra) |
-| Original post | 10k views · 415 likes · 1 reposts · 101 bookmarks · 0 replies (as of 2026-12-26) |
+| Original post | 10k views · 413 likes · 1 reposts · 101 bookmarks · 0 replies (as of 2026-12-27) |
 
 ## Output
 
