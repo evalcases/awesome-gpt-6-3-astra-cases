@@ -10,7 +10,7 @@ A stylized animated girl with flower hair ornaments stands facing forward in a p
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@dycwjb5992363](https://x.com/dycwjb5992363) |
-| Original post | 21k views · 320 likes · 24 reposts · 384 bookmarks · 29 replies (as of 2026-12-26) |
+| Original post | 21k views · 322 likes · 24 reposts · 383 bookmarks · 30 replies (as of 2026-12-27) |
 
 ## Output
 

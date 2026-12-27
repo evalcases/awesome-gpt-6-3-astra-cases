@@ -9,7 +9,7 @@ A cinematic street view of Edinburgh's Old Town shows stone buildings, traffic, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@nebulucia](https://x.com/nebulucia) |
-| Original post | 43k views · 265 likes · 30 reposts · 197 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 50k views · 303 likes · 37 reposts · 226 bookmarks · 6 replies (as of 2026-12-27) |
 
 ## Output
 
