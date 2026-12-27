@@ -9,7 +9,7 @@ AION2 Zikel practice screen: difficulty and movement settings beside a character
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@i](https://x.com/i) |
-| Original post | 18k views · 157 likes · 18 reposts · 141 bookmarks · 1 replies (as of 2026-12-27) |
+| Original post | 18k views · 156 likes · 18 reposts · 141 bookmarks · 1 replies (as of 2026-12-27) |
 
 ## Output
 
