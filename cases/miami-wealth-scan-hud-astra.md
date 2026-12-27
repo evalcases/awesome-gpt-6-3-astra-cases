@@ -9,7 +9,7 @@ A live street-scan overlay labels people as real wealth or rented debt on a Miam
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@trailorxbt](https://x.com/trailorxbt) |
-| Original post | 13k views · 80 likes · 14 reposts · 45 bookmarks · 2 replies (as of 2026-12-26) |
+| Original post | 13k views · 81 likes · 14 reposts · 45 bookmarks · 2 replies (as of 2026-12-27) |
 
 ## Output
 

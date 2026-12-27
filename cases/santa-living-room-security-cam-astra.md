@@ -9,7 +9,7 @@ Security-camera-style footage shows a Christmas living room prepared for a Santa
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chaseshake](https://x.com/chaseshake) |
-| Original post | 132k views · 668 likes · 16 reposts · 91 bookmarks · 41 replies (as of 2026-12-26) |
+| Original post | 145k views · 699 likes · 16 reposts · 94 bookmarks · 46 replies (as of 2026-12-27) |
 
 ## Output
 

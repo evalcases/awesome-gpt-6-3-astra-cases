@@ -9,7 +9,7 @@ A third-person walk through a Shanghai street styled like GTA, made with Astra 6
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@bkingfilm](https://x.com/bkingfilm) |
-| Original post | 18k views · 161 likes · 11 reposts · 96 bookmarks · 7 replies (as of 2026-12-26) |
+| Original post | 18k views · 162 likes · 11 reposts · 96 bookmarks · 7 replies (as of 2026-12-27) |
 
 ## Output
 
