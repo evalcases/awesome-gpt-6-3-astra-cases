@@ -9,7 +9,7 @@ A product video showing a fictional iPhone 20 Pro against space and the Moon, wi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@beebomco](https://x.com/beebomco) |
-| Original post | 28k views · 371 likes · 6 reposts · 39 bookmarks · 9 replies (as of 2026-12-27) |
+| Original post | 28k views · 371 likes · 6 reposts · 39 bookmarks · 9 replies (as of 2026-12-28) |
 
 ## Output
 
