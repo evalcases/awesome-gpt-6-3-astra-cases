@@ -9,7 +9,7 @@ A game built from the same prompt in one shot with zero assets by Claude Opus 5.
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@VibeCreAI](https://x.com/VibeCreAI) |
-| Original post | 225k views · 799 likes · 30 reposts · 534 bookmarks · 72 replies (as of 2026-12-27) |
+| Original post | 228k views · 815 likes · 31 reposts · 550 bookmarks · 73 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 
