@@ -10,7 +10,7 @@ A playable 5.8 MB Three.js third-person BMX game set in a coastal city frozen on
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@JasonMichalas](https://x.com/JasonMichalas) |
-| Original post | 22k views · 292 likes · 23 reposts · 143 bookmarks · 26 replies (as of 2026-12-27) |
+| Original post | 22k views · 292 likes · 23 reposts · 143 bookmarks · 26 replies (as of 2026-12-28) |
 
 ## Prompt
 
