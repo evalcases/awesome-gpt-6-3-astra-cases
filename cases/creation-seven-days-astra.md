@@ -10,7 +10,7 @@ A code-built sequence showing the creation of the world in seven days, made in u
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 7.1k views · 97 likes · 9 reposts · 16 bookmarks · 38 replies (as of 2026-12-27) |
+| Original post | 123k views · 835 likes · 111 reposts · 328 bookmarks · 109 replies (as of 2026-12-28) |
 
 ## Output
 

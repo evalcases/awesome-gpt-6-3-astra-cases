@@ -10,7 +10,7 @@ A 3D game scene with Iron Man in red armor, a neon city and a large ring structu
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Blender |
 | Author | [@Mnilax](https://x.com/Mnilax) |
-| Original post | 19k views · 182 likes · 13 reposts · 159 bookmarks · 29 replies (as of 2026-12-27) |
+| Original post | 19k views · 182 likes · 13 reposts · 159 bookmarks · 29 replies (as of 2026-12-28) |
 
 ## Output
 
