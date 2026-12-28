@@ -9,7 +9,7 @@ Astra 6.3 visualized a lip reader's interpretation of a 1992 conversation.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@BlazeVibesyjni](https://x.com/BlazeVibesyjni) |
-| Original post | 3.7k views · 436 likes · 160 reposts · 82 bookmarks · 27 replies (as of 2026-12-27) |
+| Original post | 3.8k views · 436 likes · 160 reposts · 82 bookmarks · 27 replies (as of 2026-12-28) |
 
 ## Output
 

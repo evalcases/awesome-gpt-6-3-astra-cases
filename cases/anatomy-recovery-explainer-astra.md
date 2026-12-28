@@ -9,7 +9,7 @@ GPT-6.3 Astra made a scientific anatomy video explaining blood-flow changes, los
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lambdawins](https://x.com/lambdawins) |
-| Original post | 10k views · 65 likes · 16 reposts · 56 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 11k views · 67 likes · 16 reposts · 57 bookmarks · 2 replies (as of 2026-12-28) |
 
 ## Output
 

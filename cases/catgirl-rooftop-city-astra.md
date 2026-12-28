@@ -10,7 +10,7 @@ GPT-6.3 Astra delivered a cinematic scene of a cat-eared character on a rooftop 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@ClashbyClash](https://x.com/ClashbyClash) |
-| Original post | 8.1k views · 17 likes · 2 reposts · 3 bookmarks · 7 replies (as of 2026-12-27) |
+| Original post | 9.5k views · 17 likes · 2 reposts · 3 bookmarks · 7 replies (as of 2026-12-28) |
 
 ## Output
 

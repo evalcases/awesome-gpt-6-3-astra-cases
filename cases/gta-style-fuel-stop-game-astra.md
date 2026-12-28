@@ -10,7 +10,7 @@ A third-person desert road scene with a fuel can beside a pickup and game HUD, m
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | One-shot |
 | Author | [@JamesMalsawm](https://x.com/JamesMalsawm) |
-| Original post | 19k views · 43 likes · 1 reposts · 9 bookmarks · 51 replies (as of 2026-12-27) |
+| Original post | 19k views · 43 likes · 1 reposts · 9 bookmarks · 51 replies (as of 2026-12-28) |
 
 ## Output
 
