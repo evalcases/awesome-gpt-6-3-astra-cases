@@ -9,7 +9,7 @@ Day 3 of building PLATFORM 7 with GPT-6.3 Astra: a browser zombie shooter with s
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@max7dev](https://x.com/max7dev) |
-| Original post | 66k views · 861 likes · 50 reposts · 453 bookmarks · 57 replies (as of 2026-12-27) |
+| Original post | 66k views · 861 likes · 50 reposts · 452 bookmarks · 57 replies (as of 2026-12-27) |
 
 ## Output
 
