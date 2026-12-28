@@ -9,7 +9,7 @@ A Connections interface listing homelab machines such as Mac mini, Mac Studio, a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@ashxhart](https://x.com/ashxhart) |
-| Original post | 69k views · 578 likes · 16 reposts · 504 bookmarks · 36 replies (as of 2026-12-27) |
+| Original post | 312k views · 1.8k likes · 56 reposts · 1.7k bookmarks · 62 replies (as of 2026-12-28) |
 
 ## Output
 
