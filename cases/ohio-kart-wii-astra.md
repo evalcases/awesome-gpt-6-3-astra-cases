@@ -9,7 +9,7 @@ A kart racing game called Ohio Kart Wii runs as JavaScript in one HTML file, wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Mayro2020](https://x.com/Mayro2020) |
-| Original post | 2.7k views · 97 likes · 5 reposts · 5 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 5.8k views · 191 likes · 9 reposts · 18 bookmarks · 10 replies (as of 2026-12-28) |
 
 ## Output
 
