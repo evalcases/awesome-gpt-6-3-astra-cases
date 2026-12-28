@@ -9,7 +9,7 @@ A photorealistic zombie game set in a ruined metro station, made with GPT-6.3 As
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 96k views · 947 likes · 68 reposts · 670 bookmarks · 58 replies (as of 2026-12-27) |
+| Original post | 97k views · 948 likes · 68 reposts · 671 bookmarks · 58 replies (as of 2026-12-28) |
 
 ## Output
 
