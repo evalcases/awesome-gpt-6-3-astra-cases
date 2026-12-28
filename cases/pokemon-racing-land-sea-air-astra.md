@@ -10,7 +10,7 @@ A fan-made Pokemon racing game with land, sea, and air routes and mid-race Mega 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js, WebGL / WebGPU |
 | Author | [@ShiewichAI](https://x.com/ShiewichAI) |
-| Original post | 5.5k views · 108 likes · 11 reposts · 35 bookmarks · 4 replies (as of 2026-12-27) |
+| Original post | 150k views · 1.2k likes · 109 reposts · 395 bookmarks · 35 replies (as of 2026-12-28) |
 
 ## Output
 
