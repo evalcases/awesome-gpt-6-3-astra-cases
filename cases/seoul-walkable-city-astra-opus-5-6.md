@@ -10,7 +10,7 @@ A browser 3D city where you walk from Gwanghwamun up into the hanok alleys of Bu
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@heyproject7](https://x.com/heyproject7) |
-| Original post | 10k views · 144 likes · 19 reposts · 87 bookmarks · 21 replies (as of 2026-12-27) |
+| Original post | 12k views · 146 likes · 19 reposts · 87 bookmarks · 23 replies (as of 2026-12-28) |
 
 ## Output
 
