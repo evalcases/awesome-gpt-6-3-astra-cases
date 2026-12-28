@@ -10,7 +10,7 @@ A 91-second 60FPS single-take 3D reconstruction of Emperor Qin Shi Huang's under
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@touhaowanpi](https://x.com/touhaowanpi) |
-| Original post | 18k views · 173 likes · 26 reposts · 79 bookmarks · 17 replies (as of 2026-12-27) |
+| Original post | 22k views · 178 likes · 26 reposts · 81 bookmarks · 18 replies (as of 2026-12-28) |
 
 ## Output
 

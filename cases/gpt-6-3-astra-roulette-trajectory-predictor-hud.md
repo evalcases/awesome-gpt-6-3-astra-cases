@@ -9,7 +9,7 @@ A 14-second Astra 6.3 vision-tracking simulation HUD that tracks roulette wheel 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Spleatrr](https://x.com/Spleatrr) |
-| Original post | 6.2k views · 29 likes · 0 reposts · 18 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 6.5k views · 29 likes · 0 reposts · 19 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 

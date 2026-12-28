@@ -9,7 +9,7 @@ A 110-second walkthrough of a detailed 3D nightclub interior scene with reflecti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@javpixel_art](https://x.com/javpixel_art) |
-| Original post | 3.3k views · 60 likes · 6 reposts · 27 bookmarks · 3 replies (as of 2026-12-27) |
+| Original post | 3.4k views · 59 likes · 6 reposts · 28 bookmarks · 3 replies (as of 2026-12-28) |
 
 ## Output
 

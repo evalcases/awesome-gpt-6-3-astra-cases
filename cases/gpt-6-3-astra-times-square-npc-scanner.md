@@ -9,7 +9,7 @@ A 30 fps computer-vision overlay built with GPT-6.3 Astra that tracks walk speed
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@zynexsol](https://x.com/zynexsol) |
-| Original post | 5.8k views · 70 likes · 12 reposts · 37 bookmarks · 9 replies (as of 2026-12-27) |
+| Original post | 6.2k views · 70 likes · 12 reposts · 38 bookmarks · 9 replies (as of 2026-12-28) |
 
 ## Output
 

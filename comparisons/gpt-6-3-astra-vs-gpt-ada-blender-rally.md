@@ -10,7 +10,7 @@ Side-by-side comparison of NVlabs' open-source nano-code2video Blender rally fil
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@yukangchen_](https://x.com/yukangchen_) |
-| Original post | 247k views · 1.3k likes · 155 reposts · 1.5k bookmarks · 59 replies (as of 2026-12-27) |
+| Original post | 254k views · 1.3k likes · 163 reposts · 1.5k bookmarks · 64 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 

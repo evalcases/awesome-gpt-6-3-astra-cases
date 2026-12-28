@@ -9,7 +9,7 @@ A 164-second narrated walkthrough showing a custom 3D Formula 1 racing track wor
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@maobao_ai](https://x.com/maobao_ai) |
-| Original post | 2.9k views · 72 likes · 3 reposts · 49 bookmarks · 4 replies (as of 2026-12-27) |
+| Original post | 3k views · 72 likes · 3 reposts · 49 bookmarks · 4 replies (as of 2026-12-28) |
 
 ## Output
 
