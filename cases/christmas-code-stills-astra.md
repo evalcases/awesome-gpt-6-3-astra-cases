@@ -9,7 +9,7 @@ Three stills from a code-built Christmas scene show a decorated living room, gol
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bei351009016](https://x.com/bei351009016) |
-| Original post | 6k views · 17 likes · 1 reposts · 3 bookmarks · 14 replies (as of 2026-12-27) |
+| Original post | 6.1k views · 17 likes · 1 reposts · 3 bookmarks · 14 replies (as of 2026-12-28) |
 
 ## Output
 

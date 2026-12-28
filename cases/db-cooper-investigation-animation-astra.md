@@ -9,7 +9,7 @@ An animated investigation board scans a recovered 1971 ransom bill and lays out 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ayro0x](https://x.com/ayro0x) |
-| Original post | 38k views · 95 likes · 13 reposts · 55 bookmarks · 24 replies (as of 2026-12-27) |
+| Original post | 260k views · 448 likes · 52 reposts · 291 bookmarks · 71 replies (as of 2026-12-28) |
 
 ## Output
 

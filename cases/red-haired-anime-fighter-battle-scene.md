@@ -9,7 +9,7 @@ An anime fight scene featuring a red-haired, scarred fighter and a burst of red 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@iiamjeph](https://x.com/iiamjeph) |
-| Original post | 30k views · 390 likes · 35 reposts · 189 bookmarks · 24 replies (as of 2026-12-27) |
+| Original post | 30k views · 389 likes · 35 reposts · 188 bookmarks · 24 replies (as of 2026-12-28) |
 
 ## Output
 

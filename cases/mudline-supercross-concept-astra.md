@@ -9,7 +9,7 @@ A supercross concept video shows riders on a muddy track with position, lap, and
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jl19831113](https://x.com/jl19831113) |
-| Original post | 16k views · 156 likes · 11 reposts · 83 bookmarks · 10 replies (as of 2026-12-27) |
+| Original post | 16k views · 156 likes · 11 reposts · 83 bookmarks · 10 replies (as of 2026-12-28) |
 
 ## Output
 
