@@ -9,7 +9,7 @@ A walkthrough of a 3D recreation of the Umeda underground passages in Osaka, wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@sumihiro](https://x.com/sumihiro) |
-| Original post | 54k views · 567 likes · 151 reposts · 280 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 55k views · 571 likes · 152 reposts · 282 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Output
 

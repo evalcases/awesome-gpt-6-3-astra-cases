@@ -9,7 +9,7 @@ A fly-through of a newly finished, light-baked scene in Afterlight, a 3D project
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dimillian](https://x.com/Dimillian) |
-| Original post | 149k views · 1.2k likes · 43 reposts · 524 bookmarks · 53 replies (as of 2026-12-27) |
+| Original post | 149k views · 1.2k likes · 43 reposts · 522 bookmarks · 53 replies (as of 2026-12-28) |
 
 ## Output
 
