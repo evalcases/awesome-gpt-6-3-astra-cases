@@ -9,7 +9,7 @@ A playable omakase simulator built with River Pilot and Astra 6.3: the player si
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ebbyamir](https://x.com/ebbyamir) |
-| Original post | 12k views · 88 likes · 12 reposts · 27 bookmarks · 8 replies (as of 2026-12-27) |
+| Original post | 12k views · 89 likes · 12 reposts · 27 bookmarks · 8 replies (as of 2026-12-28) |
 
 ## Output
 
