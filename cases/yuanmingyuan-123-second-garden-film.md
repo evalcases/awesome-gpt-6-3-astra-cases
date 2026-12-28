@@ -9,7 +9,7 @@ A 123-second coded 3D film of Yuanmingyuan, moving across its lakes, island hall
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@lanshu](https://x.com/lanshu) |
-| Original post | 90k views · 848 likes · 77 reposts · 388 bookmarks · 126 replies (as of 2026-12-27) |
+| Original post | 90k views · 848 likes · 77 reposts · 388 bookmarks · 126 replies (as of 2026-12-28) |
 
 ## Output
 

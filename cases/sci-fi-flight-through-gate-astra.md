@@ -10,7 +10,7 @@ A 32-second code-made sci-fi flight short follows a red twin-engine fighter low 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Shader, Three.js, WebGL / WebGPU |
 | Author | [@RainG999](https://x.com/RainG999) |
-| Original post | 4.7k views · 52 likes · 2 reposts · 12 bookmarks · 17 replies (as of 2026-12-27) |
+| Original post | 4.7k views · 51 likes · 2 reposts · 12 bookmarks · 17 replies (as of 2026-12-28) |
 
 ## Prompt
 
