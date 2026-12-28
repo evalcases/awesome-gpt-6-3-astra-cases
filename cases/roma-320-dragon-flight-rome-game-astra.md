@@ -9,7 +9,7 @@ Gameplay from ROMA 320, a playable 3D prototype where the player flies a dragon 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@FessonAntoine](https://x.com/FessonAntoine) |
-| Original post | 133k views · 485 likes · 6 reposts · 58 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 133k views · 484 likes · 6 reposts · 58 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 

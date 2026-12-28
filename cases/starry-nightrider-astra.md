@@ -9,7 +9,7 @@ A fly-through of a painted night town in the style of Van Gogh's Starry Night, w
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ebbyamir](https://x.com/ebbyamir) |
-| Original post | 6k views · 110 likes · 11 reposts · 35 bookmarks · 11 replies (as of 2026-12-27) |
+| Original post | 6k views · 110 likes · 11 reposts · 35 bookmarks · 11 replies (as of 2026-12-28) |
 
 ## Output
 

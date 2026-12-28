@@ -9,7 +9,7 @@ A screen recording of one MacBook running three copies of GTA VI side by side at
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@morbianai](https://x.com/morbianai) |
-| Original post | 13k views · 154 likes · 8 reposts · 79 bookmarks · 10 replies (as of 2026-12-27) |
+| Original post | 13k views · 155 likes · 8 reposts · 80 bookmarks · 10 replies (as of 2026-12-28) |
 
 ## Output
 
