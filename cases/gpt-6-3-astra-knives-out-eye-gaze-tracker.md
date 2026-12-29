@@ -9,7 +9,7 @@ A GPT-6.3 Astra vision tracking demo analyzing eye contact, pupils, and gaze dur
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@bondy_inx](https://x.com/bondy_inx) |
-| Original post | 8k views · 45 likes · 0 reposts · 20 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 8.6k views · 48 likes · 0 reposts · 20 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A recreation of one of the most famous NFL catches, made with GPT-6.3 Astra, sho
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alexmichael](https://x.com/alexmichael) |
-| Original post | 279k views · 2.7k likes · 86 reposts · 432 bookmarks · 29 replies (as of 2026-12-28) |
+| Original post | 282k views · 2.8k likes · 89 reposts · 446 bookmarks · 29 replies (as of 2026-12-29) |
 
 ## Output
 
