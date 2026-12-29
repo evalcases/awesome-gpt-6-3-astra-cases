@@ -9,7 +9,7 @@ A browser game called Belly Flop, made with Astra 6.3, shows a striped-swimsuit 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BLACKST0CK](https://x.com/BLACKST0CK) |
-| Original post | 18k views · 26 likes · 5 reposts · 4 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 92k views · 32 likes · 5 reposts · 4 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Output
 
