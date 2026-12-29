@@ -10,7 +10,7 @@ A procedural creature engine turns text descriptions into rigged, fur-covered 3D
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN) |
-| Original post | 3.7k views · 68 likes · 6 reposts · 51 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 4.2k views · 76 likes · 7 reposts · 54 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Output
 
