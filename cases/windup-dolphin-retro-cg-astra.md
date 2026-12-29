@@ -9,7 +9,7 @@ A retro early-Heisei style CG video titled Wind-up Dolphin, with a wind-up dolph
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@miyayu_jp](https://x.com/miyayu_jp) |
-| Original post | 6.8k views · 153 likes · 14 reposts · 34 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 19k views · 333 likes · 37 reposts · 101 bookmarks · 4 replies (as of 2026-12-29) |
 
 ## Output
 

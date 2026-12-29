@@ -9,7 +9,7 @@ A wingsuit game set on a snowy mountain cliff, built with GPT-6.3 Astra and Open
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 57k views · 502 likes · 27 reposts · 167 bookmarks · 14 replies (as of 2026-12-28) |
+| Original post | 58k views · 501 likes · 27 reposts · 169 bookmarks · 14 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A browser 3D mech spider combat game, Steel Crawlers, built by ChatGPT-6.3 Astra
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Shader, Three.js, WebGL / WebGPU |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 4.7k views · 124 likes · 27 reposts · 73 bookmarks · 36 replies (as of 2026-12-28) |
+| Original post | 5.1k views · 129 likes · 29 reposts · 74 bookmarks · 37 replies (as of 2026-12-29) |
 
 ## Prompt
 

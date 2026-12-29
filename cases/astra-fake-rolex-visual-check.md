@@ -9,7 +9,7 @@ A visual comparison video, labeled GPT-6.3 Astra, checking a $500 fake Rolex aga
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xkrystalll](https://x.com/0xkrystalll) |
-| Original post | 43k views · 166 likes · 22 reposts · 106 bookmarks · 10 replies (as of 2026-12-28) |
+| Original post | 45k views · 172 likes · 23 reposts · 111 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Output
 
