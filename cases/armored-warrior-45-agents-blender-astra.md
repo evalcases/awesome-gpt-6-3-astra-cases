@@ -10,7 +10,7 @@ An armored warrior built from a cube by 45 Astra 6.3 sub-agents working at once 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@zuvexxx](https://x.com/zuvexxx) |
-| Original post | 263k views · 1k likes · 84 reposts · 605 bookmarks · 55 replies (as of 2026-12-28) |
+| Original post | 264k views · 1k likes · 84 reposts · 604 bookmarks · 55 replies (as of 2026-12-29) |
 
 ## Output
 

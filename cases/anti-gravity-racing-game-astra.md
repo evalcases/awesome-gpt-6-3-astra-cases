@@ -9,7 +9,7 @@ An anti-gravity racing game through canyons and desert tracks, made with GPT-6.3
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@PlayAstrocade](https://x.com/PlayAstrocade) |
-| Original post | 456k views · 3.8k likes · 238 reposts · 1.5k bookmarks · 158 replies (as of 2026-12-28) |
+| Original post | 456k views · 3.8k likes · 238 reposts · 1.5k bookmarks · 158 replies (as of 2026-12-29) |
 
 ## Output
 

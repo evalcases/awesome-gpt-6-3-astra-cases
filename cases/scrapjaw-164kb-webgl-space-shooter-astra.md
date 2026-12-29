@@ -10,7 +10,7 @@ A playable 3D space shooter, Scrapjaw, only 164 KB, built by GPT-6.3 Astra in 22
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Shader, WebGL / WebGPU |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 281k views · 2.4k likes · 190 reposts · 1.4k bookmarks · 163 replies (as of 2026-12-28) |
+| Original post | 281k views · 2.4k likes · 190 reposts · 1.3k bookmarks · 163 replies (as of 2026-12-29) |
 
 ## Prompt
 
