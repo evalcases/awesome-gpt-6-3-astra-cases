@@ -9,7 +9,7 @@ A human-resources game made while Astra 6.3 and Opus 5.6 worked together, shown 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ikdannefret](https://x.com/ikdannefret) |
-| Original post | 49k views · 711 likes · 21 reposts · 93 bookmarks · 24 replies (as of 2026-12-28) |
+| Original post | 57k views · 779 likes · 23 reposts · 110 bookmarks · 24 replies (as of 2026-12-29) |
 
 ## Output
 

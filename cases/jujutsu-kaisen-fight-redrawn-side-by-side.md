@@ -9,7 +9,7 @@ GPT-6.3 Astra redraws a Jujutsu Kaisen fight in 21 minutes, shown on top of the 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Flinzu](https://x.com/Flinzu) |
-| Original post | 1.1M views · 1.3k likes · 61 reposts · 557 bookmarks · 296 replies (as of 2026-12-28) |
+| Original post | 1.1M views · 1.3k likes · 61 reposts · 556 bookmarks · 296 replies (as of 2026-12-29) |
 
 ## Output
 
