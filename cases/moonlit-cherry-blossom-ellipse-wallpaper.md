@@ -9,7 +9,7 @@ A wallpaper of a pink cherry blossom tree reflected beneath the full moon, rende
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 4.2k views · 95 likes · 2 reposts · 12 bookmarks · 14 replies (as of 2026-12-29) |
+| Original post | 10k views · 222 likes · 4 reposts · 34 bookmarks · 22 replies (as of 2026-12-29) |
 
 ## Output
 

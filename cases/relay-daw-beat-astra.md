@@ -9,7 +9,7 @@ A Relay audio workstation screen for picking drum, bass, and stab samples for a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@the_startup_eng](https://x.com/the_startup_eng) |
-| Original post | 16k views · 234 likes · 18 reposts · 257 bookmarks · 26 replies (as of 2026-12-29) |
+| Original post | 16k views · 235 likes · 18 reposts · 257 bookmarks · 27 replies (as of 2026-12-29) |
 
 ## Output
 
