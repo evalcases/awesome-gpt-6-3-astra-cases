@@ -9,7 +9,7 @@ GPT 6.3 Astra modeled 3D anime characters from three orthographic views and iter
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@bdsqlsz](https://x.com/bdsqlsz) |
-| Original post | 3.8k views · 96 likes · 3 reposts · 100 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 24k views · 392 likes · 18 reposts · 507 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Output
 

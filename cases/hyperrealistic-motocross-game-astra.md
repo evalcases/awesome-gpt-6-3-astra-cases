@@ -9,7 +9,7 @@ A first-person motocross race runs through a muddy forest track in the rain.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@arxneo14](https://x.com/arxneo14) |
-| Original post | 22k views · 111 likes · 10 reposts · 34 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 22k views · 114 likes · 10 reposts · 37 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Output
 

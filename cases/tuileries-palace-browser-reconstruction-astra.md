@@ -9,7 +9,7 @@ A cinematic reconstruction presents the lost Tuileries Palace, which the author 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@AdrienLeKingo](https://x.com/AdrienLeKingo) |
-| Original post | 97k views · 1.6k likes · 372 reposts · 541 bookmarks · 81 replies (as of 2026-12-28) |
+| Original post | 110k views · 1.8k likes · 420 reposts · 592 bookmarks · 86 replies (as of 2026-12-29) |
 
 ## Output
 
