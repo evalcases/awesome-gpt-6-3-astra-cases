@@ -9,7 +9,7 @@ A 20-second China geography explainer animation made with GPT-6.3 Astra.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@JJBondBuilds](https://x.com/JJBondBuilds) |
-| Original post | 9.6k views · 148 likes · 17 reposts · 62 bookmarks · 19 replies (as of 2026-12-28) |
+| Original post | 13k views · 179 likes · 19 reposts · 73 bookmarks · 21 replies (as of 2026-12-29) |
 
 ## Output
 
