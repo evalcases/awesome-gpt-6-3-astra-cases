@@ -9,7 +9,7 @@ A first-person shooter game in progress, made with GPT-6.3 Astra and based on bo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Ananth7e](https://x.com/Ananth7e) |
-| Original post | 6.5k views · 122 likes · 7 reposts · 29 bookmarks · 25 replies (as of 2026-12-29) |
+| Original post | 6.5k views · 122 likes · 7 reposts · 29 bookmarks · 25 replies (as of 2026-12-30) |
 
 ## Output
 
