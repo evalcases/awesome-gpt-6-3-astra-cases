@@ -9,7 +9,7 @@ A 15-second Cyberpunk-style shot made by GPT-6.3 Astra from one image, with flyi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dipper_pol](https://x.com/Dipper_pol) |
-| Original post | 3.1k views · 42 likes · 3 reposts · 47 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 3.1k views · 42 likes · 3 reposts · 47 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 

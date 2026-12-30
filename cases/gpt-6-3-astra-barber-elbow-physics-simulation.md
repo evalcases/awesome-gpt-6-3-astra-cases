@@ -9,7 +9,7 @@ A GPT-6.3 Astra simulation of 63,063 barber setups across 7 heights, checking wh
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@0xTimQ](https://x.com/0xTimQ) |
-| Original post | 6.2k views · 110 likes · 8 reposts · 69 bookmarks · 8 replies (as of 2026-12-29) |
+| Original post | 6.5k views · 117 likes · 8 reposts · 72 bookmarks · 8 replies (as of 2026-12-30) |
 
 ## Output
 

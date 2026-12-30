@@ -10,7 +10,7 @@ An early look at the first level of TOUGH CROWD, where a clown rides a unicycle 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@MadeByMax1m](https://x.com/MadeByMax1m) |
-| Original post | 752k views · 471 likes · 17 reposts · 133 bookmarks · 106 replies (as of 2026-12-29) |
+| Original post | 753k views · 476 likes · 17 reposts · 135 bookmarks · 107 replies (as of 2026-12-30) |
 
 ## Output
 
