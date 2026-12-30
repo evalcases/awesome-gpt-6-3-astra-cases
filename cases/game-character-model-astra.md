@@ -9,7 +9,7 @@ A stylized 3D game character shown in a model viewer, modeled and animated by GP
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@waylybaye](https://x.com/waylybaye) |
-| Original post | 23k views · 44 likes · 3 reposts · 15 bookmarks · 77 replies (as of 2026-12-29) |
+| Original post | 24k views · 45 likes · 3 reposts · 15 bookmarks · 79 replies (as of 2026-12-30) |
 
 ## Output
 
