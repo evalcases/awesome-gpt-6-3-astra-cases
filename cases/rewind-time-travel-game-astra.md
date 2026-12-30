@@ -9,7 +9,7 @@ A time-travel game intro about reuniting a family scattered across timelines in 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Yogevshelly](https://x.com/Yogevshelly) |
-| Original post | 20k views · 5 likes · 0 reposts · 3 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 20k views · 5 likes · 0 reposts · 3 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 

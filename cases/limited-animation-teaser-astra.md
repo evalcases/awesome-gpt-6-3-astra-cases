@@ -9,7 +9,7 @@ GPT-6.3 Astra made a teaser PV for a fictional manga without a video-generation 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@studio_oneroom](https://x.com/studio_oneroom) |
-| Original post | 13k views · 127 likes · 19 reposts · 73 bookmarks · 10 replies (as of 2026-12-29) |
+| Original post | 13k views · 128 likes · 19 reposts · 76 bookmarks · 10 replies (as of 2026-12-30) |
 
 ## Output
 

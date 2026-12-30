@@ -9,7 +9,7 @@ A 3D snowman stands on a snowy slope beside pine trees, made with ChatGPT Astra 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@snakajima](https://x.com/snakajima) |
-| Original post | 13k views · 52 likes · 3 reposts · 7 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 13k views · 52 likes · 3 reposts · 7 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 
