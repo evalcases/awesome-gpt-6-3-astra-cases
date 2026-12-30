@@ -10,7 +10,7 @@ Astra 6.3 builds a white-and-red concept race car in Blender from a single promp
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, One-shot |
 | Author | [@MaxDecimal](https://x.com/MaxDecimal) |
-| Original post | 13k views · 116 likes · 3 reposts · 77 bookmarks · 22 replies (as of 2026-12-29) |
+| Original post | 13k views · 116 likes · 3 reposts · 77 bookmarks · 22 replies (as of 2026-12-30) |
 
 ## Output
 
