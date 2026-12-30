@@ -10,7 +10,7 @@ An interactive 3D website visualizes a prompt traveling from Singapore to OpenAI
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | WebGL / WebGPU |
 | Author | [@roxasorag](https://x.com/roxasorag) |
-| Original post | 9.9k views · 48 likes · 3 reposts · 19 bookmarks · 14 replies (as of 2026-12-29) |
+| Original post | 24k views · 94 likes · 10 reposts · 44 bookmarks · 19 replies (as of 2026-12-30) |
 
 ## Output
 
