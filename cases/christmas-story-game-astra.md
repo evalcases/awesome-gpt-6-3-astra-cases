@@ -9,7 +9,7 @@ A playable game that tells the story of Christmas, made with Astra 6.3. The demo
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@NetworkChuck](https://x.com/NetworkChuck) |
-| Original post | 36k views · 504 likes · 37 reposts · 111 bookmarks · 33 replies (as of 2026-12-29) |
+| Original post | 36k views · 504 likes · 37 reposts · 110 bookmarks · 33 replies (as of 2026-12-30) |
 
 ## Output
 

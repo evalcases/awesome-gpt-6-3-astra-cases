@@ -10,7 +10,7 @@ A green sports car drives through snow at night past a lit Christmas tree, label
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@PatrickJS](https://x.com/PatrickJS) |
-| Original post | 21k views · 273 likes · 15 reposts · 38 bookmarks · 7 replies (as of 2026-12-29) |
+| Original post | 21k views · 272 likes · 15 reposts · 38 bookmarks · 7 replies (as of 2026-12-30) |
 
 ## Output
 

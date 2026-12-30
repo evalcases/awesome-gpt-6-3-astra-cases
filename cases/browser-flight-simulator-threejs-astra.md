@@ -10,7 +10,7 @@ A browser flight simulator built on three.js that streams real Earth terrain, 3D
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@gofelixpy](https://x.com/gofelixpy) |
-| Original post | 99k views · 765 likes · 66 reposts · 437 bookmarks · 39 replies (as of 2026-12-29) |
+| Original post | 99k views · 769 likes · 66 reposts · 438 bookmarks · 39 replies (as of 2026-12-30) |
 
 ## Output
 

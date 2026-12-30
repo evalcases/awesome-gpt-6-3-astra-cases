@@ -10,7 +10,7 @@ A playable hill-climb racing game inspired by Hill Climb Racing, built in Unreal
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@Da7_Tech](https://x.com/Da7_Tech) |
-| Original post | 107k views · 793 likes · 29 reposts · 338 bookmarks · 89 replies (as of 2026-12-29) |
+| Original post | 132k views · 798 likes · 29 reposts · 345 bookmarks · 89 replies (as of 2026-12-30) |
 
 ## Output
 

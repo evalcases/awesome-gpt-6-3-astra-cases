@@ -10,7 +10,7 @@ A Blender setup where a grey 3D head rig mirrors the facial expressions of a wom
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@0xGoldTooth](https://x.com/0xGoldTooth) |
-| Original post | 368k views · 4.2k likes · 272 reposts · 3.5k bookmarks · 79 replies (as of 2026-12-29) |
+| Original post | 368k views · 4.2k likes · 273 reposts · 3.5k bookmarks · 79 replies (as of 2026-12-30) |
 
 ## Output
 
