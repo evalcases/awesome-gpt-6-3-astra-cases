@@ -10,7 +10,7 @@ GPT-6.3 Astra built a browser scene that turns one Midjourney painting into 1.25
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js, WebGL / WebGPU |
 | Author | [@gofelixpy](https://x.com/gofelixpy) |
-| Original post | 9.8k views · 192 likes · 14 reposts · 179 bookmarks · 13 replies (as of 2026-12-29) |
+| Original post | 14k views · 204 likes · 14 reposts · 197 bookmarks · 13 replies (as of 2026-12-30) |
 
 ## Output
 

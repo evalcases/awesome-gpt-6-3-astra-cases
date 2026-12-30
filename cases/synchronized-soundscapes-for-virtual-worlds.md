@@ -9,7 +9,7 @@ Three virtual environments, including the International Space Station and an Alp
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@OpenAIDevs](https://x.com/OpenAIDevs) |
-| Original post | 45k views · 938 likes · 59 reposts · 203 bookmarks · 81 replies (as of 2026-12-29) |
+| Original post | 307k views · 2.9k likes · 215 reposts · 994 bookmarks · 219 replies (as of 2026-12-30) |
 
 ## Output
 

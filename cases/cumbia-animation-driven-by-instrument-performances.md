@@ -9,7 +9,7 @@ Physically modeled instruments perform a cumbia song, and their performance data
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@patchesdaw](https://x.com/patchesdaw) |
-| Original post | 34k views · 7 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 288k views · 71 likes · 3 reposts · 13 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 
