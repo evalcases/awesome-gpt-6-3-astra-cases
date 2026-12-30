@@ -9,7 +9,7 @@ A 45-second anime battle scene of Gojo against Sung Jin-Woo in neon-lit Shibuya,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@miso_bits](https://x.com/miso_bits) |
-| Original post | 362k views · 3.8k likes · 370 reposts · 1.6k bookmarks · 30 replies (as of 2026-12-29) |
+| Original post | 362k views · 3.8k likes · 371 reposts · 1.6k bookmarks · 30 replies (as of 2026-12-30) |
 
 ## Prompt
 
