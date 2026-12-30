@@ -9,7 +9,7 @@ An interactive camera application applies colorful filters that respond to facia
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@BR4ted](https://x.com/BR4ted) |
-| Original post | 3.5k views · 66 likes · 2 reposts · 1 bookmarks · 19 replies (as of 2026-12-29) |
+| Original post | 5.7k views · 100 likes · 2 reposts · 3 bookmarks · 26 replies (as of 2026-12-30) |
 
 ## Output
 
