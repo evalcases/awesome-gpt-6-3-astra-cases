@@ -10,7 +10,7 @@ A 1:1 anatomical reconstruction in Blender of the Nazca tridactyl specimen stand
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@gchavez101](https://x.com/gchavez101) |
-| Original post | 12k views · 262 likes · 28 reposts · 38 bookmarks · 22 replies (as of 2026-12-29) |
+| Original post | 12k views · 262 likes · 28 reposts · 38 bookmarks · 22 replies (as of 2026-12-30) |
 
 ## Output
 

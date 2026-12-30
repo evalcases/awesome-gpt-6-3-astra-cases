@@ -10,7 +10,7 @@ A cute blue zip-folder icon with an orange strap, made with GPT-6.3 Astra. The a
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Tags | One-shot |
 | Author | [@matteodotsui](https://x.com/matteodotsui) |
-| Original post | 4.7k views · 187 likes · 1 reposts · 26 bookmarks · 18 replies (as of 2026-12-29) |
+| Original post | 5k views · 190 likes · 0 reposts · 28 bookmarks · 18 replies (as of 2026-12-30) |
 
 ## Output
 
