@@ -9,7 +9,7 @@ An animation of pelicans riding bicycles, built by GPT-6.3 Astra with generated 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gabrielchua](https://x.com/gabrielchua) |
-| Original post | 250k views · 1.3k likes · 87 reposts · 220 bookmarks · 59 replies (as of 2026-12-30) |
+| Original post | 250k views · 1.3k likes · 87 reposts · 220 bookmarks · 59 replies (as of 2026-12-31) |
 
 ## Output
 

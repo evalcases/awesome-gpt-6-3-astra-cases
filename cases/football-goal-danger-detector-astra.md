@@ -9,7 +9,7 @@ A tactical football simulation that flags danger before a goal, designed by Astr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@tweetysahada](https://x.com/tweetysahada) |
-| Original post | 36k views · 67 likes · 6 reposts · 79 bookmarks · 19 replies (as of 2026-12-30) |
+| Original post | 36k views · 66 likes · 6 reposts · 79 bookmarks · 19 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A video presented as Astra 6.3's interpretation of Jake Paul versus Black Coffee
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ordinalOS](https://x.com/ordinalOS) |
-| Original post | 319k views · 1k likes · 52 reposts · 431 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 328k views · 1.1k likes · 54 reposts · 450 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 

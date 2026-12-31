@@ -9,7 +9,7 @@ A visual world imagined by GPT-6.3 Astra in which light moves at only 4 meters p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@gshota666](https://x.com/gshota666) |
-| Original post | 781k views · 2.3k likes · 194 reposts · 1.2k bookmarks · 83 replies (as of 2026-12-30) |
+| Original post | 883k views · 2.6k likes · 237 reposts · 1.4k bookmarks · 86 replies (as of 2026-12-31) |
 
 ## Output
 
