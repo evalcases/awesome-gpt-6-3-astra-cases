@@ -9,7 +9,7 @@ Astra 6.3 restored color, object by object, to 1911 New York footage and improve
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@UsefulFactory](https://x.com/UsefulFactory) |
-| Original post | 17k views · 242 likes · 20 reposts · 34 bookmarks · 10 replies (as of 2026-12-30) |
+| Original post | 17k views · 242 likes · 20 reposts · 34 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Output
 

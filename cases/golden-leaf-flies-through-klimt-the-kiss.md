@@ -9,7 +9,7 @@ A playable 3D world inspired by Gustav Klimt's The Kiss lets the player fly as a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@DenseModel](https://x.com/DenseModel) |
-| Original post | 13k views · 541 likes · 46 reposts · 110 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 13k views · 543 likes · 46 reposts · 110 bookmarks · 9 replies (as of 2026-12-31) |
 
 ## Output
 
