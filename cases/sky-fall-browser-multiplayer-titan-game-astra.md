@@ -10,7 +10,7 @@ Sky Fall, a browser multiplayer game inspired by Titanfall but with flying titan
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@BennyKokMusic](https://x.com/BennyKokMusic) |
-| Original post | 11k views · 201 likes · 22 reposts · 61 bookmarks · 19 replies (as of 2026-12-30) |
+| Original post | 11k views · 201 likes · 22 reposts · 61 bookmarks · 19 replies (as of 2026-12-31) |
 
 ## Output
 
