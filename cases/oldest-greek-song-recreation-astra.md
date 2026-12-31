@@ -9,7 +9,7 @@ GPT-6.3 Astra recreates an ancient Greek song, shown over a stone inscription.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Bracesco2023](https://x.com/Bracesco2023) |
-| Original post | 422k views · 6.9k likes · 1.4k reposts · 2.5k bookmarks · 83 replies (as of 2026-12-30) |
+| Original post | 422k views · 6.9k likes · 1.4k reposts · 2.5k bookmarks · 83 replies (as of 2026-12-31) |
 
 ## Output
 

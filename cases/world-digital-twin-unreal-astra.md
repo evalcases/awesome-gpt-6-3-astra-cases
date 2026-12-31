@@ -9,7 +9,7 @@ A clip that zooms into New York City and Los Angeles inside a living digital twi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Wes_Builds](https://x.com/Wes_Builds) |
-| Original post | 27k views · 57 likes · 2 reposts · 19 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 27k views · 58 likes · 2 reposts · 19 bookmarks · 6 replies (as of 2026-12-31) |
 
 ## Output
 
