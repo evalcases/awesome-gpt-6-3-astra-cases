@@ -9,7 +9,7 @@ GPT-Ada's rainy rally car video made with code and Blender (top) next to GPT-6.3
 | Models | [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) vs [GPT-6.3 Astra](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@UniverseIce](https://x.com/UniverseIce) |
-| Original post | 273k views · 1.2k likes · 32 reposts · 233 bookmarks · 57 replies (as of 2026-12-30) |
+| Original post | 274k views · 1.2k likes · 32 reposts · 233 bookmarks · 57 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

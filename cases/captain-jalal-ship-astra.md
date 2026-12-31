@@ -10,7 +10,7 @@ A cargo ship sailing at sunset, built with Three.js and GPT Astra 6.3. The autho
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@MatinSenPai](https://x.com/MatinSenPai) |
-| Original post | 12k views · 214 likes · 3 reposts · 67 bookmarks · 11 replies (as of 2026-12-30) |
+| Original post | 12k views · 215 likes · 3 reposts · 67 bookmarks · 11 replies (as of 2026-12-31) |
 
 ## Output
 

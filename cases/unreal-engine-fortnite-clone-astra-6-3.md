@@ -10,7 +10,7 @@ A playable Fortnite-inspired third-person shooter prototype built in Unreal Engi
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@xQc_dailyy](https://x.com/xQc_dailyy) |
-| Original post | 64k views · 622 likes · 19 reposts · 143 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 65k views · 622 likes · 19 reposts · 143 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Eight screenshots show the lighting, rooms, furniture, and outdoor views of a 3D
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@alin_zone](https://x.com/alin_zone) |
-| Original post | 19k views · 58 likes · 2 reposts · 13 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 21k views · 60 likes · 2 reposts · 13 bookmarks · 6 replies (as of 2026-12-31) |
 
 ## Output
 
