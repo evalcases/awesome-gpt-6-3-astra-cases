@@ -9,7 +9,7 @@ A video editing studio that lets the user change backgrounds and adjust lighting
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@withbassam](https://x.com/withbassam) |
-| Original post | 2.8k views · 38 likes · 4 reposts · 34 bookmarks · 2 replies (as of 2026-12-30) |
+| Original post | 8.8k views · 122 likes · 10 reposts · 87 bookmarks · 5 replies (as of 2026-12-31) |
 
 ## Output
 

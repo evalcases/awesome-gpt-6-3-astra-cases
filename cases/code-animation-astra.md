@@ -10,7 +10,7 @@ A vertical animation made from images and code with GPT-6.3 Astra, without a vid
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@hanifproduktif](https://x.com/hanifproduktif) |
-| Original post | 87k views · 970 likes · 75 reposts · 1.4k bookmarks · 82 replies (as of 2026-12-30) |
+| Original post | 88k views · 967 likes · 74 reposts · 1.4k bookmarks · 82 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A first-person helmet view recreates a football touchdown inside a packed stadiu
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BuffaloLaz57818](https://x.com/BuffaloLaz57818) |
-| Original post | 138k views · 1.5k likes · 148 reposts · 204 bookmarks · 31 replies (as of 2026-12-30) |
+| Original post | 138k views · 1.5k likes · 148 reposts · 204 bookmarks · 31 replies (as of 2026-12-31) |
 
 ## Output
 

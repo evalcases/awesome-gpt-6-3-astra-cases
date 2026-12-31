@@ -10,7 +10,7 @@ An illustrated black cat DJs in front of a red modular synthesizer wall in a mus
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@EianLu](https://x.com/EianLu) |
-| Original post | 89k views · 1.3k likes · 121 reposts · 1.1k bookmarks · 61 replies (as of 2026-12-30) |
+| Original post | 90k views · 1.3k likes · 121 reposts · 1.1k bookmarks · 61 replies (as of 2026-12-31) |
 
 ## Output
 

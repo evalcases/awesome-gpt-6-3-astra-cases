@@ -9,7 +9,7 @@ A stylized animation previews the 2026 Hopeful Stakes at Nakayama, with horses i
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ch99688876](https://x.com/ch99688876) |
-| Original post | 11k views · 9 likes · 0 reposts · 5 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 11k views · 9 likes · 0 reposts · 5 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 
