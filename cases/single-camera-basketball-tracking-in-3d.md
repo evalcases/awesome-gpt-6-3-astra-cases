@@ -9,7 +9,7 @@ A single broadcast camera view is turned into a 3D reconstruction that tracks th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@skalskip92](https://x.com/skalskip92) |
-| Original post | 30k views · 280 likes · 11 reposts · 171 bookmarks · 22 replies (as of 2026-12-30) |
+| Original post | 34k views · 291 likes · 11 reposts · 181 bookmarks · 22 replies (as of 2026-12-31) |
 
 ## Output
 

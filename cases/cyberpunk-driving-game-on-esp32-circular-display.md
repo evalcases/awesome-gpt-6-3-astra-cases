@@ -9,7 +9,7 @@ An open-world cyberpunk driving game runs on an ESP32-S3 microcontroller with a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@jeffgrimes9](https://x.com/jeffgrimes9) |
-| Original post | 34k views · 56 likes · 2 reposts · 21 bookmarks · 8 replies (as of 2026-12-30) |
+| Original post | 37k views · 59 likes · 2 reposts · 20 bookmarks · 8 replies (as of 2026-12-31) |
 
 ## Output
 

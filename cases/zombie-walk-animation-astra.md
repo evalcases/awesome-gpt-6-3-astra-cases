@@ -9,7 +9,7 @@ A zombie character performs a stumbling walk animation inside the Clay Graph edi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kiaran_ritchie](https://x.com/kiaran_ritchie) |
-| Original post | 11k views · 177 likes · 5 reposts · 219 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 11k views · 179 likes · 5 reposts · 218 bookmarks · 6 replies (as of 2026-12-31) |
 
 ## Prompt
 

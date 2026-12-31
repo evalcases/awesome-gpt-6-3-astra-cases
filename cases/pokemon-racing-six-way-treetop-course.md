@@ -10,7 +10,7 @@ A non-commercial Pokémon racing game adds Mega Evolutions, six-way races, twelv
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js, WebGL / WebGPU |
 | Author | [@ShiewichAI](https://x.com/ShiewichAI) |
-| Original post | 236k views · 1.6k likes · 193 reposts · 589 bookmarks · 75 replies (as of 2026-12-30) |
+| Original post | 277k views · 1.8k likes · 212 reposts · 641 bookmarks · 83 replies (as of 2026-12-31) |
 
 ## Output
 

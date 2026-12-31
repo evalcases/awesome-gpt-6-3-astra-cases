@@ -9,7 +9,7 @@ Turnaround sheets show an original anime character modeled in 3D, with the Ultra
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@shippuhayate41](https://x.com/shippuhayate41) |
-| Original post | 6k views · 28 likes · 0 reposts · 32 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 6.1k views · 28 likes · 0 reposts · 32 bookmarks · 3 replies (as of 2026-12-31) |
 
 ## Output
 
