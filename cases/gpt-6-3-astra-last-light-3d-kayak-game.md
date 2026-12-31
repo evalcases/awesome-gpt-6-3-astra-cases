@@ -9,7 +9,7 @@
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ai_for_success](https://x.com/ai_for_success) |
-| Original post | 96k views · 805 likes · 53 reposts · 294 bookmarks · 98 replies (as of 2026-12-30) |
+| Original post | 99k views · 811 likes · 53 reposts · 294 bookmarks · 97 replies (as of 2026-12-31) |
 
 ## Output
 

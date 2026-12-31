@@ -9,7 +9,7 @@ A 27-minute narrated animation traces the history of artificial intelligence wit
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@tychozzz](https://x.com/tychozzz) |
-| Original post | 24k views · 196 likes · 22 reposts · 121 bookmarks · 43 replies (as of 2026-12-30) |
+| Original post | 26k views · 206 likes · 22 reposts · 131 bookmarks · 43 replies (as of 2026-12-31) |
 
 ## Output
 

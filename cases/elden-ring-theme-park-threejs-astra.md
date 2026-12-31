@@ -10,7 +10,7 @@ An Elden Ring theme park built over 3 additional days with Astra 6.3 and 3 subag
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@MengTo](https://x.com/MengTo) |
-| Original post | 28k views · 460 likes · 30 reposts · 175 bookmarks · 44 replies (as of 2026-12-30) |
+| Original post | 28k views · 458 likes · 30 reposts · 176 bookmarks · 44 replies (as of 2026-12-31) |
 
 ## Output
 

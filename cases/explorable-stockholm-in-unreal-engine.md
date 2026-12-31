@@ -10,7 +10,7 @@ A recreation of Stockholm in Unreal Engine 5 allows walking, driving, and free f
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Game Engine |
 | Author | [@SimonClipping](https://x.com/SimonClipping) |
-| Original post | 63k views · 316 likes · 11 reposts · 159 bookmarks · 54 replies (as of 2026-12-30) |
+| Original post | 69k views · 336 likes · 11 reposts · 173 bookmarks · 57 replies (as of 2026-12-31) |
 
 ## Output
 

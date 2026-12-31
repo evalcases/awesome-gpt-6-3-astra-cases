@@ -10,7 +10,7 @@ A green tram numbered 62 waits at a wooden seaside station, with the platform, c
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@rewind02](https://x.com/rewind02) |
-| Original post | 7.6k views · 177 likes · 7 reposts · 139 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 7.6k views · 178 likes · 7 reposts · 139 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 
