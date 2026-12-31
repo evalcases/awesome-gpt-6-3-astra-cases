@@ -10,7 +10,7 @@ A side-by-side comparison of a train journey through miniature worlds, built ent
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@SnooptyX](https://x.com/SnooptyX) |
-| Original post | 31k views · 125 likes · 6 reposts · 47 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 50k views · 134 likes · 7 reposts · 54 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

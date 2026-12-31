@@ -9,7 +9,7 @@ A side-by-side showcase of three GPT-6.3 Astra agents generating a 3D pixel-art 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@bebuu_ai](https://x.com/bebuu_ai) |
-| Original post | 86k views · 426 likes · 16 reposts · 198 bookmarks · 56 replies (as of 2026-12-30) |
+| Original post | 87k views · 443 likes · 17 reposts · 207 bookmarks · 56 replies (as of 2026-12-31) |
 
 ## Output
 
