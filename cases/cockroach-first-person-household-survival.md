@@ -9,7 +9,7 @@ A first-person simulation follows a cockroach trying to survive while moving acr
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@medya3tr](https://x.com/medya3tr) |
-| Original post | 7.2k views · 12 likes · 0 reposts · 4 bookmarks · 0 replies (as of 2026-12-31) |
+| Original post | 353k views · 3k likes · 109 reposts · 1.1k bookmarks · 39 replies (as of 2027-01-01) |
 
 ## Output
 

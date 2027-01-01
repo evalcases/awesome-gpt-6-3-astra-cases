@@ -9,7 +9,7 @@ A heuristic controller makes a simulated G1 humanoid follow reference motions of
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Cr8Br0ze_MZC](https://x.com/Cr8Br0ze_MZC) |
-| Original post | 3.6k views · 36 likes · 2 reposts · 32 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 9.4k views · 78 likes · 6 reposts · 76 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

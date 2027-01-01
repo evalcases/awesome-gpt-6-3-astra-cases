@@ -9,7 +9,7 @@ Banner Chase, a college hoops dynasty game sim with 365 schools, scouting, and a
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BannerChaseGame](https://x.com/BannerChaseGame) |
-| Original post | 24k views · 189 likes · 7 reposts · 172 bookmarks · 7 replies (as of 2026-12-31) |
+| Original post | 24k views · 189 likes · 7 reposts · 172 bookmarks · 7 replies (as of 2027-01-01) |
 
 ## Output
 
