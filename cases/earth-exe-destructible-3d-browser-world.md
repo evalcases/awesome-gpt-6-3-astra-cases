@@ -9,7 +9,7 @@ A browser game that lets players enter a city, explore it in 3D, and destroy it 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 11k views · 240 likes · 22 reposts · 133 bookmarks · 49 replies (as of 2026-12-31) |
+| Original post | 14k views · 274 likes · 26 reposts · 157 bookmarks · 52 replies (as of 2027-01-01) |
 
 ## Output
 

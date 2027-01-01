@@ -9,7 +9,7 @@ An open-world game set in Versailles in 1789, built with Astra 6.3 so the player
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Christos_antono](https://x.com/Christos_antono) |
-| Original post | 29k views · 697 likes · 83 reposts · 417 bookmarks · 43 replies (as of 2026-12-31) |
+| Original post | 29k views · 700 likes · 83 reposts · 417 bookmarks · 43 replies (as of 2027-01-01) |
 
 ## Output
 

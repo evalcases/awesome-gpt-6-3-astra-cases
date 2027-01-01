@@ -9,7 +9,7 @@ A first-person game places the player amid a cheering crowd and performers on a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@twetsfyp](https://x.com/twetsfyp) |
-| Original post | 101k views · 120 likes · 8 reposts · 15 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 102k views · 118 likes · 8 reposts · 15 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

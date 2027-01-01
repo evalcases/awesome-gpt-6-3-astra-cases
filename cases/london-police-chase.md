@@ -9,7 +9,7 @@ GPT-6.3 Astra was given a map of London and directed a police chase through Cent
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@VictorInFocus](https://x.com/VictorInFocus) |
-| Original post | 9.1k views · 93 likes · 7 reposts · 83 bookmarks · 16 replies (as of 2026-12-31) |
+| Original post | 9.5k views · 94 likes · 7 reposts · 83 bookmarks · 17 replies (as of 2027-01-01) |
 
 ## Output
 

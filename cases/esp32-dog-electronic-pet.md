@@ -9,7 +9,7 @@ GPT-6.3 Astra and Claude Opus 5.6 were used to put a real dog into a small ESP32
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@ziyouzhixu](https://x.com/ziyouzhixu) |
-| Original post | 25k views · 266 likes · 32 reposts · 305 bookmarks · 30 replies (as of 2026-12-31) |
+| Original post | 25k views · 266 likes · 32 reposts · 305 bookmarks · 30 replies (as of 2027-01-01) |
 
 ## Output
 
