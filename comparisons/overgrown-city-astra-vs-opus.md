@@ -9,7 +9,7 @@ A top-and-bottom comparison shows two overgrown ruined cities, labeled GPT-6.3 A
 | Models | [GPT-6.3 Astra](../README.md) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@jambcloud](https://x.com/jambcloud) |
-| Original post | 7.3k views · 63 likes · 4 reposts · 35 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 7.3k views · 63 likes · 4 reposts · 35 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
