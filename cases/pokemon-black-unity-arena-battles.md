@@ -10,7 +10,7 @@ A Unity update shows Pokémon Black-style battles with large arenas, beam clashe
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@JasonTurco](https://x.com/JasonTurco) |
-| Original post | 8.4k views · 222 likes · 17 reposts · 58 bookmarks · 13 replies (as of 2027-01-01) |
+| Original post | 23k views · 546 likes · 37 reposts · 162 bookmarks · 20 replies (as of 2027-01-01) |
 
 ## Output
 
