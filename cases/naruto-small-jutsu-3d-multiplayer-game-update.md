@@ -10,7 +10,7 @@ A 111-second gameplay showcase of Naruto Small Jutsu featuring 1v1 and Battle Ro
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@andyautomates](https://x.com/andyautomates) |
-| Original post | 3.9k views · 73 likes · 6 reposts · 25 bookmarks · 8 replies (as of 2026-12-31) |
+| Original post | 3.9k views · 72 likes · 6 reposts · 24 bookmarks · 8 replies (as of 2027-01-01) |
 
 ## Output
 
