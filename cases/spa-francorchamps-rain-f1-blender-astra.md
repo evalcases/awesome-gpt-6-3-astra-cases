@@ -10,7 +10,7 @@ A photorealistic F1 race in heavy rain at Spa-Francorchamps, seen from an onboar
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@bentdotai](https://x.com/bentdotai) |
-| Original post | 5.5k views · 41 likes · 3 reposts · 20 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 5.5k views · 41 likes · 2 reposts · 20 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An online camel beauty-contest simulation with chat, contests, camel raising and
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Mrstk0](https://x.com/Mrstk0) |
-| Original post | 6.5k views · 29 likes · 2 reposts · 23 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 6.5k views · 28 likes · 2 reposts · 23 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 
