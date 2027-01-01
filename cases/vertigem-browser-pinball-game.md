@@ -9,7 +9,7 @@ A browser pinball game with multiple tables, ramps, and scoring missions.
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@R0qu3R1b31r0](https://x.com/R0qu3R1b31r0) |
-| Original post | 6.6k views · 4 likes · 0 reposts · 1 bookmarks · 0 replies (as of 2026-12-31) |
+| Original post | 27k views · 18 likes · 1 reposts · 4 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

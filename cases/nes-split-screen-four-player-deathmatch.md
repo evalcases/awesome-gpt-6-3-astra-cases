@@ -9,7 +9,7 @@ A split-screen deathmatch game runs on a simulated NES, expanding from two playe
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@benjedwards](https://x.com/benjedwards) |
-| Original post | 11k views · 407 likes · 48 reposts · 71 bookmarks · 31 replies (as of 2026-12-31) |
+| Original post | 31k views · 805 likes · 90 reposts · 154 bookmarks · 56 replies (as of 2027-01-01) |
 
 ## Output
 
