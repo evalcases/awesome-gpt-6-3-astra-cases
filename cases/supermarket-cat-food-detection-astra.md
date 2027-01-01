@@ -9,7 +9,7 @@ A supermarket aisle video is covered with object-detection boxes, including a hi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Other](https://www.evalcases.com/categories/other) |
 | Author | [@Dzoni_exe](https://x.com/Dzoni_exe) |
-| Original post | 18k views · 174 likes · 32 reposts · 73 bookmarks · 18 replies (as of 2027-01-01) |
+| Original post | 18k views · 173 likes · 32 reposts · 73 bookmarks · 18 replies (as of 2027-01-01) |
 
 ## Output
 

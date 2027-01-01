@@ -9,7 +9,7 @@ A Roblox-style effects reel shows a block character, shattering dark debris, a p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@JohnKlerAI](https://x.com/JohnKlerAI) |
-| Original post | 14k views · 254 likes · 8 reposts · 159 bookmarks · 3 replies (as of 2027-01-01) |
+| Original post | 14k views · 256 likes · 8 reposts · 158 bookmarks · 3 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Studio footage of a man holding a carrot is composited into a rainy forest scene
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@rileybrown](https://x.com/rileybrown) |
-| Original post | 41k views · 366 likes · 7 reposts · 152 bookmarks · 40 replies (as of 2027-01-01) |
+| Original post | 54k views · 396 likes · 7 reposts · 158 bookmarks · 43 replies (as of 2027-01-01) |
 
 ## Output
 

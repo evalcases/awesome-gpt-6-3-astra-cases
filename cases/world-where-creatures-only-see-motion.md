@@ -9,7 +9,7 @@ A simulated world follows one changed rule: every creature is unable to perceive
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@gshota666](https://x.com/gshota666) |
-| Original post | 189k views · 1.3k likes · 76 reposts · 477 bookmarks · 53 replies (as of 2027-01-01) |
+| Original post | 190k views · 1.3k likes · 81 reposts · 481 bookmarks · 54 replies (as of 2027-01-01) |
 
 ## Output
 

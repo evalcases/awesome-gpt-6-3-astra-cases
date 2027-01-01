@@ -9,7 +9,7 @@ A third-person battle royale game pits AI players against humans, with weapons, 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 737k views · 2.6k likes · 179 reposts · 1k bookmarks · 406 replies (as of 2027-01-01) |
+| Original post | 748k views · 2.7k likes · 184 reposts · 1.1k bookmarks · 410 replies (as of 2027-01-01) |
 
 ## Output
 
