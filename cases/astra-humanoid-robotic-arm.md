@@ -9,7 +9,7 @@ A humanoid robotic arm from shoulder to fingertips, with joints, pistons, gears,
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@yuriiblanco_](https://x.com/yuriiblanco_) |
-| Original post | 636k views · 161 likes · 21 reposts · 142 bookmarks · 296 replies (as of 2026-12-31) |
+| Original post | 637k views · 158 likes · 21 reposts · 142 bookmarks · 295 replies (as of 2027-01-01) |
 
 ## Output
 

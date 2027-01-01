@@ -9,7 +9,7 @@ Six everyday moments recreated in extreme macro, including a pencil writing and 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@AravSrinivas](https://x.com/AravSrinivas) |
-| Original post | 392k views · 2.5k likes · 162 reposts · 1.1k bookmarks · 112 replies (as of 2026-12-31) |
+| Original post | 393k views · 2.5k likes · 162 reposts · 1.1k bookmarks · 112 replies (as of 2027-01-01) |
 
 ## Output
 

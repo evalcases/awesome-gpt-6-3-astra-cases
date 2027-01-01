@@ -10,7 +10,7 @@ A first-person 3D inn lets visitors walk around, drink tea, read ledgers, and in
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@alin_zone](https://x.com/alin_zone) |
-| Original post | 21k views · 11 likes · 1 reposts · 6 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 21k views · 11 likes · 1 reposts · 6 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 
