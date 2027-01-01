@@ -10,7 +10,7 @@ A browser game clip shows a hero swinging between city buildings, with combo, fl
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@PlayVantageGame](https://x.com/PlayVantageGame) |
-| Original post | 6.2k views · 114 likes · 7 reposts · 30 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 6.2k views · 114 likes · 7 reposts · 30 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 

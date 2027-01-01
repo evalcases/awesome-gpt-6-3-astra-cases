@@ -9,7 +9,7 @@ A stress simulation of a robotic hand, made with GPT-6.3 Astra, showing a weak p
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@carverfomo](https://x.com/carverfomo) |
-| Original post | 641k views · 153 likes · 4 reposts · 97 bookmarks · 214 replies (as of 2026-12-31) |
+| Original post | 641k views · 153 likes · 4 reposts · 96 bookmarks · 215 replies (as of 2027-01-01) |
 
 ## Output
 

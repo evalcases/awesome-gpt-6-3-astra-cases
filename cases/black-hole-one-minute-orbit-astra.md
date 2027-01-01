@@ -9,7 +9,7 @@ A cinematic simulation of spending one minute orbiting a black hole and returnin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 12k views · 97 likes · 9 reposts · 16 bookmarks · 42 replies (as of 2026-12-31) |
+| Original post | 12k views · 93 likes · 8 reposts · 15 bookmarks · 42 replies (as of 2027-01-01) |
 
 ## Output
 

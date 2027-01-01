@@ -9,7 +9,7 @@ A split-screen clip places a live roulette wheel beside a GPT-6.3 Astra predicti
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Zyphorrl](https://x.com/Zyphorrl) |
-| Original post | 10k views · 501 likes · 15 reposts · 63 bookmarks · 59 replies (as of 2026-12-31) |
+| Original post | 10k views · 499 likes · 15 reposts · 6 bookmarks · 60 replies (as of 2027-01-01) |
 
 ## Output
 

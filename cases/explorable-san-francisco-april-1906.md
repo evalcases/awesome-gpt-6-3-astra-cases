@@ -10,7 +10,7 @@ A teaser tours a recreation of San Francisco in April 1906 and shows the city be
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@j_h_h_3](https://x.com/j_h_h_3) |
-| Original post | 21k views · 265 likes · 20 reposts · 113 bookmarks · 15 replies (as of 2026-12-31) |
+| Original post | 25k views · 324 likes · 26 reposts · 131 bookmarks · 15 replies (as of 2027-01-01) |
 
 ## Output
 

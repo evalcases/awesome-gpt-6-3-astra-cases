@@ -10,7 +10,7 @@ A stylized 3D character runs, flips and interacts with objects and a forklift, w
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@dycwjb5992363](https://x.com/dycwjb5992363) |
-| Original post | 44k views · 684 likes · 26 reposts · 637 bookmarks · 53 replies (as of 2026-12-31) |
+| Original post | 49k views · 747 likes · 30 reposts · 695 bookmarks · 60 replies (as of 2027-01-01) |
 
 ## Output
 
