@@ -9,7 +9,7 @@ A first-person 3D physics simulation in which water, fire, and other parts of th
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@jankrom123](https://x.com/jankrom123) |
-| Original post | 106k views · 2.9k likes · 160 reposts · 969 bookmarks · 193 replies (as of 2026-12-31) |
+| Original post | 6.4M views · 60k likes · 3.4k reposts · 21k bookmarks · 1.5k replies (as of 2027-01-01) |
 
 ## Output
 
