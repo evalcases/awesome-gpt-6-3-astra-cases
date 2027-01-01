@@ -9,7 +9,7 @@ GPT-6.3 Astra built an off-road racing game that runs in a browser tab, with sou
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@maxt3chno](https://x.com/maxt3chno) |
-| Original post | 5.1k views · 61 likes · 5 reposts · 20 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 5.2k views · 62 likes · 5 reposts · 20 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Output
 

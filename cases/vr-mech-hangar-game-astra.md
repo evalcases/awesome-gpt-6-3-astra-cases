@@ -9,7 +9,7 @@ A VR game set in a hangar full of colorful mech suits, which the author says was
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@meta_alchemist](https://x.com/meta_alchemist) |
-| Original post | 7.3k views · 86 likes · 11 reposts · 20 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 7.3k views · 86 likes · 11 reposts · 20 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Output
 

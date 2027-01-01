@@ -9,7 +9,7 @@ ChatGPT Astra 6.3 medium made an infographic comparing chess viewers and prize m
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@anishgiri](https://x.com/anishgiri) |
-| Original post | 14k views · 53 likes · 1 reposts · 10 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 14k views · 54 likes · 2 reposts · 10 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 
