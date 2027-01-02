@@ -10,7 +10,7 @@ A split comparison of a first prompt and a final prompt for a cinematic first-pe
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@semichenkko](https://x.com/semichenkko) |
-| Original post | 228k views · 480 likes · 27 reposts · 517 bookmarks · 10 replies (as of 2027-01-01) |
+| Original post | 231k views · 484 likes · 27 reposts · 520 bookmarks · 10 replies (as of 2027-01-02) |
 
 ## Prompt
 

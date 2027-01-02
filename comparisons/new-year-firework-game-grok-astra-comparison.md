@@ -9,7 +9,7 @@ A streamer compares two versions of a New Year fireworks destruction game played
 | Models | [GPT-6.3 Astra](../README.md) vs [Grok 5](https://www.evalcases.com/models/grok-5) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@xQc_dailyy](https://x.com/xQc_dailyy) |
-| Original post | 168k views · 2.1k likes · 31 reposts · 505 bookmarks · 41 replies (as of 2027-01-01) |
+| Original post | 1.5M views · 7.4k likes · 122 reposts · 1.5k bookmarks · 126 replies (as of 2027-01-02) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ Cursed 3D open-world Pokémon-style game written in pure code by GPT-6.3 Astra w
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 10k views · 167 likes · 5 reposts · 23 bookmarks · 27 replies (as of 2027-01-01) |
+| Original post | 10k views · 167 likes · 5 reposts · 23 bookmarks · 27 replies (as of 2027-01-02) |
 
 ## Output
 

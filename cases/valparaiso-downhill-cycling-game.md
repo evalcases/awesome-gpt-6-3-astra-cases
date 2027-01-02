@@ -9,7 +9,7 @@ A first-person downhill cycling game recreates Valparaíso with bicycle physics 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AravSrinivas](https://x.com/AravSrinivas) |
-| Original post | 7.3k views · 72 likes · 5 reposts · 10 bookmarks · 30 replies (as of 2027-01-01) |
+| Original post | 35k views · 277 likes · 19 reposts · 80 bookmarks · 91 replies (as of 2027-01-02) |
 
 ## Output
 

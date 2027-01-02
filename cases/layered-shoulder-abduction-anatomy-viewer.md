@@ -9,7 +9,7 @@ An anatomical viewer shows shoulder movement through layers including skin, musc
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@nabe_ai_dev_pt](https://x.com/nabe_ai_dev_pt) |
-| Original post | 9.9k views · 207 likes · 18 reposts · 166 bookmarks · 19 replies (as of 2027-01-01) |
+| Original post | 12k views · 227 likes · 19 reposts · 183 bookmarks · 20 replies (as of 2027-01-02) |
 
 ## Output
 

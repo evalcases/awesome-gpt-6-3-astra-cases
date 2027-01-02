@@ -9,7 +9,7 @@ A simple flight simulation of the KAAN P1 with an online map, retractable landin
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@12numara_mehmet](https://x.com/12numara_mehmet) |
-| Original post | 30k views · 54 likes · 9 reposts · 48 bookmarks · 6 replies (as of 2027-01-01) |
+| Original post | 30k views · 54 likes · 9 reposts · 48 bookmarks · 6 replies (as of 2027-01-02) |
 
 ## Output
 

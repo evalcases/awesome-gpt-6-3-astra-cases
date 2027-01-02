@@ -9,7 +9,7 @@ A complete 3D model of a home, built from a phone room tour and renovation drawi
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Blankwonder](https://x.com/Blankwonder) |
-| Original post | 5.1k views · 40 likes · 1 reposts · 29 bookmarks · 10 replies (as of 2027-01-01) |
+| Original post | 26k views · 228 likes · 8 reposts · 227 bookmarks · 19 replies (as of 2027-01-02) |
 
 ## Output
 
