@@ -9,7 +9,7 @@ An open-world game in an old storybook style, credited to GPT-6.3 Astra, with a 
 | Model | [GPT-6.3 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 9.1k views · 66 likes · 1 reposts · 27 bookmarks · 4 replies (as of 2027-01-01) |
+| Original post | 9.1k views · 66 likes · 1 reposts · 27 bookmarks · 4 replies (as of 2027-01-02) |
 
 ## Output
 
